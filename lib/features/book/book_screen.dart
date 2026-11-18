@@ -1,14 +1,185 @@
 import 'package:flutter/material.dart';
 
-import '../../core/widgets/placeholder_screen.dart';
-
-class BookScreen extends StatelessWidget {
+class BookScreen extends StatefulWidget {
   const BookScreen({super.key});
 
   @override
-  Widget build(BuildContext context) => const PlaceholderScreen(
-    titulo: 'Libro de especies',
-    icono: Icons.menu_book,
-    descripcion: 'Aquí irá el libro de especies.',
-  );
+  State<BookScreen> createState() => _BookScreenState();
+}
+
+class _BookScreenState extends State<BookScreen> {
+  static const _categorias = ['Aves', 'Mamíferos', 'Anfibios'];
+  static const _especies = <_Especie>[
+    _Especie('Colibrí', 'Aves', 'Visto 3 veces', Color(0xFF2F805B), true),
+    _Especie('Tángara', 'Aves', 'Visto 1 vez', Color(0xFF3B927E), true),
+    _Especie('Rana de cristal', 'Anfibios', 'Visto 2 veces', Color(0xFF5B9B4C), true),
+    _Especie('Oso de anteojos', 'Mamíferos', 'Amenazada · ubicación protegida', Color(0xFF795A3B), true),
+    _Especie('????', 'Aves', 'Sin avistar', Color(0xFFB8B3A3), false),
+    _Especie('????', 'Mamíferos', 'Sin avistar', Color(0xFFB8B3A3), false),
+    _Especie('Tucán andino', 'Aves', 'Visto 2 veces', Color(0xFFCA8545), true),
+    _Especie('Mono aullador', 'Mamíferos', 'Sin avistar', Color(0xFFB8B3A3), false),
+    _Especie('Rana marsupial', 'Anfibios', 'Sin avistar', Color(0xFFB8B3A3), false),
+    _Especie('Carpintero', 'Aves', 'Visto 1 vez', Color(0xFF8A654B), true),
+    _Especie('Ardilla', 'Mamíferos', 'Sin avistar', Color(0xFFB8B3A3), false),
+    _Especie('Sapo andino', 'Anfibios', 'Sin avistar', Color(0xFFB8B3A3), false),
+    _Especie('Gorrión', 'Aves', 'Sin avistar', Color(0xFFB8B3A3), false),
+    _Especie('Zarigüeya', 'Mamíferos', 'Sin avistar', Color(0xFFB8B3A3), false),
+    _Especie('Rana de lluvia', 'Anfibios', 'Sin avistar', Color(0xFFB8B3A3), false),
+    _Especie('Mirlo', 'Aves', 'Sin avistar', Color(0xFFB8B3A3), false),
+    _Especie('Puma', 'Mamíferos', 'Sin avistar', Color(0xFFB8B3A3), false),
+    _Especie('Rana cohete', 'Anfibios', 'Sin avistar', Color(0xFFB8B3A3), false),
+    _Especie('Tangara azul', 'Aves', 'Sin avistar', Color(0xFFB8B3A3), false),
+    _Especie('Venado', 'Mamíferos', 'Sin avistar', Color(0xFFB8B3A3), false),
+  ];
+
+  String _categoria = 'Aves';
+  int _pagina = 0;
+  static const _porPagina = 6;
+
+  List<_Especie> get _filtradas =>
+      _especies.where((especie) => especie.categoria == _categoria).toList();
+
+  @override
+  Widget build(BuildContext context) {
+    final especies = _filtradas;
+    final paginas = (especies.length / _porPagina).ceil();
+    final inicio = _pagina * _porPagina;
+    final visibles = especies.skip(inicio).take(_porPagina).toList();
+
+    return ColoredBox(
+      color: const Color(0xFFF4F1E8),
+      child: SafeArea(
+        child: Row(
+          children: [
+            Container(width: 12, color: const Color(0xFF10261C)),
+            Expanded(
+              child: Padding(
+                padding: const EdgeInsets.fromLTRB(18, 28, 18, 12),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    const Text('MI LIBRO DE CAMPO', style: TextStyle(color: Color(0xFF245A48), fontWeight: FontWeight.w600, fontSize: 14)),
+                    const SizedBox(height: 2),
+                    const Text('Libro de especies', style: TextStyle(fontSize: 28, height: 1.1, fontWeight: FontWeight.w800, color: Color(0xFF10261C))),
+                    const SizedBox(height: 14),
+                    Row(
+                      mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                      children: const [Text('12 de 20 descubiertas', style: TextStyle(fontWeight: FontWeight.w600)), Text('60%', style: TextStyle(fontWeight: FontWeight.w600))],
+                    ),
+                    const SizedBox(height: 6),
+                    ClipRRect(
+                      borderRadius: BorderRadius.circular(20),
+                      child: const LinearProgressIndicator(value: .6, minHeight: 10, backgroundColor: Color(0xFFDCD8CA), color: Color(0xFF2F805B)),
+                    ),
+                    const SizedBox(height: 14),
+                    SingleChildScrollView(
+                      scrollDirection: Axis.horizontal,
+                      child: Row(
+                        children: _categorias.map((categoria) {
+                          final seleccionada = categoria == _categoria;
+                          return Padding(
+                            padding: const EdgeInsets.only(right: 8),
+                            child: ChoiceChip(
+                              label: Text(categoria),
+                              selected: seleccionada,
+                              showCheckmark: false,
+                              labelStyle: TextStyle(color: seleccionada ? Colors.white : const Color(0xFF10261C), fontWeight: FontWeight.w600),
+                              backgroundColor: Colors.white,
+                              selectedColor: const Color(0xFF10261C),
+                              onSelected: (_) => setState(() { _categoria = categoria; _pagina = 0; }),
+                              shape: const StadiumBorder(),
+                              side: BorderSide.none,
+                            ),
+                          );
+                        }).toList(),
+                      ),
+                    ),
+                    const SizedBox(height: 8),
+                    Expanded(
+                      child: LayoutBuilder(
+                        builder: (context, constraints) {
+                          final ancho = (constraints.maxWidth - 12) / 2;
+                          return GridView.builder(
+                            padding: EdgeInsets.zero,
+                            itemCount: visibles.length,
+                            gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
+                              crossAxisCount: 2,
+                              crossAxisSpacing: 12,
+                              mainAxisSpacing: 12,
+                              mainAxisExtent: ancho * 0.98,
+                            ),
+                            itemBuilder: (context, index) => _TarjetaEspecie(especie: visibles[index]),
+                          );
+                        },
+                      ),
+                    ),
+                    const SizedBox(height: 6),
+                    Row(
+                      mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                      children: [
+                        TextButton(onPressed: _pagina > 0 ? () => setState(() => _pagina--) : null, child: const Text('‹ Anterior')),
+                        Text('Página ${_pagina + 1} de $paginas', style: const TextStyle(fontWeight: FontWeight.w500)),
+                        TextButton(onPressed: _pagina + 1 < paginas ? () => setState(() => _pagina++) : null, child: const Text('Siguiente ›')),
+                      ],
+                    ),
+                  ],
+                ),
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+class _Especie {
+  const _Especie(this.nombre, this.categoria, this.detalle, this.color, this.descubierta);
+
+  final String nombre;
+  final String categoria;
+  final String detalle;
+  final Color color;
+  final bool descubierta;
+}
+
+class _TarjetaEspecie extends StatelessWidget {
+  const _TarjetaEspecie({required this.especie});
+
+  final _Especie especie;
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      decoration: BoxDecoration(color: Colors.white, borderRadius: BorderRadius.circular(14), border: Border.all(color: const Color(0xFFE5DCC8)),),
+      clipBehavior: Clip.antiAlias,
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Expanded(
+            flex: 3,
+            child: ColoredBox(
+              color: especie.color,
+              child: Center(child: Text(especie.descubierta ? '[Foto]' : 'Por descubrir', style: const TextStyle(color: Colors.white, fontSize: 13))),
+            ),
+          ),
+          Expanded(
+            flex: 1,
+            child: Padding(
+              padding: const EdgeInsets.fromLTRB(11, 8, 8, 6),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                mainAxisAlignment: MainAxisAlignment.center,
+                children: [
+                  Text(especie.nombre, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w700, color: Color(0xFF10261C))),
+                  const SizedBox(height: 1),
+                  Text(especie.detalle, maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 12, height: 1.1, color: Color(0xFF49584F))),
+                ],
+              ),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
 }
