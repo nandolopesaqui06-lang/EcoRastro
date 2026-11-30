@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 
+import '../camera/camera_screen.dart';
+
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
 
@@ -12,13 +14,12 @@ class HomeScreen extends StatelessWidget {
         children: [
           const Text('Sector Cajanuma'),
           const SizedBox(height: 16),
-          FilledButton.icon(
-            onPressed: () {},
-            icon: const Icon(Icons.photo_camera),
-            label: const Text('Identificar especie'),
-            style: FilledButton.styleFrom(
-              minimumSize: const Size.fromHeight(72),
+          FilledButton(
+            onPressed: () => Navigator.push(
+              context,
+              MaterialPageRoute(builder: (_) => const CameraScreen()),
             ),
+            child: const Text('Identificar especie'),
           ),
           const SizedBox(height: 24),
           Row(
