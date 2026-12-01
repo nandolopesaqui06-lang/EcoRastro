@@ -1,7 +1,9 @@
 import 'package:flutter/material.dart';
 
+import '../../core/responsive_text.dart';
 import 'data/especies_data.dart';
 import 'models/especie.dart';
+import 'species_detail_screen.dart';
 import 'widgets/tarjeta_especie.dart';
 
 class BookScreen extends StatefulWidget {
@@ -16,13 +18,19 @@ class _BookScreenState extends State<BookScreen> {
 
   String _categoria = 'Aves';
   int _pagina = 0;
+  bool _abriendoDetalle = false;
+  late final List<Especie> _especies = List.of(kEspecies);
 
   List<Especie> get _filtradas =>
-      kEspecies.where((especie) => especie.categoria == _categoria).toList();
+      _especies.where((especie) => especie.categoria == _categoria).toList();
 
   @override
   Widget build(BuildContext context) {
     final especies = _filtradas;
+    final escalaTexto = (MediaQuery.sizeOf(context).width / 390).clamp(
+      0.9,
+      1.15,
+    );
     final colorScheme = Theme.of(context).colorScheme;
     final paginas = (especies.length / _porPagina).ceil();
     final inicio = _pagina * _porPagina;
@@ -45,14 +53,14 @@ class _BookScreenState extends State<BookScreen> {
                       style: TextStyle(
                         color: colorScheme.primary,
                         fontWeight: FontWeight.w600,
-                        fontSize: 14,
+                        fontSize: responsiveFontSize(context, 14),
                       ),
                     ),
                     const SizedBox(height: 2),
                     Text(
                       'Libro de especies',
                       style: TextStyle(
-                        fontSize: 28,
+                        fontSize: responsiveFontSize(context, 28),
                         height: 1.1,
                         fontWeight: FontWeight.w800,
                         color: colorScheme.onSurface,
@@ -61,12 +69,21 @@ class _BookScreenState extends State<BookScreen> {
                     const SizedBox(height: 14),
                     Row(
                       mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                      children: const [
+                      children: [
                         Text(
                           '12 de 20 descubiertas',
-                          style: TextStyle(fontWeight: FontWeight.w600),
+                          style: TextStyle(
+                            fontWeight: FontWeight.w600,
+                            fontSize: responsiveFontSize(context, 14),
+                          ),
                         ),
-                        Text('60%', style: TextStyle(fontWeight: FontWeight.w600)),
+                        Text(
+                          '60%',
+                          style: TextStyle(
+                            fontWeight: FontWeight.w600,
+                            fontSize: responsiveFontSize(context, 14),
+                          ),
+                        ),
                       ],
                     ),
                     const SizedBox(height: 6),
@@ -97,7 +114,8 @@ class _BookScreenState extends State<BookScreen> {
                                     : colorScheme.onSurface,
                                 fontWeight: FontWeight.w600,
                               ),
-                              backgroundColor: colorScheme.surfaceContainerHighest,
+                              backgroundColor:
+                                  colorScheme.surfaceContainerHighest,
                               selectedColor: colorScheme.primary,
                               onSelected: (_) => setState(() {
                                 _categoria = categoria;
@@ -120,13 +138,16 @@ class _BookScreenState extends State<BookScreen> {
                             itemCount: visibles.length,
                             gridDelegate:
                                 SliverGridDelegateWithFixedCrossAxisCount(
-                              crossAxisCount: 2,
-                              crossAxisSpacing: 12,
-                              mainAxisSpacing: 12,
-                              mainAxisExtent: ancho * 0.98,
+                                  crossAxisCount: 2,
+                                  crossAxisSpacing: 12,
+                                  mainAxisSpacing: 12,
+                                  mainAxisExtent: ancho * 0.98,
+                                ),
+                            itemBuilder: (context, index) => TarjetaEspecie(
+                              especie: visibles[index],
+                              escalaTexto: escalaTexto,
+                              onTap: () => _abrirDetalle(visibles[index]),
                             ),
-                            itemBuilder: (context, index) =>
-                                TarjetaEspecie(especie: visibles[index]),
                           );
                         },
                       ),
@@ -143,7 +164,10 @@ class _BookScreenState extends State<BookScreen> {
                         ),
                         Text(
                           'Página ${_pagina + 1} de $paginas',
-                          style: const TextStyle(fontWeight: FontWeight.w500),
+                          style: TextStyle(
+                            fontWeight: FontWeight.w500,
+                            fontSize: responsiveFontSize(context, 14),
+                          ),
                         ),
                         TextButton(
                           onPressed: _pagina + 1 < paginas
@@ -161,5 +185,31 @@ class _BookScreenState extends State<BookScreen> {
         ),
       ),
     );
+  }
+
+  Future<void> _abrirDetalle(Especie especie) async {
+    if (_abriendoDetalle) return;
+    _abriendoDetalle = true;
+    final actualizada = await Navigator.of(context).push<Especie>(
+      MaterialPageRoute(builder: (_) => SpeciesDetailScreen(especie: especie)),
+    );
+    _abriendoDetalle = false;
+    if (!mounted || actualizada == null) return;
+
+    setState(() {
+      final indice = _especies.indexWhere((item) => identical(item, especie));
+      if (indice != -1) _especies[indice] = actualizada;
+    });
+    ScaffoldMessenger.of(context)
+      ..hideCurrentSnackBar()
+      ..showSnackBar(
+        SnackBar(
+          content: Text(
+            actualizada.favorita
+                ? '${actualizada.nombre} agregada a favoritos'
+                : '${actualizada.nombre} quitada de favoritos',
+          ),
+        ),
+      );
   }
 }

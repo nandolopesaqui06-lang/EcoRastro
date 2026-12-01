@@ -1,17 +1,26 @@
-# ecorastro
+# EcoRastro
 
-A new Flutter project.
+Aplicación móvil para registrar e identificar especies y consultar el libro de campo.
 
-## Getting Started
+## Trabajo de Janneth Medina
 
-This project is a starting point for a Flutter application.
+Se conectó la lista del libro de especies con una pantalla de detalle:
 
-A few resources to get you started if this is your first Flutter project:
+- Al tocar una especie, se abre su detalle y se recibe el objeto seleccionado mediante el constructor.
+- Desde el detalle se puede marcar o quitar la especie de favoritos. Al guardar y volver, el cambio se devuelve a la lista y se muestra un mensaje de confirmación.
+- Se bloquean toques repetidos mientras se abre el detalle para evitar rutas duplicadas.
+- La tarjeta del libro refleja el estado de favorito. La flecha y el gesto de retroceso permiten volver al libro.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Ejecutar el proyecto
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Con Flutter instalado, ejecuta:
+
+```bash
+flutter pub get
+flutter run
+```
+
+## Recursos de Flutter
+
+- [Documentación de Flutter](https://docs.flutter.dev/)
+- [Codelab: crea tu primera aplicación Flutter](https://docs.flutter.dev/get-started/codelab)
