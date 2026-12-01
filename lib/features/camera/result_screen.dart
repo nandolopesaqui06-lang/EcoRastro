@@ -14,12 +14,13 @@ class ResultScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(title: const Text('Resultado')),
-      body: FutureBuilder<ResultadoClasificacion>(
-        future: ClasificadorEspecies().clasificar(rutaFoto),
-        builder: (context, snap) {
-          return ListView(
-            padding: const EdgeInsets.all(20),
-            children: [
+      body: SafeArea(
+        child: FutureBuilder<ResultadoClasificacion>(
+          future: ClasificadorEspecies().clasificar(rutaFoto),
+          builder: (context, snap) {
+            return ListView(
+              padding: const EdgeInsets.all(20),
+              children: [
               ClipRRect(
                 borderRadius: BorderRadius.circular(16),
                 child: Image.file(
@@ -35,9 +36,10 @@ class ResultScreen extends StatelessWidget {
                 const Text('No se pudo analizar la imagen.')
               else
                 ..._resultado(context, snap.data!),
-            ],
-          );
-        },
+              ],
+            );
+          },
+        ),
       ),
     );
   }

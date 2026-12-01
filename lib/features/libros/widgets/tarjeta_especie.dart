@@ -70,10 +70,10 @@ class TarjetaEspecie extends StatelessWidget {
                           ),
                         ),
                         if (especie.favorita)
-                          const Icon(
+                          Icon(
                             Icons.favorite,
                             size: 14,
-                            color: Colors.red,
+                            color: colorScheme.primary,
                           ),
                       ],
                     ),

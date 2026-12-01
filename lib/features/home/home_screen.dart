@@ -30,9 +30,10 @@ class HomeScreen extends StatelessWidget {
           ),
         ],
       ),
-      body: ListView(
-        padding: const EdgeInsets.all(24),
-        children: [
+      body: SafeArea(
+        child: ListView(
+          padding: const EdgeInsets.all(24),
+          children: [
           const Text('Sector Cajanuma'),
           const SizedBox(height: 16),
           FilledButton(
@@ -76,7 +77,8 @@ class HomeScreen extends StatelessWidget {
               subtitle: Text('Pendiente'),
             ),
           ),
-        ],
+          ],
+        ),
       ),
     );
   }

@@ -7,11 +7,13 @@ class ResumenFavorito extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final colorScheme = Theme.of(context).colorScheme;
+
     return Card(
       child: ListTile(
         leading: Icon(
           esFavorita ? Icons.favorite : Icons.favorite_border,
-          color: esFavorita ? Colors.red : null,
+          color: esFavorita ? colorScheme.primary : null,
         ),
         title: Text(
           esFavorita ? 'Está en tus favoritos' : 'Aún no es favorita',

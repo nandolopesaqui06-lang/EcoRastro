@@ -31,6 +31,8 @@ class _SpeciesDetailScreenState extends State<SpeciesDetailScreen> {
     final especie = widget.especie;
     final ancho = MediaQuery.sizeOf(context).width;
     final escalaTexto = (ancho / 390).clamp(0.9, 1.15);
+    final colorScheme = Theme.of(context).colorScheme;
+    final textTheme = Theme.of(context).textTheme;
 
     return Scaffold(
       appBar: AppBar(
@@ -45,9 +47,10 @@ class _SpeciesDetailScreenState extends State<SpeciesDetailScreen> {
           ),
         ],
       ),
-      body: ListView(
-        padding: EdgeInsets.all((ancho * 0.05).clamp(16.0, 28.0)),
-        children: [
+      body: SafeArea(
+        child: ListView(
+          padding: EdgeInsets.all((ancho * 0.05).clamp(16.0, 28.0)),
+          children: [
           Container(
             height: (ancho * 0.62).clamp(190.0, 360.0),
             decoration: BoxDecoration(
@@ -57,8 +60,8 @@ class _SpeciesDetailScreenState extends State<SpeciesDetailScreen> {
             child: Center(
               child: Text(
                 especie.descubierta ? '[Foto]' : 'Por descubrir',
-                style: TextStyle(
-                  color: Colors.white,
+                style: textTheme.bodyLarge?.copyWith(
+                  color: colorScheme.onPrimary,
                   fontSize: 18 * escalaTexto,
                 ),
               ),
@@ -84,7 +87,8 @@ class _SpeciesDetailScreenState extends State<SpeciesDetailScreen> {
             onPressed: _volverConCambios,
             child: const Text('Guardar y volver al libro'),
           ),
-        ],
+          ],
+        ),
       ),
     );
   }

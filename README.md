@@ -2,6 +2,15 @@
 
 Aplicación móvil para registrar e identificar especies y consultar el libro de campo.
 
+## Repositorio y distribución del trabajo
+
+Repositorio del grupo: [github.com/nandolopesaqui06-lang/EcoRastro](https://github.com/nandolopesaqui06-lang/EcoRastro.git)
+
+| Integrante | Pantalla o trabajo realizado | Commit solicitado |
+|---|---|---|
+| Diego_Lopez | Pantalla principal, tema claro/oscuro, navegación adaptable y búsqueda responsive del libro | `GPE S6: tema y diseño adaptable – Diego_Lopez` |
+| Janneth Medina | Libro de especies, pantalla de detalle y favoritos | `GPE S6: tema y diseño adaptable – Janneth Medina` |
+
 ## Tema claro y oscuro
 
 La configuración del tema está centralizada en `lib/tema/tema_app.dart`.
