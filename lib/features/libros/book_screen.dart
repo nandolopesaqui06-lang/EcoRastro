@@ -1,7 +1,9 @@
 import 'package:flutter/material.dart';
 
+import '../../core/responsive_text.dart';
 import 'data/especies_data.dart';
 import 'models/especie.dart';
+import 'species_detail_screen.dart';
 import 'widgets/tarjeta_especie.dart';
 
 class BookScreen extends StatefulWidget {
@@ -17,11 +19,13 @@ class _BookScreenState extends State<BookScreen> {
   String _categoria = 'Aves';
   String _busqueda = '';
   int _pagina = 0;
+  bool _abriendoDetalle = false;
+  late final List<Especie> _especies = List.of(kEspecies);
   final TextEditingController _busquedaController = TextEditingController();
 
   List<Especie> get _filtradas {
     final consulta = _busqueda.trim().toLowerCase();
-    return kEspecies.where((especie) {
+    return _especies.where((especie) {
       final coincideCategoria = especie.categoria == _categoria;
       final coincideBusqueda = consulta.isEmpty ||
           especie.nombre.toLowerCase().contains(consulta) ||
@@ -39,6 +43,10 @@ class _BookScreenState extends State<BookScreen> {
   @override
   Widget build(BuildContext context) {
     final especies = _filtradas;
+    final escalaTexto = (MediaQuery.sizeOf(context).width / 390).clamp(
+      0.9,
+      1.15,
+    );
     final colorScheme = Theme.of(context).colorScheme;
     final textTheme = Theme.of(context).textTheme;
     final screenSize = MediaQuery.sizeOf(context);
@@ -76,6 +84,7 @@ class _BookScreenState extends State<BookScreen> {
                       style: textTheme.labelLarge?.copyWith(
                         color: colorScheme.primary,
                         fontWeight: FontWeight.w600,
+                        fontSize: responsiveFontSize(context, 14),
                       ),
                     ),
                     const SizedBox(height: 2),
@@ -97,11 +106,15 @@ class _BookScreenState extends State<BookScreen> {
                         children: [
                           Text(
                             '12 de 20 descubiertas',
-                            style: textTheme.labelLarge,
+                            style: textTheme.labelLarge?.copyWith(
+                              fontSize: responsiveFontSize(context, 14),
+                            ),
                           ),
                           Text(
                             '60%',
-                            style: textTheme.labelLarge,
+                            style: textTheme.labelLarge?.copyWith(
+                              fontSize: responsiveFontSize(context, 14),
+                            ),
                           ),
                         ],
                       ),
@@ -181,7 +194,8 @@ class _BookScreenState extends State<BookScreen> {
                                     : colorScheme.onSurface,
                                 fontWeight: FontWeight.w600,
                               ),
-                              backgroundColor: colorScheme.surfaceContainerHighest,
+                              backgroundColor:
+                                  colorScheme.surfaceContainerHighest,
                               selectedColor: colorScheme.primary,
                               onSelected: (_) => setState(() {
                                 _categoria = categoria;
@@ -200,9 +214,9 @@ class _BookScreenState extends State<BookScreen> {
                             child: Center(
                               child: Text(
                                 'No se encontraron especies.',
-                            style: textTheme.bodyMedium?.copyWith(
-                              color: colorScheme.onSurfaceVariant,
-                            ),
+                                style: textTheme.bodyMedium?.copyWith(
+                                  color: colorScheme.onSurfaceVariant,
+                                ),
                               ),
                             ),
                           )
@@ -220,8 +234,11 @@ class _BookScreenState extends State<BookScreen> {
                                 mainAxisSpacing: 12,
                                 childAspectRatio: 1.08,
                               ),
-                              itemBuilder: (context, index) =>
-                                  TarjetaEspecie(especie: visibles[index]),
+                              itemBuilder: (context, index) => TarjetaEspecie(
+                                especie: visibles[index],
+                                escalaTexto: escalaTexto,
+                                onTap: () => _abrirDetalle(visibles[index]),
+                              ),
                             ),
                           ),
                     const SizedBox(height: 6),
@@ -236,7 +253,9 @@ class _BookScreenState extends State<BookScreen> {
                         ),
                         Text(
                           'Página ${_pagina + 1} de $paginas',
-                          style: textTheme.labelMedium,
+                          style: textTheme.labelMedium?.copyWith(
+                            fontSize: responsiveFontSize(context, 14),
+                          ),
                         ),
                         TextButton(
                           onPressed: _pagina + 1 < paginas
@@ -254,5 +273,31 @@ class _BookScreenState extends State<BookScreen> {
         ),
       ),
     );
+  }
+
+  Future<void> _abrirDetalle(Especie especie) async {
+    if (_abriendoDetalle) return;
+    _abriendoDetalle = true;
+    final actualizada = await Navigator.of(context).push<Especie>(
+      MaterialPageRoute(builder: (_) => SpeciesDetailScreen(especie: especie)),
+    );
+    _abriendoDetalle = false;
+    if (!mounted || actualizada == null) return;
+
+    setState(() {
+      final indice = _especies.indexWhere((item) => identical(item, especie));
+      if (indice != -1) _especies[indice] = actualizada;
+    });
+    ScaffoldMessenger.of(context)
+      ..hideCurrentSnackBar()
+      ..showSnackBar(
+        SnackBar(
+          content: Text(
+            actualizada.favorita
+                ? '${actualizada.nombre} agregada a favoritos'
+                : '${actualizada.nombre} quitada de favoritos',
+          ),
+        ),
+      );
   }
 }
