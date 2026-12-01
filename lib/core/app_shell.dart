@@ -27,9 +27,12 @@ class _AppShellState extends State<AppShell> {
     // Medimos el ancho disponible, no el tipo de dispositivo. A partir de
     // 600 dp la barra lateral deja espacio suficiente para navegación fija.
     final anchoDisponible = MediaQuery.sizeOf(context).width;
+    final altoDisponible = MediaQuery.sizeOf(context).height;
+    final tecladoAbierto = MediaQuery.viewInsetsOf(context).bottom > 0;
     final usarRail = anchoDisponible >= 600;
     // Hasta 153 dp lógicos ocultamos etiquetas para evitar desbordamientos.
     final ocultarEtiquetas = anchoDisponible <= 360;
+    final railCompacto = altoDisponible < 600 || tecladoAbierto;
 
     final contenido = IndexedStack(
       index: _indice,
@@ -53,7 +56,11 @@ class _AppShellState extends State<AppShell> {
                   selectedIndex: _indice,
                   onDestinationSelected: (i) =>
                       setState(() => _indice = i),
-                  labelType: NavigationRailLabelType.all,
+                  // Con poca altura ocultamos las etiquetas para que el rail
+                  // no desborde cuando el teclado ocupa parte de la ventana.
+                  labelType: railCompacto
+                      ? NavigationRailLabelType.none
+                      : NavigationRailLabelType.all,
                   destinations: const [
                     NavigationRailDestination(
                       icon: Icon(Icons.home),
