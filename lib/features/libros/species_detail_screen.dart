@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 
 import '../../core/responsive_text.dart';
+import '../../widgets/boton_favorito.dart';
+import '../../widgets/resumen_favorito.dart';
 import 'models/especie.dart';
 
 class SpeciesDetailScreen extends StatefulWidget {
@@ -37,10 +39,9 @@ class _SpeciesDetailScreenState extends State<SpeciesDetailScreen> {
           style: TextStyle(fontSize: responsiveFontSize(context, 20)),
         ),
         actions: [
-          IconButton(
-            tooltip: _favorita ? 'Quitar de favoritos' : 'Marcar como favorita',
-            onPressed: () => setState(() => _favorita = !_favorita),
-            icon: Icon(_favorita ? Icons.favorite : Icons.favorite_border),
+          BotonFavorito(
+            esFavorita: _favorita,
+            onChanged: (valor) => setState(() => _favorita = valor),
           ),
         ],
       ),
@@ -77,20 +78,7 @@ class _SpeciesDetailScreenState extends State<SpeciesDetailScreen> {
           const SizedBox(height: 12),
           Text(especie.detalle, style: Theme.of(context).textTheme.bodyLarge),
           const SizedBox(height: 20),
-          Card(
-            child: ListTile(
-              leading: Icon(
-                _favorita ? Icons.favorite : Icons.favorite_border,
-                color: _favorita ? Colors.red : null,
-              ),
-              title: Text(
-                _favorita ? 'Está en tus favoritos' : 'Aún no es favorita',
-              ),
-              subtitle: const Text(
-                'Cambia el estado con el corazón de arriba.',
-              ),
-            ),
-          ),
+          ResumenFavorito(esFavorita: _favorita),
           const SizedBox(height: 20),
           FilledButton(
             onPressed: _volverConCambios,
