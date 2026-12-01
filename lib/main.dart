@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
-import 'core/theme.dart';
 import 'core/app_shell.dart';
+import 'tema/tema_app.dart';
 
 void main() => runApp(const EcoRastroApp());
 
@@ -28,8 +28,8 @@ class _EcoRastroAppState extends State<EcoRastroApp> {
     return MaterialApp(
       title: 'EcoRastro',
       debugShowCheckedModeBanner: false,
-      theme: AppTheme.light,
-      darkTheme: AppTheme.dark,
+      theme: temaClaro,
+      darkTheme: temaOscuro,
       themeMode: _themeMode,
       home: AppShell(
         isDarkMode: _themeMode == ThemeMode.dark,

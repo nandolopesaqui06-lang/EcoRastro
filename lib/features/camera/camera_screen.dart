@@ -102,13 +102,18 @@ class _CameraScreenState extends State<CameraScreen>
 
   @override
   Widget build(BuildContext context) {
+    final colorScheme = Theme.of(context).colorScheme;
+
     return Scaffold(
-      backgroundColor: Colors.black,
+      backgroundColor: colorScheme.scrim,
       body: SafeArea(child: _contenido()),
     );
   }
 
   Widget _contenido() {
+    final colorScheme = Theme.of(context).colorScheme;
+    final textTheme = Theme.of(context).textTheme;
+
     if (_error != null) {
       return Center(
         child: Padding(
@@ -119,7 +124,9 @@ class _CameraScreenState extends State<CameraScreen>
               Text(
                 _error!,
                 textAlign: TextAlign.center,
-                style: const TextStyle(color: Colors.white),
+                style: textTheme.bodyMedium?.copyWith(
+                  color: colorScheme.onPrimary,
+                ),
               ),
               const SizedBox(height: 16),
               FilledButton(
@@ -146,19 +153,21 @@ class _CameraScreenState extends State<CameraScreen>
             width: 260,
             height: 260,
             decoration: BoxDecoration(
-              border: Border.all(color: const Color(0xFFE59A4A), width: 3),
+              border: Border.all(color: colorScheme.secondary, width: 3),
               borderRadius: BorderRadius.circular(24),
             ),
           ),
         ),
-        const Positioned(
+        Positioned(
           top: 16,
           left: 0,
           right: 0,
           child: Text(
             'Centra el animal o la planta en el marco',
             textAlign: TextAlign.center,
-            style: TextStyle(color: Colors.white, fontSize: 15),
+            style: textTheme.bodyMedium?.copyWith(
+              color: colorScheme.onPrimary,
+            ),
           ),
         ),
         Positioned(
@@ -166,7 +175,7 @@ class _CameraScreenState extends State<CameraScreen>
           left: 8,
           child: IconButton(
             tooltip: 'Cerrar',
-            icon: const Icon(Icons.close, color: Colors.white),
+            icon: Icon(Icons.close, color: colorScheme.onPrimary),
             onPressed: () => Navigator.pop(context),
           ),
         ),
@@ -183,8 +192,10 @@ class _CameraScreenState extends State<CameraScreen>
                 height: 84,
                 decoration: BoxDecoration(
                   shape: BoxShape.circle,
-                  color: _capturando ? Colors.grey : const Color(0xFFE59A4A),
-                  border: Border.all(color: Colors.white, width: 6),
+                  color: _capturando
+                      ? colorScheme.surfaceContainerHighest
+                      : colorScheme.secondary,
+                  border: Border.all(color: colorScheme.onPrimary, width: 6),
                 ),
               ),
             ),

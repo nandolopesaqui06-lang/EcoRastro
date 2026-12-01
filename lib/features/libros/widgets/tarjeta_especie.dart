@@ -9,6 +9,7 @@ class TarjetaEspecie extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final colorScheme = Theme.of(context).colorScheme;
+    final textTheme = Theme.of(context).textTheme;
 
     return Container(
       decoration: BoxDecoration(
@@ -27,7 +28,9 @@ class TarjetaEspecie extends StatelessWidget {
               child: Center(
                 child: Text(
                   especie.descubierta ? '[Foto]' : 'Por descubrir',
-                  style: const TextStyle(color: Colors.white, fontSize: 13),
+                  style: textTheme.labelMedium?.copyWith(
+                    color: colorScheme.onPrimary,
+                  ),
                 ),
               ),
             ),
@@ -44,7 +47,7 @@ class TarjetaEspecie extends StatelessWidget {
                     especie.nombre,
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
-                  style: TextStyle(
+                  style: textTheme.titleSmall?.copyWith(
                       fontSize: 15,
                       fontWeight: FontWeight.w700,
                     color: colorScheme.onSurface,
@@ -55,7 +58,7 @@ class TarjetaEspecie extends StatelessWidget {
                     especie.detalle,
                     maxLines: 2,
                     overflow: TextOverflow.ellipsis,
-                    style: TextStyle(
+                    style: textTheme.bodySmall?.copyWith(
                       fontSize: 12,
                       height: 1.1,
                       color: colorScheme.onSurfaceVariant,

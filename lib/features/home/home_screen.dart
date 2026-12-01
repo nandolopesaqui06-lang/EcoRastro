@@ -14,6 +14,9 @@ class HomeScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final anchoDisponible = MediaQuery.sizeOf(context).width;
+    final apilarDatos = anchoDisponible <= 360;
+
     return Scaffold(
       appBar: AppBar(
         title: const Text('EcoRastro'),
@@ -40,17 +43,21 @@ class HomeScreen extends StatelessWidget {
             child: const Text('Identificar especie'),
           ),
           const SizedBox(height: 24),
-          Row(
-            children: const [
-              Expanded(
-                child: _Dato(valor: '12', etiqueta: 'Avistamientos'),
-              ),
-              SizedBox(width: 12),
-              Expanded(
-                child: _Dato(valor: '3', etiqueta: 'Sin sincronizar'),
-              ),
-            ],
-          ),
+          if (apilarDatos) ...[
+            const _Dato(valor: '12', etiqueta: 'Avistamientos'),
+            const _Dato(valor: '3', etiqueta: 'Sin sincronizar'),
+          ] else
+            Row(
+              children: const [
+                Expanded(
+                  child: _Dato(valor: '12', etiqueta: 'Avistamientos'),
+                ),
+                SizedBox(width: 12),
+                Expanded(
+                  child: _Dato(valor: '3', etiqueta: 'Sin sincronizar'),
+                ),
+              ],
+            ),
           const SizedBox(height: 24),
           Text(
             'Últimos registros',
