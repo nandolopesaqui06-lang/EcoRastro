@@ -9,12 +9,37 @@ class AppTheme {
   static ThemeData get dark => _build(Brightness.dark);
 
   static ThemeData _build(Brightness brillo) {
+    final scheme = ColorScheme.fromSeed(
+      seedColor: verde,
+      brightness: brillo,
+    );
+
     return ThemeData(
       useMaterial3: true,
-      colorScheme: ColorScheme.fromSeed(seedColor: verde, brightness: brillo),
+      colorScheme: scheme,
       scaffoldBackgroundColor: brillo == Brightness.light
           ? const Color(0xFFF4F1E8)
-          : null,
+          : const Color(0xFF0D1712),
+      appBarTheme: AppBarTheme(
+        backgroundColor: scheme.surface,
+        foregroundColor: scheme.onSurface,
+        surfaceTintColor: Colors.transparent,
+        elevation: 0,
+      ),
+      cardTheme: CardThemeData(
+        color: scheme.surfaceContainerLow,
+        surfaceTintColor: Colors.transparent,
+        elevation: 0,
+        shape: RoundedRectangleBorder(
+          borderRadius: BorderRadius.circular(16),
+          side: BorderSide(color: scheme.outlineVariant),
+        ),
+      ),
+      navigationBarTheme: NavigationBarThemeData(
+        backgroundColor: scheme.surfaceContainerLow,
+        indicatorColor: scheme.primary.withValues(alpha: 0.16),
+        surfaceTintColor: Colors.transparent,
+      ),
     );
   }
 }

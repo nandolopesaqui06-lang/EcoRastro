@@ -2,11 +2,18 @@ import 'package:flutter/material.dart';
 
 import '../features/home/home_screen.dart';
 import '../features/camera/camera_screen.dart';
-import '../features/book/book_screen.dart';
+import '../features/libros/book_screen.dart';
 import '../features/map/map_screen.dart';
 
 class AppShell extends StatefulWidget {
-  const AppShell({super.key});
+  const AppShell({
+    required this.isDarkMode,
+    required this.onToggleTheme,
+    super.key,
+  });
+
+  final bool isDarkMode;
+  final VoidCallback onToggleTheme;
 
   @override
   State<AppShell> createState() => _AppShellState();
@@ -15,17 +22,21 @@ class AppShell extends StatefulWidget {
 class _AppShellState extends State<AppShell> {
   int _indice = 0;
 
-  final _pantallas = const [
-    HomeScreen(),
-    CameraScreen(),
-    BookScreen(),
-    MapScreen(),
-  ];
-
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: IndexedStack(index: _indice, children: _pantallas),
+      body: IndexedStack(
+        index: _indice,
+        children: [
+          HomeScreen(
+            isDarkMode: widget.isDarkMode,
+            onToggleTheme: widget.onToggleTheme,
+          ),
+          const CameraScreen(),
+          const BookScreen(),
+          const MapScreen(),
+        ],
+      ),
       bottomNavigationBar: NavigationBar(
         selectedIndex: _indice,
         onDestinationSelected: (i) => setState(() => _indice = i),

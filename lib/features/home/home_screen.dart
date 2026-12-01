@@ -3,12 +3,30 @@ import 'package:flutter/material.dart';
 import '../camera/camera_screen.dart';
 
 class HomeScreen extends StatelessWidget {
-  const HomeScreen({super.key});
+  const HomeScreen({
+    required this.isDarkMode,
+    required this.onToggleTheme,
+    super.key,
+  });
+
+  final bool isDarkMode;
+  final VoidCallback onToggleTheme;
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('EcoRastro')),
+      appBar: AppBar(
+        title: const Text('EcoRastro'),
+        actions: [
+          IconButton(
+            tooltip: isDarkMode ? 'Activar modo claro' : 'Activar modo oscuro',
+            icon: Icon(
+              isDarkMode ? Icons.light_mode_outlined : Icons.dark_mode_outlined,
+            ),
+            onPressed: onToggleTheme,
+          ),
+        ],
+      ),
       body: ListView(
         padding: const EdgeInsets.all(24),
         children: [
