@@ -1,0 +1,184 @@
+# Checklist temporal de auditoría S6 - EcoRastro
+
+**Proyecto:** EcoRastro  
+**Asignatura:** Programación Móvil 5  
+**Paralelo:** 5-ITIL-A  
+**Fecha de auditoría:** 03 / 12 / 2026  
+**Rama de auditoría:** `auditoria-s6`  
+**Commit inicial "antes":** `ad036ba59b42ba375b3c7417239953b083f2591c`  
+
+## Integrantes y responsabilidades
+
+| Integrante | Archivos o pantallas revisadas | Ejes revisados | Estado |
+|---|---|---|---|
+| Diego Fernando López Saquicela | No registrado en la rama | No registrados | ☐ Pendiente |
+| Janneth Nayerly Medina Cambisaca | `lib/main.dart`, tema, shell, cámara, inicio, libro, detalle, widgets y `test/widget_test.dart` | Ejes 1-7, revisión estática | ☑ Listo en la evidencia disponible |
+| Milena Yamileth Ordoñez Leon | No registrado en la rama | No registrados | ☐ Pendiente |
+
+## 0. Preparación
+
+- [ ] Crear la rama local `auditoria-s6` a partir de la rama principal. La rama remota sí existe.
+- [x] Registrar el commit inicial que representa el estado "antes": `ad036ba`.
+- [ ] Confirmar que cada integrante trabajó únicamente sobre sus archivos o pantallas. Falta evidencia individual de Diego y Milena.
+- [x] Crear la carpeta `docs/auditoria-s6/` para guardar evidencias.
+- [ ] Definir quién será responsable de consolidar la tabla final y el PDF.
+
+## 1. Radiografía automática
+
+Guardar la salida de cada revisión en `docs/auditoria-s6/`.
+
+- [x] Registrar intento de `flutter analyze` en `docs/auditoria-s6/flutter-analyze.txt`. Resultado: bloqueado por el launcher (`crumb` no reconocido).
+- [x] Registrar intento de `flutter test` en `docs/auditoria-s6/flutter-test.txt`. Resultado: bloqueado por el launcher (`crumb` no reconocido).
+- [x] Revisar colores, estilos y APIs obsoletas. Evidencia: `eje1.txt`.
+- [x] Revisar medidas fijas y uso de `MediaQuery`. Evidencia: `eje2.txt`.
+- [x] Revisar llamadas directas a HTTP o Firebase desde pantallas. Evidencia: `eje3.txt`.
+- [x] Revisar navegación antigua y rutas escritas como texto. Evidencia: `eje4.txt` y `eje4_go.txt`.
+- [x] Revisar usos de Provider dentro de callbacks. Evidencia: `eje5.txt`.
+- [x] Identificar archivos Dart de más de 250 líneas. Evidencia: `archivos-grandes.txt`.
+- [x] Revisar claves, contraseñas, tokens o secretos en `lib/` y `assets/`. Evidencia: `eje7.txt`.
+
+## 2. Auditoría con IA de solo lectura
+
+- [ ] Auditar archivos propios de los tres integrantes. Solo Janneth está registrada.
+- [x] Confirmar que el reporte de IA no modificó archivos.
+- [x] Registrar herramienta y modelo documentados: Codex, GPT-6.
+- [x] Guardar el reporte de la IA en `docs/auditoria-s6/informe-canvas.md`.
+- [x] Incluir eje, severidad, archivo/línea o evidencia en los hallazgos.
+- [x] Separar defectos técnicos de preferencias de estilo.
+- [ ] Registrar el nivel de confianza de cada hallazgo. Falta completar por hallazgo.
+- [x] Registrar qué debe comprobarse para confirmar cada hallazgo.
+
+## 3. Verificación de hallazgos
+
+Ningún hallazgo debe entrar al informe sin comprobarse.
+
+- [x] Abrir el archivo y la línea indicada para los hallazgos documentados.
+- [x] Clasificar los resultados como **Confirmado**, **Falso positivo** o **Preferencia**.
+- [x] Incluir un falso positivo explicado: `Colors.black/white` intencional en el visor de cámara.
+- [ ] Confirmar todos los problemas visibles en la aplicación mediante teléfono o emulador.
+- [ ] Probar en teléfono o emulador los casos aplicables.
+
+### Pruebas mínimas en teléfono o emulador
+
+- [ ] Modo claro.
+- [ ] Modo oscuro.
+- [ ] Teléfono en orientación horizontal.
+- [ ] Tamaño máximo de letra del sistema.
+- [ ] Emulador de tableta o pantalla dividida.
+- [ ] Modo avión: la app muestra un error o estado controlado.
+- [ ] Cerrar sesión y presionar atrás: no se puede volver a una pantalla privada.
+- [ ] Abrir una ruta con un ID inexistente, por ejemplo `99999`.
+- [ ] Registrar una captura antes de cada corrección relevante.
+- [ ] Registrar una captura después de cada corrección relevante.
+
+## 4. Tabla grupal de hallazgos
+
+Debe existir al menos un hallazgo o evidencia de cumplimiento en cada uno de los 7 ejes.
+
+| Eje | Evidencia: línea, comando o captura | Causa en el código | Corrección | Verificación | Responsable | Severidad |
+|---|---|---|---|---|---|---|
+| Tema y contraste | `eje1.txt`, `informe-canvas.md` | Colores de cámara y tema documentados | Revisar solo colores adaptativos | Búsqueda estática; falta teléfono | Janneth | Baja / falso positivo parcial |
+| Diseño adaptable | `eje2.txt`, líneas 146-147 y 27 | Dimensiones rígidas | Usar espacio disponible | Falta horizontal/tableta | Janneth | Media / confirmado |
+| Arquitectura en capas | `archivos-grandes.txt`, 379 líneas | Vista grande mezcla responsabilidades | Separar repositorio/view model | Lectura estática | Janneth | Media / confirmado |
+| Navegación con go_router | `eje4.txt`, `eje4_go.txt` | Usa Navigator; no hay go_router | Decisión de migración | Preferencia documentada | Janneth | Baja / preferencia |
+| Estado con Provider | `eje5.txt` vacío | No hay Provider ni estado compartido detectado | No requiere corrección actual | Búsqueda estática | Janneth | Baja / preferencia |
+| Pruebas | `tests-existentes.txt`, `test/widget_test.dart` | Falta view model con fake repository | Crear prueba unitaria | flutter test bloqueado | Janneth | Media / confirmado |
+| Datos sensibles | `eje7.txt` vacío | No hubo coincidencias del patrón | Mantener revisión manual | Búsqueda estática | Janneth | Baja / cumplimiento |
+
+### Criterio de severidad
+
+- **Alta:** rompe algo visible o genera un riesgo serio: crash, texto ilegible, pantalla privada accesible o clave expuesta.
+- **Media:** degrada la calidad o dificulta escalar: lógica en la vista, rutas sueltas o arquitectura mezclada.
+- **Baja:** problema de orden, estilo o mantenimiento sin impacto visible inmediato.
+
+## 5. Issues del repositorio
+
+- [ ] Crear un issue por cada defecto confirmado de severidad alta o media. No hay issues verificables en la rama.
+- [ ] Usar una etiqueta por eje:
+  - [ ] `tema`
+  - [ ] `adaptable`
+  - [ ] `arquitectura`
+  - [ ] `navegacion`
+  - [ ] `estado`
+  - [ ] `pruebas`
+  - [ ] `seguridad`
+- [ ] Registrar el número del issue en la tabla de hallazgos. Pendiente de creación en GitHub.
+- [ ] Añadir evidencia y criterio de aceptación a cada issue.
+
+| Issue | Eje | Severidad | Responsable | Estado |
+|---|---|---|---|---|
+| #____ | __________________ | ☐ Alta ☐ Media | __________________ | ☐ Abierto ☐ En progreso ☐ Cerrado |
+| #____ | __________________ | ☐ Alta ☐ Media | __________________ | ☐ Abierto ☐ En progreso ☐ Cerrado |
+| #____ | __________________ | ☐ Alta ☐ Media | __________________ | ☐ Abierto ☐ En progreso ☐ Cerrado |
+
+## 6. Correcciones prioritarias
+
+- [ ] Cada integrante corrigió al menos un defecto de severidad alta de su parte. No hay commits posteriores al diagnóstico.
+- [ ] Si no existía un defecto alto, se corrigió uno medio.
+- [ ] Hay al menos tres correcciones prioritarias en el grupo.
+- [ ] Cada corrección está en un commit pequeño y separado.
+- [ ] El mensaje del commit cierra el issue correspondiente.
+- [ ] Al menos una corrección pertenece a arquitectura, navegación o estado.
+- [ ] Se creó un pull request hacia la rama principal. Solo existe enlace de comparación.
+
+| Corrección | Eje | Issue cerrado | Commit | Captura antes | Captura después | Responsable |
+|---|---|---|---|---|---|---|
+| __________________ | __________________ | #____ | __________________ | ☐ | ☐ | __________________ |
+| __________________ | __________________ | #____ | __________________ | ☐ | ☐ | __________________ |
+| __________________ | __________________ | #____ | __________________ | ☐ | ☐ | __________________ |
+
+## 7. Segunda medición
+
+- [ ] Ejecutar nuevamente `flutter analyze` en la rama corregida. No existe medición posterior.
+  - Advertencias finales: __________
+  - Errores finales: __________
+- [ ] Ejecutar nuevamente `flutter test`. No existe medición posterior.
+  - Pruebas exitosas finales: __________
+  - Pruebas fallidas finales: __________
+- [ ] Repetir las búsquedas automáticas de los ejes revisados.
+- [ ] Comparar líneas marcadas antes y después.
+- [ ] Registrar qué mejoró con números reales.
+- [ ] Registrar qué no mejoró y por qué.
+- [ ] Registrar qué queda como plan para la Fase II, semana 10.
+
+### Comparación antes y después
+
+| Medición | Antes | Después | Diferencia | Evidencia |
+|---|---:|---:|---:|---|
+| Advertencias de `flutter analyze` | ____ | ____ | ____ | __________________ |
+| Errores de `flutter analyze` | ____ | ____ | ____ | __________________ |
+| Pruebas exitosas | ____ | ____ | ____ | __________________ |
+| Pruebas fallidas | ____ | ____ | ____ | __________________ |
+| Líneas marcadas en tema | ____ | ____ | ____ | __________________ |
+| Líneas marcadas en diseño adaptable | ____ | ____ | ____ | __________________ |
+| Líneas marcadas en arquitectura | ____ | ____ | ____ | __________________ |
+| Líneas marcadas en navegación | ____ | ____ | ____ | __________________ |
+| Líneas marcadas en estado | ____ | ____ | ____ | __________________ |
+| Hallazgos de datos sensibles | ____ | ____ | ____ | __________________ |
+
+## Entregables finales
+
+- [x] Reportes automáticos guardados en `docs/auditoria-s6/`.
+- [x] Reporte de IA guardado en `docs/auditoria-s6/informe-canvas.md`.
+- [x] Tabla grupal de hallazgos completa en `GTA_S6_Grupo7.docx`.
+- [x] Un falso positivo explicado.
+- [ ] Issues creados para defectos altos y medios.
+- [ ] Correcciones realizadas en commits pequeños.
+- [ ] Pull request creado hacia la rama principal.
+- [ ] Comparación antes/después completada con números reales.
+- [ ] Capturas antes/después organizadas.
+- [ ] PDF de auditoría preparado para la defensa.
+- [ ] Pendientes con responsable y fecha para la Fase II.
+
+## Pendientes para la Fase II
+
+| Pendiente | Motivo | Responsable | Fecha prevista | Issue relacionado |
+|---|---|---|---|---|
+| ______________________________ | ______________________________ | __________________ | ____ / ____ / 2026 | #____ |
+| ______________________________ | ______________________________ | __________________ | ____ / ____ / 2026 | #____ |
+| ______________________________ | ______________________________ | __________________ | ____ / ____ / 2026 | #____ |
+
+**Observaciones finales:**  
+______________________________________________________________________________  
+______________________________________________________________________________  
+______________________________________________________________________________
