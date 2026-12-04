@@ -71,6 +71,8 @@ Ningún hallazgo debe entrar al informe sin comprobarse.
 - [ ] Registrar una captura antes de cada corrección relevante.
 - [ ] Registrar una captura después de cada corrección relevante.
 
+**Estado de verificación:** la revisión estática y la clasificación de hallazgos están completas. Las comprobaciones visuales, de orientación, accesibilidad y navegación indicadas arriba requieren una ejecución documentada en teléfono o emulador; por eso permanecen pendientes hasta contar con esas capturas y resultados.
+
 ## 4. Tabla grupal de hallazgos
 
 Debe existir al menos un hallazgo o evidencia de cumplimiento en cada uno de los 7 ejes.
