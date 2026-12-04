@@ -140,16 +140,28 @@ class _CameraScreenState extends State<CameraScreen>
     return Stack(
       children: [
         Center(child: CameraPreview(ctrl)),
-        // Marco guía
-        Center(
-          child: Container(
-            width: 260,
-            height: 260,
-            decoration: BoxDecoration(
-              border: Border.all(color: const Color(0xFFE59A4A), width: 3),
-              borderRadius: BorderRadius.circular(24),
-            ),
-          ),
+        // Marco guía: se adapta al espacio disponible.
+        LayoutBuilder(
+          builder: (context, constraints) {
+            final lado = (constraints.maxWidth * 0.72)
+                .clamp(140.0, 260.0)
+                .clamp(0.0, constraints.maxHeight * 0.55)
+                .toDouble();
+            return Center(
+              child: SizedBox.square(
+                dimension: lado,
+                child: DecoratedBox(
+                  decoration: BoxDecoration(
+                    border: Border.all(
+                      color: const Color(0xFFE59A4A),
+                      width: 3,
+                    ),
+                    borderRadius: BorderRadius.circular(24),
+                  ),
+                ),
+              ),
+            );
+          },
         ),
         const Positioned(
           top: 16,
