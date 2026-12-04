@@ -123,9 +123,9 @@ Debe existir al menos un hallazgo o evidencia de cumplimiento en cada uno de los
 
 | Corrección | Eje | Issue cerrado | Commit | Captura antes | Captura después | Responsable |
 |---|---|---|---|---|---|---|
-| Marco de cámara adaptable | Diseño adaptable | N/A: no se creó issue | `df352b4` | ☐ sin dispositivo | ☐ sin dispositivo | Janneth, por confirmar |
-| View model de clasificación | Arquitectura/estado | N/A: no se creó issue | `4554792` | ☐ sin dispositivo | ☐ sin dispositivo | Janneth, por confirmar |
-| Prueba con repositorio falso | Pruebas | N/A: no se creó issue | `23bbb80` | ☐ sin dispositivo | ☐ sin dispositivo | Janneth, por confirmar |
+| Marco de cámara adaptable | Diseño adaptable | N/A: no se creó issue | `df352b4` | ☐ emulador sin interfaz | ☐ emulador sin interfaz | Janneth, por confirmar |
+| View model de clasificación | Arquitectura/estado | N/A: no se creó issue | `4554792` | ☐ emulador sin interfaz | ☐ emulador sin interfaz | Janneth, por confirmar |
+| Prueba con repositorio falso | Pruebas | N/A: no se creó issue | `23bbb80` | ☐ emulador sin interfaz | ☐ emulador sin interfaz | Janneth, por confirmar |
 
 ## 7. Segunda medición
 
@@ -165,7 +165,7 @@ Debe existir al menos un hallazgo o evidencia de cumplimiento en cada uno de los
 - [x] Correcciones realizadas en commits pequeños (`df352b4`, `4554792`, `23bbb80`).
 - [ ] Pull request creado hacia la rama principal.
 - [ ] Comparación antes/después completada con números reales de Flutter; solo hay verificación estática.
-- [ ] Capturas antes/después organizadas; no existe dispositivo Android disponible.
+- [ ] Capturas antes/después organizadas; el emulador Medium Phone API 37 arrancó, pero EcoRastro no mostró interfaz.
 - [ ] PDF de auditoría preparado para la defensa.
 - [x] Pendientes con responsable y fecha para la Fase II, a más tardar semana 10.
 
