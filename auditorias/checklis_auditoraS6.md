@@ -131,12 +131,12 @@ Debe existir al menos un hallazgo o evidencia de cumplimiento en cada uno de los
 
 ## 7. Segunda medición
 
-- [ ] Ejecutar nuevamente `flutter analyze` en la rama corregida. Flutter no completó y no generó `.dart_tool/package_config.json`.
-  - Advertencias finales: __________
-  - Errores finales: __________
-- [ ] Ejecutar nuevamente `flutter test`. Flutter no completó.
-  - Pruebas exitosas finales: __________
-  - Pruebas fallidas finales: __________
+- [x] Ejecutar nuevamente `flutter analyze` en la rama corregida. Resultado: `No issues found!` (ran in 5.9s). Evidencia: `docs/auditoria-s6/flutter-analyze-segunda-medicion.txt`.
+  - Advertencias finales: 0
+  - Errores finales: 0
+- [x] Ejecutar nuevamente `flutter test`. Resultado: `All tests passed!`. Evidencia: `docs/auditoria-s6/flutter-test-segunda-medicion.txt`.
+  - Pruebas exitosas finales: 2
+  - Pruebas fallidas finales: 0
 - [x] Repetir las búsquedas automáticas de los ejes revisados.
 - [x] Comparar cambios antes y después mediante commits y búsquedas estáticas.
 - [x] Registrar qué mejoró y qué no mejoró en el informe.

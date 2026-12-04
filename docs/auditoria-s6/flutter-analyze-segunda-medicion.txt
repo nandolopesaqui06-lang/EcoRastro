@@ -1,0 +1,11 @@
+Segunda medición S6 - rama auditoria-s6
+Comando: flutter analyze --no-pub
+Fecha: 2026-12-03
+
+Salida real:
+Analyzing .audit_complete...
+No issues found! (ran in 5.9s)
+
+Advertencias: 0
+Errores: 0
+Código de salida: 0

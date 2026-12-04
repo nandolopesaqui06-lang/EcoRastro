@@ -1,0 +1,12 @@
+Segunda medición S6 - rama auditoria-s6
+Comando: flutter test --no-pub
+Fecha: 2026-12-03
+
+Salida real:
+00:00 +1: classification_view_model_test.dart: el view model delega la clasificación al repositorio falso
+00:00 +2: widget_test.dart: EcoRastro muestra la pantalla de inicio
+00:01 +2: All tests passed!
+
+Pruebas exitosas: 2
+Pruebas fallidas: 0
+Código de salida: 0

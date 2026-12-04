@@ -56,7 +56,7 @@ class _ResultScreenState extends State<ResultScreen> {
               else if (snap.hasError)
                 const Text('No se pudo analizar la imagen.')
               else
-                ..._resultado(context, snap.data!),
+                ..._resultadoWidgets(context, snap.data!),
             ],
           );
         },
@@ -64,7 +64,7 @@ class _ResultScreenState extends State<ResultScreen> {
     );
   }
 
-  List<Widget> _resultado(BuildContext context, ResultadoClasificacion r) {
+  List<Widget> _resultadoWidgets(BuildContext context, ResultadoClasificacion r) {
     final segura = r.confianza >= umbralConfianza;
     return [
       Text('Especie propuesta', style: Theme.of(context).textTheme.bodySmall),
