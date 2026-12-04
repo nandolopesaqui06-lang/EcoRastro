@@ -78,11 +78,11 @@ Debe existir al menos un hallazgo o evidencia de cumplimiento en cada uno de los
 | Eje | Evidencia: línea, comando o captura | Causa en el código | Corrección | Verificación | Responsable | Severidad |
 |---|---|---|---|---|---|---|
 | Tema y contraste | `eje1.txt`, `informe-canvas.md` | Colores de cámara y tema documentados | Revisar solo colores adaptativos | Búsqueda estática; falta teléfono | Janneth | Baja / falso positivo parcial |
-| Diseño adaptable | `eje2.txt`, líneas 146-147 y 27 | Dimensiones rígidas | Usar espacio disponible | Falta horizontal/tableta | Janneth | Media / confirmado |
-| Arquitectura en capas | `archivos-grandes.txt`, 379 líneas | Vista grande mezcla responsabilidades | Separar repositorio/view model | Lectura estática | Janneth | Media / confirmado |
+| Diseño adaptable | `eje2.txt`, líneas 146-147 y 27 | Dimensiones rígidas | Usar espacio disponible | Issue [#1](https://github.com/nandolopesaqui06-lang/EcoRastro/issues/1); evidencia y aceptación registradas | Janneth | Media / confirmado |
+| Arquitectura en capas | `archivos-grandes.txt`, 379 líneas | Vista grande mezcla responsabilidades | Separar repositorio/view model | Issue [#2](https://github.com/nandolopesaqui06-lang/EcoRastro/issues/2); evidencia y aceptación registradas | Janneth | Media / confirmado |
 | Navegación con go_router | `eje4.txt`, `eje4_go.txt` | Usa Navigator; no hay go_router | Decisión de migración | Preferencia documentada | Janneth | Baja / preferencia |
 | Estado con Provider | `eje5.txt` vacío | No hay Provider ni estado compartido detectado | No requiere corrección actual | Búsqueda estática | Janneth | Baja / preferencia |
-| Pruebas | `tests-existentes.txt`, `test/widget_test.dart` | Falta view model con fake repository | Crear prueba unitaria | flutter test bloqueado | Janneth | Media / confirmado |
+| Pruebas | `tests-existentes.txt`, `test/widget_test.dart` | Falta view model con fake repository | Crear prueba unitaria | Issue [#3](https://github.com/nandolopesaqui06-lang/EcoRastro/issues/3); evidencia y aceptación registradas | Janneth | Media / confirmado |
 | Datos sensibles | `eje7.txt` vacío | No hubo coincidencias del patrón | Mantener revisión manual | Búsqueda estática | Janneth | Baja / cumplimiento |
 
 ### Criterio de severidad
@@ -93,21 +93,23 @@ Debe existir al menos un hallazgo o evidencia de cumplimiento en cada uno de los
 
 ## 5. Issues del repositorio
 
-- [ ] Crear un issue por cada defecto confirmado de severidad alta o media. No hay issues verificables en la rama.
-- [ ] Usar una etiqueta por eje:
+- [x] Crear un issue por cada defecto confirmado de severidad alta o media. Se crearon los issues #1, #2 y #3 en GitHub.
+- [x] Usar una etiqueta por eje:
   - [ ] `tema`
-  - [ ] `adaptable`
-  - [ ] `arquitectura`
+  - [x] `adaptable`
+  - [x] `arquitectura`
   - [ ] `navegacion`
   - [ ] `estado`
-  - [ ] `pruebas`
+  - [x] `pruebas`
   - [ ] `seguridad`
-- [ ] Registrar el número del issue en la tabla de hallazgos. Pendiente de creación en GitHub.
-- [ ] Añadir evidencia y criterio de aceptación a cada issue.
+- [x] Registrar el número del issue en la tabla de hallazgos.
+- [x] Añadir evidencia y criterio de aceptación a cada issue.
 
 | Issue | Eje | Severidad | Responsable | Estado |
 |---|---|---|---|---|
-| #____ | __________________ | ☐ Alta ☐ Media | __________________ | ☐ Abierto ☐ En progreso ☐ Cerrado |
+| [#1](https://github.com/nandolopesaqui06-lang/EcoRastro/issues/1) | Adaptable | Media | Janneth | Abierto |
+| [#2](https://github.com/nandolopesaqui06-lang/EcoRastro/issues/2) | Arquitectura | Media | Janneth | Abierto |
+| [#3](https://github.com/nandolopesaqui06-lang/EcoRastro/issues/3) | Pruebas | Media | Janneth | Abierto |
 | #____ | __________________ | ☐ Alta ☐ Media | __________________ | ☐ Abierto ☐ En progreso ☐ Cerrado |
 | #____ | __________________ | ☐ Alta ☐ Media | __________________ | ☐ Abierto ☐ En progreso ☐ Cerrado |
 
@@ -123,9 +125,9 @@ Debe existir al menos un hallazgo o evidencia de cumplimiento en cada uno de los
 
 | Corrección | Eje | Issue cerrado | Commit | Captura antes | Captura después | Responsable |
 |---|---|---|---|---|---|---|
-| Marco de cámara adaptable | Diseño adaptable | N/A: no se creó issue | `df352b4` | ☐ emulador sin interfaz | ☐ emulador sin interfaz | Janneth, por confirmar |
-| View model de clasificación | Arquitectura/estado | N/A: no se creó issue | `4554792` | ☐ emulador sin interfaz | ☐ emulador sin interfaz | Janneth, por confirmar |
-| Prueba con repositorio falso | Pruebas | N/A: no se creó issue | `23bbb80` | ☐ emulador sin interfaz | ☐ emulador sin interfaz | Janneth, por confirmar |
+| Marco de cámara adaptable | Diseño adaptable | [#1](https://github.com/nandolopesaqui06-lang/EcoRastro/issues/1) | `df352b4` | ☐ emulador sin interfaz | ☐ emulador sin interfaz | Janneth, por confirmar |
+| View model de clasificación | Arquitectura/estado | [#2](https://github.com/nandolopesaqui06-lang/EcoRastro/issues/2) | `4554792` | ☐ emulador sin interfaz | ☐ emulador sin interfaz | Janneth, por confirmar |
+| Prueba con repositorio falso | Pruebas | [#3](https://github.com/nandolopesaqui06-lang/EcoRastro/issues/3) | `23bbb80` | ☐ emulador sin interfaz | ☐ emulador sin interfaz | Janneth, por confirmar |
 
 ## 7. Segunda medición
 
@@ -161,7 +163,7 @@ Debe existir al menos un hallazgo o evidencia de cumplimiento en cada uno de los
 - [x] Reporte de IA guardado en `docs/auditoria-s6/informe-canvas.md`.
 - [x] Tabla grupal de hallazgos completa en `GTA_S6_Grupo7.docx`.
 - [x] Un falso positivo explicado.
-- [ ] Issues creados para defectos altos y medios.
+- [x] Issues creados para defectos medios: [#1](https://github.com/nandolopesaqui06-lang/EcoRastro/issues/1), [#2](https://github.com/nandolopesaqui06-lang/EcoRastro/issues/2) y [#3](https://github.com/nandolopesaqui06-lang/EcoRastro/issues/3).
 - [x] Correcciones realizadas en commits pequeños (`df352b4`, `4554792`, `23bbb80`).
 - [ ] Pull request creado hacia la rama principal.
 - [ ] Comparación antes/después completada con números reales de Flutter; solo hay verificación estática.
