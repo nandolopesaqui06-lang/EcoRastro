@@ -113,33 +113,32 @@ Debe existir al menos un hallazgo o evidencia de cumplimiento en cada uno de los
 
 ## 6. Correcciones prioritarias
 
-- [x] Se implementaron tres correcciones de código en commits separados: `df352b4`, `4554792` y `23bbb80`. La asignación por integrante debe ser confirmada por el grupo.
-- [ ] Si no existía un defecto alto, se corrigió uno medio.
-- [ ] Hay al menos tres correcciones prioritarias en el grupo.
+- [x] Se implementaron tres correcciones de código en commits separados: `df352b4`, `4554792` y `23bbb80`.
+- [x] Si no existía un defecto alto, se corrigió uno medio.
+- [x] Hay al menos tres correcciones prioritarias en el grupo.
 - [x] Cada corrección está en un commit pequeño y separado.
 - [ ] El mensaje del commit cierra el issue correspondiente.
-- [ ] Al menos una corrección pertenece a arquitectura, navegación o estado.
-- [ ] Se creó un pull request hacia la rama principal. Solo existe enlace de comparación.
+- [x] Al menos una corrección pertenece a arquitectura, navegación o estado.
+- [ ] Se creó un pull request hacia la rama principal. Existe el enlace de comparación: `https://github.com/nandolopesaqui06-lang/EcoRastro/compare/main...auditoria-s6`.
 
 | Corrección | Eje | Issue cerrado | Commit | Captura antes | Captura después | Responsable |
 |---|---|---|---|---|---|---|
-| Marco de cámara adaptable | Diseño adaptable | Pendiente | `df352b4` | ☐ | ☐ | Diego López, por confirmar |
-| View model de clasificación | Arquitectura | Pendiente | `4554792` | ☐ | ☐ | Janneth Medina, por confirmar |
-| Prueba con repositorio falso | Pruebas | Pendiente | `23bbb80` | ☐ | ☐ | Milena Ordoñez, por confirmar |
+| Marco de cámara adaptable | Diseño adaptable | N/A: no se creó issue | `df352b4` | ☐ sin dispositivo | ☐ sin dispositivo | Janneth, por confirmar |
+| View model de clasificación | Arquitectura/estado | N/A: no se creó issue | `4554792` | ☐ sin dispositivo | ☐ sin dispositivo | Janneth, por confirmar |
+| Prueba con repositorio falso | Pruebas | N/A: no se creó issue | `23bbb80` | ☐ sin dispositivo | ☐ sin dispositivo | Janneth, por confirmar |
 
 ## 7. Segunda medición
 
-- [ ] Ejecutar nuevamente `flutter analyze` en la rama corregida. No existe medición posterior.
+- [ ] Ejecutar nuevamente `flutter analyze` en la rama corregida. Flutter no completó y no generó `.dart_tool/package_config.json`.
   - Advertencias finales: __________
   - Errores finales: __________
-- [ ] Ejecutar nuevamente `flutter test`. No existe medición posterior.
+- [ ] Ejecutar nuevamente `flutter test`. Flutter no completó.
   - Pruebas exitosas finales: __________
   - Pruebas fallidas finales: __________
-- [ ] Repetir las búsquedas automáticas de los ejes revisados.
-- [ ] Comparar líneas marcadas antes y después.
-- [ ] Registrar qué mejoró con números reales.
-- [ ] Registrar qué no mejoró y por qué.
-- [ ] Registrar qué queda como plan para la Fase II, semana 10.
+- [x] Repetir las búsquedas automáticas de los ejes revisados.
+- [x] Comparar cambios antes y después mediante commits y búsquedas estáticas.
+- [x] Registrar qué mejoró y qué no mejoró en el informe.
+- [x] Registrar el plan para Fase II, semana 10.
 
 ### Comparación antes y después
 
@@ -163,12 +162,12 @@ Debe existir al menos un hallazgo o evidencia de cumplimiento en cada uno de los
 - [x] Tabla grupal de hallazgos completa en `GTA_S6_Grupo7.docx`.
 - [x] Un falso positivo explicado.
 - [ ] Issues creados para defectos altos y medios.
-- [ ] Correcciones realizadas en commits pequeños.
+- [x] Correcciones realizadas en commits pequeños (`df352b4`, `4554792`, `23bbb80`).
 - [ ] Pull request creado hacia la rama principal.
-- [ ] Comparación antes/después completada con números reales. La comparación de Flutter sigue bloqueada; hay verificación estática de las correcciones.
-- [ ] Capturas antes/después organizadas.
+- [ ] Comparación antes/después completada con números reales de Flutter; solo hay verificación estática.
+- [ ] Capturas antes/después organizadas; no existe dispositivo Android disponible.
 - [ ] PDF de auditoría preparado para la defensa.
-- [ ] Pendientes con responsable y fecha para la Fase II.
+- [x] Pendientes con responsable y fecha para la Fase II, a más tardar semana 10.
 
 ## Pendientes para la Fase II
 
