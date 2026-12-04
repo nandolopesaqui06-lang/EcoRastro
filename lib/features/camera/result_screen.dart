@@ -2,30 +2,52 @@ import 'dart:io';
 
 import 'package:flutter/material.dart';
 
+import 'classification_repository.dart';
+import 'classification_view_model.dart';
 import 'classifier.dart';
 
-class ResultScreen extends StatelessWidget {
+class ResultScreen extends StatefulWidget {
   final String rutaFoto;
-  const ResultScreen({super.key, required this.rutaFoto});
+  final ClassificationRepository repository;
+
+  const ResultScreen({
+    super.key,
+    required this.rutaFoto,
+    this.repository = const ClassifierClassificationRepository(),
+  });
+
+  @override
+  State<ResultScreen> createState() => _ResultScreenState();
+}
+
+class _ResultScreenState extends State<ResultScreen> {
+  late final ClassificationViewModel _viewModel;
+  late final Future<ResultadoClasificacion> _resultado;
 
   static const umbralConfianza = 0.70;
+
+  @override
+  void initState() {
+    super.initState();
+    _viewModel = ClassificationViewModel(widget.repository);
+    _resultado = _viewModel.classify(widget.rutaFoto);
+  }
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(title: const Text('Resultado')),
       body: FutureBuilder<ResultadoClasificacion>(
-        future: ClasificadorEspecies().clasificar(rutaFoto),
+        future: _resultado,
         builder: (context, snap) {
           return ListView(
             padding: const EdgeInsets.all(20),
             children: [
-              ClipRRect(
-                borderRadius: BorderRadius.circular(16),
-                child: Image.file(
-                  File(rutaFoto),
-                  height: 300,
-                  fit: BoxFit.cover,
+              AspectRatio(
+                aspectRatio: 4 / 3,
+                child: ClipRRect(
+                  borderRadius: BorderRadius.circular(16),
+                  child: Image.file(File(widget.rutaFoto), fit: BoxFit.cover),
                 ),
               ),
               const SizedBox(height: 20),
