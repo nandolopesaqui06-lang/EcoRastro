@@ -73,3 +73,13 @@ Completar por integrante en las pantallas asignadas, adjuntando capturas y anota
 - `flutter-comando.txt`, `flutter-analyze.txt`, `flutter-test.txt`
 - `eje1.txt`, `eje2.txt`, `eje3.txt`, `eje4.txt`, `eje4_go.txt`, `eje5.txt`, `eje7.txt`
 - `archivos-grandes.txt`, `tests-existentes.txt`
+
+## Actualización posterior a la auditoría
+
+Se implementaron correcciones en la rama `auditoria-s6`:
+
+- `df352b4`: marco de cámara adaptable con `LayoutBuilder`.
+- `4554792`: clasificación fuera de `build()` mediante repositorio y view model inyectables; imagen de resultado con `AspectRatio`.
+- `23bbb80`: prueba unitaria del view model con `FakeClassificationRepository`.
+
+La verificación de `flutter analyze` y `flutter test` sigue pendiente porque el launcher local no completa y no genera `.dart_tool/package_config.json`. Tampoco hay capturas físicas antes/después, issues externos ni pull request verificables.

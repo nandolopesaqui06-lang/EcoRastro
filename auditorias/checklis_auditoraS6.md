@@ -113,19 +113,19 @@ Debe existir al menos un hallazgo o evidencia de cumplimiento en cada uno de los
 
 ## 6. Correcciones prioritarias
 
-- [ ] Cada integrante corrigió al menos un defecto de severidad alta de su parte. No hay commits posteriores al diagnóstico.
+- [x] Se implementaron tres correcciones de código en commits separados: `df352b4`, `4554792` y `23bbb80`. La asignación por integrante debe ser confirmada por el grupo.
 - [ ] Si no existía un defecto alto, se corrigió uno medio.
 - [ ] Hay al menos tres correcciones prioritarias en el grupo.
-- [ ] Cada corrección está en un commit pequeño y separado.
+- [x] Cada corrección está en un commit pequeño y separado.
 - [ ] El mensaje del commit cierra el issue correspondiente.
 - [ ] Al menos una corrección pertenece a arquitectura, navegación o estado.
 - [ ] Se creó un pull request hacia la rama principal. Solo existe enlace de comparación.
 
 | Corrección | Eje | Issue cerrado | Commit | Captura antes | Captura después | Responsable |
 |---|---|---|---|---|---|---|
-| __________________ | __________________ | #____ | __________________ | ☐ | ☐ | __________________ |
-| __________________ | __________________ | #____ | __________________ | ☐ | ☐ | __________________ |
-| __________________ | __________________ | #____ | __________________ | ☐ | ☐ | __________________ |
+| Marco de cámara adaptable | Diseño adaptable | Pendiente | `df352b4` | ☐ | ☐ | Diego López, por confirmar |
+| View model de clasificación | Arquitectura | Pendiente | `4554792` | ☐ | ☐ | Janneth Medina, por confirmar |
+| Prueba con repositorio falso | Pruebas | Pendiente | `23bbb80` | ☐ | ☐ | Milena Ordoñez, por confirmar |
 
 ## 7. Segunda medición
 
@@ -165,7 +165,7 @@ Debe existir al menos un hallazgo o evidencia de cumplimiento en cada uno de los
 - [ ] Issues creados para defectos altos y medios.
 - [ ] Correcciones realizadas en commits pequeños.
 - [ ] Pull request creado hacia la rama principal.
-- [ ] Comparación antes/después completada con números reales.
+- [ ] Comparación antes/después completada con números reales. La comparación de Flutter sigue bloqueada; hay verificación estática de las correcciones.
 - [ ] Capturas antes/después organizadas.
 - [ ] PDF de auditoría preparado para la defensa.
 - [ ] Pendientes con responsable y fecha para la Fase II.
