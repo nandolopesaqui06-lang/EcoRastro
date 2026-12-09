@@ -27,7 +27,8 @@ class _BookScreenState extends State<BookScreen> {
     final consulta = _busqueda.trim().toLowerCase();
     return _especies.where((especie) {
       final coincideCategoria = especie.categoria == _categoria;
-      final coincideBusqueda = consulta.isEmpty ||
+      final coincideBusqueda =
+          consulta.isEmpty ||
           especie.nombre.toLowerCase().contains(consulta) ||
           especie.detalle.toLowerCase().contains(consulta);
       return coincideCategoria && coincideBusqueda;
@@ -47,7 +48,13 @@ class _BookScreenState extends State<BookScreen> {
       0.9,
       1.15,
     );
+    final media = MediaQuery.of(context);
+    final isLandscape = media.orientation == Orientation.landscape;
+    final isVeryNarrow = media.size.width < 360;
+    final isCompactHeight = media.size.height < 700;
+    final keyboardInset = media.viewInsets.bottom;
     final colorScheme = Theme.of(context).colorScheme;
+    final textTheme = Theme.of(context).textTheme;
     final descubiertas = _especies.where((item) => item.descubierta).length;
     final progreso = _especies.isEmpty ? 0.0 : descubiertas / _especies.length;
     final paginas = (especies.length / _porPagina).ceil();
@@ -110,20 +117,20 @@ class _BookScreenState extends State<BookScreen> {
                             fontWeight: FontWeight.w600,
                             fontSize: responsiveFontSize(context, 14),
                           ),
-                        ],
-                      ),
-                      const SizedBox(height: 6),
-                      ClipRRect(
-                        borderRadius: BorderRadius.circular(20),
-                        child: LinearProgressIndicator(
-                          value: .6,
-                          minHeight: 10,
-                          backgroundColor: colorScheme.surfaceContainerHighest,
-                          color: colorScheme.primary,
                         ),
+                      ],
+                    ),
+                    const SizedBox(height: 6),
+                    ClipRRect(
+                      borderRadius: BorderRadius.circular(20),
+                      child: LinearProgressIndicator(
+                        value: progreso,
+                        minHeight: 10,
+                        backgroundColor: colorScheme.surfaceContainerHighest,
+                        color: colorScheme.primary,
                       ),
-                      const SizedBox(height: 14),
-                    ],
+                    ),
+                    const SizedBox(height: 14),
                     Align(
                       alignment: Alignment.centerLeft,
                       child: ConstrainedBox(
@@ -168,16 +175,6 @@ class _BookScreenState extends State<BookScreen> {
                             });
                           },
                         ),
-                      ],
-                    ),
-                    const SizedBox(height: 6),
-                    ClipRRect(
-                      borderRadius: BorderRadius.circular(20),
-                      child: LinearProgressIndicator(
-                        value: progreso,
-                        minHeight: 10,
-                        backgroundColor: colorScheme.surfaceContainerHighest,
-                        color: colorScheme.primary,
                       ),
                     ),
                     const SizedBox(height: 12),
@@ -233,11 +230,11 @@ class _BookScreenState extends State<BookScreen> {
                               // cerca de 260 dp para conservar una lectura cómoda.
                               gridDelegate:
                                   const SliverGridDelegateWithMaxCrossAxisExtent(
-                                maxCrossAxisExtent: 260,
-                                crossAxisSpacing: 12,
-                                mainAxisSpacing: 12,
-                                childAspectRatio: 1.08,
-                              ),
+                                    maxCrossAxisExtent: 260,
+                                    crossAxisSpacing: 12,
+                                    mainAxisSpacing: 12,
+                                    childAspectRatio: 1.08,
+                                  ),
                               itemBuilder: (context, index) => TarjetaEspecie(
                                 especie: visibles[index],
                                 escalaTexto: escalaTexto,
