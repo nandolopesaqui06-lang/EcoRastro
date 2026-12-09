@@ -1,0 +1,6 @@
+92 lib\features\home\home_screen.dart
+94 lib\features\libros\widgets\tarjeta_especie.dart
+144 lib\features\libros\data\especies_data.dart
+183 lib\features\camera\camera_screen.dart
+205 lib\features\libros\book_screen.dart
+379 lib\features\book\book_screen.dart

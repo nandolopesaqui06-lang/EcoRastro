@@ -1,0 +1,9 @@
+lib\features\book\book_screen.dart:253:final actualizada = await Navigator.of(context).push<Especie>(
+lib\features\book\book_screen.dart:254:MaterialPageRoute(builder: (_) => SpeciesDetailScreen(especie: especie)),
+lib\features\camera\camera_screen.dart:81:await Navigator.push(
+lib\features\camera\camera_screen.dart:83:MaterialPageRoute(builder: (_) => ResultScreen(rutaFoto: foto.path)),
+lib\features\home\home_screen.dart:36:onPressed: () => Navigator.push(
+lib\features\home\home_screen.dart:38:MaterialPageRoute(builder: (_) => const CameraScreen()),
+lib\features\libros\book_screen.dart:193:final actualizada = await Navigator.of(context).push<Especie>(
+lib\features\libros\book_screen.dart:194:MaterialPageRoute(builder: (_) => SpeciesDetailScreen(especie: especie)),
+lib\features\libros\species_detail_screen.dart:27:Navigator.of(context).pop(widget.especie.copyWith(favorita: _favorita));
