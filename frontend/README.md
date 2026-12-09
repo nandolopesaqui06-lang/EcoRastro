@@ -16,9 +16,16 @@ Se conectó la lista del libro de especies con una pantalla de detalle:
 Con Flutter instalado, ejecuta:
 
 ```bash
+cd frontend
 flutter pub get
 flutter run
 ```
+
+La raíz del repositorio no es un proyecto Flutter; el `pubspec.yaml` está dentro de esta carpeta.
+
+## Estructura para crecer
+
+Cada funcionalidad está aislada en `lib/features`. En el módulo `libros`, la pantalla consume el contrato `EspecieRepository` ubicado en `domain/`; la implementación actual (`data/asset_especie_repository.dart`) lee el CSV. Para cambiar a una API o base de datos, agrega otra implementación del contrato sin acoplarla a la pantalla. Las reglas de búsqueda y filtros viven en `domain/filtro_especies.dart`, por lo que pueden probarse y extenderse de forma independiente.
 
 ## Acceso
 

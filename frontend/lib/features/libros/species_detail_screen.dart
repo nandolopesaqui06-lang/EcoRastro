@@ -31,6 +31,7 @@ class _SpeciesDetailScreenState extends State<SpeciesDetailScreen> {
     final especie = widget.especie;
     final ancho = MediaQuery.sizeOf(context).width;
     final escalaTexto = (ancho / 390).clamp(0.9, 1.15);
+    final colors = Theme.of(context).colorScheme;
 
     return Scaffold(
       appBar: AppBar(
@@ -91,7 +92,7 @@ class _SpeciesDetailScreenState extends State<SpeciesDetailScreen> {
               label: Text(especie.categoria),
               visualDensity: VisualDensity.compact,
               side: BorderSide.none,
-              backgroundColor: Theme.of(context).colorScheme.primaryContainer,
+              backgroundColor: colors.primaryContainer,
             ),
           ),
           const SizedBox(height: 4),
@@ -105,7 +106,7 @@ class _SpeciesDetailScreenState extends State<SpeciesDetailScreen> {
             especie.nombreCientifico,
             style: Theme.of(context).textTheme.titleMedium?.copyWith(
               fontStyle: FontStyle.italic,
-              color: Theme.of(context).colorScheme.onSurfaceVariant,
+              color: colors.onSurfaceVariant,
             ),
           ),
           const SizedBox(height: 18),
@@ -117,26 +118,30 @@ class _SpeciesDetailScreenState extends State<SpeciesDetailScreen> {
                 children: [
                   Text('Ficha de identificación',
                       style: Theme.of(context).textTheme.titleMedium?.copyWith(
-                        fontWeight: FontWeight.w800,
-                      )),
+                            fontWeight: FontWeight.w800,
+                          )),
                   const SizedBox(height: 14),
                   _DatoFicha(etiqueta: 'Nombre común', valor: especie.nombre),
                   _DatoFicha(
-                    etiqueta: 'Nombre científico',
-                    valor: especie.nombreCientifico,
-                  ),
+                      etiqueta: 'Nombre científico', valor: especie.nombreCientifico),
                   _DatoFicha(etiqueta: 'Familia', valor: especie.familia),
                   _DatoFicha(etiqueta: 'Orden', valor: especie.orden),
+                  if (especie.estadoConservacion.isNotEmpty)
+                    _DatoFicha(etiqueta: 'Conservación', valor: especie.estadoConservacion),
+                  if (especie.frecuencia.isNotEmpty)
+                    _DatoFicha(etiqueta: 'Frecuencia', valor: especie.frecuencia),
+                  if (especie.dondeAparece.isNotEmpty)
+                    _DatoFicha(etiqueta: 'Ubicación', valor: especie.dondeAparece),
                   const SizedBox(height: 8),
                   Text(especie.descripcion,
                       style: Theme.of(context).textTheme.bodyMedium?.copyWith(
-                        height: 1.45,
-                      )),
+                            height: 1.45,
+                          )),
                 ],
               ),
             ),
           ),
-          if (especie.categoria == 'Flora') ...[
+          if (especie.esFlora) ...[
             const SizedBox(height: 14),
             Card(
               child: Padding(
@@ -146,8 +151,8 @@ class _SpeciesDetailScreenState extends State<SpeciesDetailScreen> {
                   children: [
                     Text('Usos y seguridad',
                         style: Theme.of(context).textTheme.titleMedium?.copyWith(
-                          fontWeight: FontWeight.w800,
-                        )),
+                              fontWeight: FontWeight.w800,
+                            )),
                     const SizedBox(height: 12),
                     _EstadoUso(
                       etiqueta: 'Comestible',
@@ -165,17 +170,51 @@ class _SpeciesDetailScreenState extends State<SpeciesDetailScreen> {
                       icono: Icons.warning_amber_rounded,
                       esRiesgo: true,
                     ),
+                    if (especie.tipoFlora.isNotEmpty) ...[
+                      const SizedBox(height: 12),
+                      _DatoFicha(etiqueta: 'Tipo / Uso', valor: especie.tipoFlora),
+                    ],
                     const SizedBox(height: 8),
                     Text(
                       'Información educativa. No uses una identificación automática para consumir o preparar plantas.',
                       style: Theme.of(context).textTheme.bodySmall?.copyWith(
-                        color: Theme.of(context).colorScheme.onSurfaceVariant,
-                      ),
+                            color: colors.onSurfaceVariant,
+                          ),
                     ),
                   ],
                 ),
               ),
             ),
+          ] else ...[
+            if (especie.dieta.isNotEmpty ||
+                especie.estadoConservacion.isNotEmpty ||
+                especie.frecuencia.isNotEmpty ||
+                especie.dondeAparece.isNotEmpty) ...[
+              const SizedBox(height: 14),
+              Card(
+                child: Padding(
+                  padding: const EdgeInsets.all(16),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text('Información adicional',
+                          style: Theme.of(context).textTheme.titleMedium?.copyWith(
+                                fontWeight: FontWeight.w800,
+                              )),
+                      const SizedBox(height: 12),
+                      if (especie.dieta.isNotEmpty)
+                        _DatoFicha(etiqueta: 'Dieta', valor: especie.dieta),
+                      if (especie.estadoConservacion.isNotEmpty)
+                        _DatoFicha(etiqueta: 'Conservación', valor: especie.estadoConservacion),
+                      if (especie.frecuencia.isNotEmpty)
+                        _DatoFicha(etiqueta: 'Frecuencia', valor: especie.frecuencia),
+                      if (especie.dondeAparece.isNotEmpty)
+                        _DatoFicha(etiqueta: 'Ubicación', valor: especie.dondeAparece),
+                    ],
+                  ),
+                ),
+              ),
+            ],
           ],
           const SizedBox(height: 20),
           ResumenFavorito(esFavorita: _favorita),
@@ -199,24 +238,24 @@ class _DatoFicha extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => Padding(
-    padding: const EdgeInsets.only(bottom: 9),
-    child: Row(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: [
-        SizedBox(
-          width: 132,
-          child: Text(etiqueta,
-              style: Theme.of(context).textTheme.labelLarge?.copyWith(
-                color: Theme.of(context).colorScheme.onSurfaceVariant,
-              )),
+        padding: const EdgeInsets.only(bottom: 9),
+        child: Row(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            SizedBox(
+              width: 132,
+              child: Text(etiqueta,
+                  style: Theme.of(context).textTheme.labelLarge?.copyWith(
+                        color: Theme.of(context).colorScheme.onSurfaceVariant,
+                      )),
+            ),
+            Expanded(
+              child: Text(valor,
+                  style: const TextStyle(fontWeight: FontWeight.w600)),
+            ),
+          ],
         ),
-        Expanded(
-          child: Text(valor,
-              style: const TextStyle(fontWeight: FontWeight.w600)),
-        ),
-      ],
-    ),
-  );
+      );
 }
 
 class _EstadoUso extends StatelessWidget {
@@ -269,9 +308,20 @@ class _EstadoUso extends StatelessWidget {
 }
 
 IconData _iconoCategoria(String categoria) => switch (categoria) {
-  'Aves' => Icons.flutter_dash_rounded,
-  'Mamíferos' => Icons.pets_rounded,
-  'Anfibios' => Icons.water_drop_rounded,
-  'Flora' => Icons.eco_rounded,
-  _ => Icons.eco_rounded,
-};
+      'Aves' => Icons.flutter_dash_rounded,
+      'Mamíferos' => Icons.pets_rounded,
+      'Mamífero' => Icons.pets_rounded,
+      'Anfibios' => Icons.water_drop_rounded,
+      'Anfibio' => Icons.water_drop_rounded,
+      'Reptil' => Icons.catching_pokemon_rounded,
+      'Planta' => Icons.eco_rounded,
+      'Planta vascular' => Icons.eco_rounded,
+      'Hongos' => Icons.grass_rounded,
+      'Pez' => Icons.sailing_rounded,
+      'Insecto' => Icons.bug_report_rounded,
+      'Aracnido' => Icons.bug_report_rounded,
+      'Molusco' => Icons.scatter_plot_rounded,
+      'Flora' => Icons.eco_rounded,
+      'Fauna' => Icons.pets_rounded,
+      _ => Icons.eco_rounded,
+    };

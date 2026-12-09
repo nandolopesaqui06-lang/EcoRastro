@@ -36,6 +36,9 @@ dependencies:
   cupertino_icons: ^1.0.8
   camera: ^0.12.2
   record: ^7.2.0
+  flutter_map: ^8.4.0
+  latlong2: ^0.9.1
+  google_fonts: ^8.2.1
 
 dev_dependencies:
   flutter_test:
@@ -53,6 +56,9 @@ dev_dependencies:
 
 # The following section is specific to Flutter packages.
 flutter:
+
+  assets:
+    - data/dataset_flora_fauna.csv
 
   # The following line ensures that the Material Icons font is
   # included with your application, so that you can use the icons in

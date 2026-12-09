@@ -3,7 +3,7 @@ import 'package:flutter/material.dart';
 import '../features/home/home_screen.dart';
 import '../features/camera/camera_screen.dart';
 import '../features/libros/book_screen.dart';
-import '../features/map/map_screen.dart';
+import '../features/mapa/mapa_screen.dart';
 import '../features/audio/bird_sound_screen.dart';
 
 class AppShell extends StatefulWidget {
@@ -44,7 +44,7 @@ class _AppShellState extends State<AppShell> {
             onClose: () => setState(() => _indice = 0),
           ),
           const BookScreen(),
-          const MapScreen(),
+          const MapaScreen(),
           BirdSoundScreen(isActive: _indice == 4),
         ],
       ),

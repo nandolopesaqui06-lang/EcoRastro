@@ -6,10 +6,16 @@ class Especie {
     required this.color,
     required this.descubierta,
     this.favorita = false,
-    this.nombreCientifico = 'Pendiente de confirmar',
-    this.familia = 'Pendiente de confirmar',
-    this.orden = 'Pendiente de confirmar',
-    this.descripcion = 'Información de la especie pendiente de validar.',
+    this.nombreCientifico = '',
+    this.familia = '',
+    this.orden = '',
+    this.descripcion = '',
+    this.estadoConservacion = '',
+    this.frecuencia = '',
+    this.dondeAparece = '',
+    this.tipoFlora = '',
+    this.dieta = '',
+    this.esFlora = false,
     this.comestible = 'Sin dato verificado',
     this.medicinal = 'Sin dato verificado',
     this.venenosa = 'Sin dato verificado',
@@ -25,11 +31,19 @@ class Especie {
   final String familia;
   final String orden;
   final String descripcion;
+  final String estadoConservacion;
+  final String frecuencia;
+  final String dondeAparece;
+  final String tipoFlora;
+  final String dieta;
+  final bool esFlora;
   final String comestible;
   final String medicinal;
   final String venenosa;
 
-  Especie copyWith({bool? favorita}) => Especie(
+  Especie copyWith({
+    bool? favorita,
+  }) => Especie(
     nombre: nombre,
     categoria: categoria,
     detalle: detalle,
@@ -40,6 +54,12 @@ class Especie {
     familia: familia,
     orden: orden,
     descripcion: descripcion,
+    estadoConservacion: estadoConservacion,
+    frecuencia: frecuencia,
+    dondeAparece: dondeAparece,
+    tipoFlora: tipoFlora,
+    dieta: dieta,
+    esFlora: esFlora,
     comestible: comestible,
     medicinal: medicinal,
     venenosa: venenosa,

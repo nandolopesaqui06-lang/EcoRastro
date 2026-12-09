@@ -83,7 +83,7 @@ class TarjetaEspecie extends StatelessWidget {
               ),
             ),
             Expanded(
-              flex: 1,
+              flex: 2,
               child: Padding(
                 padding: const EdgeInsets.fromLTRB(11, 8, 8, 6),
                 child: Column(
