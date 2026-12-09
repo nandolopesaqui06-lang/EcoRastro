@@ -1,0 +1,724 @@
+Grupo,Nombre común,Nombre científico,Familia,Orden,Descripción,Estado de conservación (documento),Frecuencia (documento),Dónde aparece
+Ave,Tinamú cinéreo,Crypturellus cinereus,Tinamidae,Tinamiformes,"Gris pardo uniforme, de selva ribereña.",Preocupación menor,poco común,Anexo 4
+Ave,Tinamú pardo,Crypturellus obsoletus,Tinamidae,Tinamiformes,"Pardo rojizo, de bosque montano.",Preocupación menor,común,Anexo 4
+Ave,Tinamú chico,Crypturellus soui,Tinamidae,Tinamiformes,"El más pequeño del grupo, de matorral denso.",Preocupación menor,bastante común,Anexo 4
+Ave,Tinamú serrano,Nothocercus bonapartei,Tinamidae,Tinamiformes,"Grande, garganta rufa, de bosque nublado.",Preocupación menor,rara,Anexo 4
+Ave,Tinamú pechileonado,Nothocercus julius,Tinamidae,Tinamiformes,Cabeza rufa y garganta blanca.,Preocupación menor,común,Anexo 4
+Ave,Tinamú gris,Tinamus tao,Tinamidae,Tinamiformes,"Grande, grisáceo, de selva piemontana.",Vulnerable,rara,Anexo 4
+Ave,Cerceta andina,Anas andium,Anatidae,Anseriformes,Pato de lagunas de páramo.,Preocupación menor,bastante común,Anexo 4
+Ave,Pato torrentero,Merganetta armata,Anatidae,Anseriformes,Nada en ríos torrentosos.,Preocupación menor,bastante común,Anexo 4
+Ave,Pava carunculada,Aburria aburri,Cracidae,Galliformes,"Negra, con carúncula amarilla en la garganta.",Casi amenazada,poco común,Anexo 4
+Ave,Pava ala de hoz,Chamaepetes goudotii,Cracidae,Galliformes,Vientre rufo y piel facial azul.,Vulnerable,poco común,Anexo 4
+Ave,Pavón de Salvin,Mitu salvini,Cracidae,Galliformes,"Grande, negro, con pico rojo.",Preocupación menor,rara,Anexo 4
+Ave,Chachalaca jaspeada,Ortalis guttata,Cracidae,Galliformes,"Pecho moteado, muy ruidosa.",Preocupación menor,bastante común,Anexo 4
+Ave,Pava barbada,Penelope barbata,Cracidae,Galliformes,"Amenazada, propia del sur de Ecuador y norte de Perú.",Vulnerable,común,Anexo 4
+Ave,Corcovado carirrojo,Odontophorus gujanensis,Odontophoridae,Galliformes,Codorniz de selva con anillo ocular rojo.,Casi amenazada,desconocida,Anexo 4
+Ave,Corcovado pechirrufo,Odontophorus speciosus,Odontophoridae,Galliformes,Codorniz de bosque con pecho rufo.,Casi amenazada,poco común,Anexo 4
+Ave,Cigüeñón,Mycteria americana,Ciconiidae,Ciconiiformes,Cigüeña blanca de cabeza desnuda.,Preocupación menor,rara,Anexo 4
+Ave,Garcilla bueyera,Bubulcus ibis,Ardeidae,Pelecaniformes,"Blanca, acompaña al ganado.",Preocupación menor,rara,Anexo 4
+Ave,Garcilla estriada,Butorides striata,Ardeidae,Pelecaniformes,Garza pequeña de orillas.,Preocupación menor,bastante común,Anexo 4
+Ave,Garceta nívea,Egretta thula,Ardeidae,Pelecaniformes,"Blanca, pico negro y patas amarillas.",Preocupación menor,rara,Anexo 4
+Ave,Garza tigre oscura,Tigrisoma fasciatum,Ardeidae,Pelecaniformes,Garza barrada de ríos rápidos.,Preocupación menor,poco común,Anexo 4
+Ave,Gallinazo cabecirrojo,Cathartes aura,Cathartidae,Cathartiformes,Carroñero de cabeza roja.,Preocupación menor,común,Anexo 4
+Ave,Gallinazo cabeciamarillo mayor,Cathartes melambrotus,Cathartidae,Cathartiformes,Carroñero de selva.,Preocupación menor,bastante común,Anexo 4
+Ave,Gallinazo negro,Coragyps atratus,Cathartidae,Cathartiformes,Carroñero común.,Preocupación menor,común,Anexo 4
+Ave,Azor bicolor,Accipiter bicolor,Accipitridae,Accipitriformes,Cazador de aves en bosque.,Preocupación menor,rara,Anexo 4
+Ave,Azor pechillano,Accipiter ventralis,Accipitridae,Accipitriformes,Pequeño azor andino.,No evaluada,bastante común,Anexo 4
+Ave,Gavilán goliblanco,Buteo albigula,Accipitridae,Accipitriformes,Rapaz de altura con garganta blanca.,Preocupación menor,poco común,Anexo 4
+Ave,Gavilán colicorto,Buteo brachyurus,Accipitridae,Accipitriformes,"Planea alto, cola corta.",Preocupación menor,poco común,Anexo 4
+Ave,Gavilán campestre,Buteo magnirostris,Accipitridae,Accipitriformes,Común en bordes; sinónimo de Rupornis magnirostris.,Preocupación menor,poco común,Anexo 4
+Ave,Gavilán gris,Buteo nitidus,Accipitridae,Accipitriformes,Gris barrado.,Preocupación menor,rara,Anexo 4
+Ave,Gavilán aludo,Buteo platypterus,Accipitridae,Accipitriformes,Migratorio boreal.,Preocupación menor,poco común,Anexo 4
+Ave,Águila solitaria,Buteogallus solitarius,Accipitridae,Accipitriformes,"Grande, gris oscura, rara.",Casi amenazada,rara,Anexo 4
+Ave,Elanio tijereta,Elanoides forficatus,Accipitridae,Accipitriformes,"Cola ahorquillada, blanco y negro.",Preocupación menor,rara,Anexo 4
+Ave,Águila pechinegra,Geranoaetus melanoleucus,Accipitridae,Accipitriformes,Rapaz grande de montaña.,Preocupación menor,poco común,Anexo 4
+Ave,Gavilán variable,Geranoaetus polyosoma,Accipitridae,Accipitriformes,Rapaz de páramo de plumaje variable.,No evaluada,poco común,Anexo 4
+Ave,Elanio bidentado,Harpagus bidentatus,Accipitridae,Accipitriformes,"Pico con dos ""dientes"".",Preocupación menor,desconocida,Anexo 4
+Ave,Elanio plomizo,Ictinia plumbea,Accipitridae,Accipitriformes,"Gris, caza insectos en vuelo.",Preocupación menor,desconocida,Anexo 4
+Ave,Gavilán barrado,Morphnarchus princeps,Accipitridae,Accipitriformes,Negro con vientre barrado.,No evaluada,rara,Anexo 4
+Ave,Águila andina,Spizaetus isidori,Accipitridae,Accipitriformes,"Gran águila de bosque nublado, en peligro.",Vulnerable,poco común,Anexo 4
+Ave,Gavilán blanco,Pseudastur albicollis,Accipitridae,Accipitriformes,Blanco con marcas negras.,Preocupación menor,rara,Anexo 4
+Ave,Gavilán campestre,Rupornis magnirostris,Accipitridae,Accipitriformes,Rapaz pequeña y ruidosa de bordes.,No indicado,bastante común,Anexo 4
+Ave,Garceta sol,Eurypyga helias,Eurypygidae,Eurypygiformes,"Alas con dibujos de ""sol"" al abrirlas.",Preocupación menor,rara,Anexo 4
+Ave,Polluela cabecicastaña,Anurolimnas castaneiceps,Rallidae,Gruiformes,Ave terrestre esquiva de matorral.,Preocupación menor,bastante común,Anexo 4
+Ave,Polluela pechigrís,Laterallus exilis,Rallidae,Gruiformes,"Diminuta, de pastizales húmedos.",Preocupación menor,desconocida,Anexo 4
+Ave,Rascón negruzco,Pardirallus nigricans,Rallidae,Gruiformes,Vive en vegetación pantanosa.,Preocupación menor,rara,Anexo 4
+Ave,Andarríos coleador,Actitis macularius,Scolopacidae,Charadriiformes,"Migratorio, balancea la cola.",Preocupación menor,poco común,Anexo 4
+Ave,Playero de Baird,Calidris bairdii,Scolopacidae,Charadriiformes,"Migratorio, llega a lagunas altas.",Preocupación menor,rara,Anexo 4
+Ave,Playero pectoral,Calidris melanotos,Scolopacidae,Charadriiformes,"Migratorio, pecho estriado.",Preocupación menor,bastante común,Anexo 4
+Ave,Becasina imperial,Gallinago imperialis,Scolopacidae,Charadriiformes,"Rara, del límite del bosque.",Casi amenazada,bastante común,Anexo 4
+Ave,Becasina andina,Gallinago jamesoni,Scolopacidae,Charadriiformes,De turberas de páramo.,Preocupación menor,bastante común,Anexo 4
+Ave,Becasina paramera,Gallinago nobilis,Scolopacidae,Charadriiformes,"Pico muy largo, de humedales altos.",Casi amenazada,poco común,Anexo 4
+Ave,Gaviota andina,Chroicocephalus serranus,Laridae,Charadriiformes,Gaviota de lagunas de altura.,No evaluada,bastante común,Anexo 4
+Ave,Tortolita pechimarrón,Claravis mondetoura,Columbidae,Columbiformes,Asociada a bambúes.,Preocupación menor,rara,Anexo 4
+Ave,Paloma collareja,Columba fasciata,Columbidae,Columbiformes,Sinónimo de Patagioenas fasciata.,Preocupación menor,común,Anexo 4
+Ave,Paloma perdiz goliblanca,Geotrygon frenata,Columbidae,Columbiformes,"Terrestre, de bosque montano.",Preocupación menor,común,Anexo 4
+Ave,Paloma perdiz rojiza,Geotrygon montana,Columbidae,Columbiformes,"Terrestre, color canela.",Preocupación menor,poco común,Anexo 4
+Ave,Paloma perdiz zafiro,Geotrygon saphirina,Columbidae,Columbiformes,"Terrestre, con brillo azulado.",Vulnerable,desconocida,Anexo 4
+Ave,Paloma frentigrís,Leptotila rufaxilla,Columbidae,Columbiformes,De bordes de selva.,Preocupación menor,bastante común,Anexo 4
+Ave,Paloma collareja,Patagioenas fasciata,Columbidae,Columbiformes,"Bandadas en bosque andino, collar blanco.",Preocupación menor,poco común,Anexo 4
+Ave,Paloma plomiza,Patagioenas plumbea,Columbidae,Columbiformes,"Oscura, canto característico.",Preocupación menor,poco común,Anexo 4
+Ave,Paloma escamosa,Patagioenas speciosa,Columbidae,Columbiformes,Cuello escamado.,Preocupación menor,rara,Anexo 4
+Ave,Paloma rojiza,Patagioenas subvinacea,Columbidae,Columbiformes,"Vinácea, de dosel.",Vulnerable,poco común,Anexo 4
+Ave,Cuco menudo,Coccycua minuta,Cuculidae,Cuculiformes,"Pequeño, rufo, de orillas.",Preocupación menor,desconocida,Anexo 4
+Ave,Garrapatero piquiliso,Crotophaga ani,Cuculidae,Cuculiformes,"Negro, en grupos.",Preocupación menor,bastante común,Anexo 4
+Ave,Garrapatero mayor,Crotophaga major,Cuculidae,Cuculiformes,"Negro brillante, junto al agua.",Preocupación menor,rara,Anexo 4
+Ave,Cuco ardilla,Piaya cayana,Cuculidae,Cuculiformes,"Cola larga, salta como ardilla.",Preocupación menor,común,Anexo 4
+Ave,Cuco ventrinegro,Piaya melanogaster,Cuculidae,Cuculiformes,"Vientre negro, de dosel.",Preocupación menor,rara,Anexo 4
+Ave,Lechuza campanaria,Tyto alba,Tytonidae,Strigiformes,Disco facial blanco en forma de corazón.,Preocupación menor,rara,Anexo 4
+Ave,Lechucita canela,Aegolius harrisii,Strigidae,Strigiformes,"Pequeña, cara anteada.",Preocupación menor,rara,Anexo 4
+Ave,Búho estigio,Asio stygius,Strigidae,Strigiformes,"Oscuro, con ""orejas"".",Preocupación menor,rara,Anexo 4
+Ave,Búho rufibandeado,Ciccaba albitarsis,Strigidae,Strigiformes,Nocturno de bosque nublado.,Preocupación menor,poco común,Anexo 4
+Ave,Búho negribandeado,Ciccaba huhula,Strigidae,Strigiformes,Negro barrado de blanco.,Preocupación menor,rara,Anexo 4
+Ave,Mochuelo andino,Glaucidium jardinii,Strigidae,Strigiformes,"Pequeño, activo también de día.",Preocupación menor,bastante común,Anexo 4
+Ave,Autillo goliblanco,Megascops albogularis,Strigidae,Strigiformes,Garganta blanca.,Preocupación menor,bastante común,Anexo 4
+Ave,Autillo canelo,Megascops petersoni,Strigidae,Strigiformes,De bosques del sur.,Preocupación menor,común,Anexo 4
+Ave,Búho ventribandeado,Pulsatrix melanota,Strigidae,Strigiformes,"Grande, de selva piemontana.",Preocupación menor,bastante común,Anexo 4
+Ave,Chotacabras alifajeado,Caprimulgus longirostris,Caprimulgidae,Caprimulgiformes,Nocturno de montaña.,Preocupación menor,común,Anexo 4
+Ave,Chotacabras negruzco,Caprimulgus nigrescens,Caprimulgidae,Caprimulgiformes,Descansa sobre rocas.,Preocupación menor,bastante común,Anexo 4
+Ave,Añapero ventrirrufo,Lurocalis rufiventris,Caprimulgidae,Caprimulgiformes,Vuela al anochecer sobre el bosque.,Preocupación menor,poco común,Anexo 4
+Ave,Pauraque,Nyctidromus albicollis,Caprimulgidae,Caprimulgiformes,Chotacabras común de claros.,Preocupación menor,rara,Anexo 4
+Ave,Chotacabras tijereta,Uropsalis segmentata,Caprimulgidae,Caprimulgiformes,Macho con cola larguísima.,Preocupación menor,poco común,Anexo 4
+Ave,Nictibio común,Nyctibius griseus,Nyctibiidae,Nyctibiiformes,Imita un tronco para camuflarse.,Preocupación menor,poco común,Anexo 4
+Ave,Guácharo,Steatornis caripensis,Steatornithidae,Steatornithiformes,"Frugívoro nocturno de cuevas, usa ecolocación.",Preocupación menor,rara,Anexo 4
+Ave,Vencejo lomigrís,Chaetura cinereiventris,Apodidae,Apodiformes,"Vuelo rápido, caza insectos.",Preocupación menor,poco común,Anexo 4
+Ave,Vencejo de chimenea,Chaetura pelagica,Apodidae,Apodiformes,Migratorio boreal.,Casi amenazada,poco común,Anexo 4
+Ave,Vencejo cuellicastaño,Streptoprocne rutila,Apodidae,Apodiformes,Collar rufo.,Preocupación menor,común,Anexo 4
+Ave,Vencejo cuelliblanco,Streptoprocne zonaris,Apodidae,Apodiformes,"Grande, collar blanco.",Preocupación menor,común,Anexo 4
+Ave,Colibrí jaspeado,Adelomyia melanogenys,Trochilidae,Apodiformes,"Pardo, línea facial blanca.",Preocupación menor,poco común,Anexo 4
+Ave,Rayito brillante,Aglaeactis cupripennis,Trochilidae,Apodiformes,"Rufo, rabadilla iridiscente.",Preocupación menor,bastante común,Anexo 4
+Ave,Silfo colilargo,Aglaiocercus kingi,Trochilidae,Apodiformes,Macho con larga cola azul verdosa.,Preocupación menor,rara,Anexo 4
+Ave,Amazilia ventrirrufa,Amazilia amazilia,Trochilidae,Apodiformes,De zonas secas y jardines.,Preocupación menor,poco común,Anexo 4
+Ave,Amazilia gorjibrillante,Amazilia fimbriata,Trochilidae,Apodiformes,Garganta verde brillante.,Preocupación menor,bastante común,Anexo 4
+Ave,Coronita pechicastaña,Boissonneaua matthewsii,Trochilidae,Apodiformes,Vientre castaño.,Preocupación menor,rara,Anexo 4
+Ave,Estrellita amatista,Calliphlox amethystina,Trochilidae,Apodiformes,"Diminuto, garganta violeta.",Preocupación menor,poco común,Anexo 4
+Ave,Estrellita gorjipúrpura,Calliphlox mitchellii,Trochilidae,Apodiformes,"Diminuto, garganta púrpura.",Preocupación menor,poco común,Anexo 4
+Ave,Estrellita chica,Chaetocercus bombus,Trochilidae,Apodiformes,"Uno de los colibríes más pequeños, amenazado.",Vulnerable,rara,Anexo 4
+Ave,Estrellita ventrinegra,Chaetocercus heliodor,Trochilidae,Apodiformes,"Diminuto, vuelo de abejorro.",Preocupación menor,poco común,Anexo 4
+Ave,Estrellita ventriblanca,Chaetocercus mulsant,Trochilidae,Apodiformes,"Diminuto, vientre blanco.",Preocupación menor,rara,Anexo 4
+Ave,Picoespina arcoiris,Chalcostigma herrani,Trochilidae,Apodiformes,"Pico corto, barba multicolor.",Preocupación menor,rara,Anexo 4
+Ave,Picoespina gorrirrufo,Chalcostigma ruficeps,Trochilidae,Apodiformes,Corona rufa.,Preocupación menor,rara,Anexo 4
+Ave,Esmeralda coliazul,Chlorostilbon mellisugus,Trochilidae,Apodiformes,Verde con cola azul.,Preocupación menor,poco común,Anexo 4
+Ave,Zafiro colidorado,Chrysuronia oenone,Trochilidae,Apodiformes,Cola dorada.,Preocupación menor,bastante común,Anexo 4
+Ave,Inca bronceado,Coeligena coeligena,Trochilidae,Apodiformes,"Pardo bronce, pico largo.",Preocupación menor,común,Anexo 4
+Ave,Frentiestrella arcoiris,Coeligena iris,Trochilidae,Apodiformes,"Corona multicolor, del sur.",Preocupación menor,común,Anexo 4
+Ave,Frentiestrella alianteada,Coeligena lutetiae,Trochilidae,Apodiformes,Negro con parche anteado en el ala.,Preocupación menor,común,Anexo 4
+Ave,Inca collarejo,Coeligena torquata,Trochilidae,Apodiformes,Pecho blanco muy visible.,Preocupación menor,común,Anexo 4
+Ave,Orejivioleta ventriazul,Colibri coruscans,Trochilidae,Apodiformes,Común en Loja y jardines.,Preocupación menor,bastante común,Anexo 4
+Ave,Orejivioleta parda,Colibri delphinae,Trochilidae,Apodiformes,Pardo con oreja violeta.,Preocupación menor,rara,Anexo 4
+Ave,Orejivioleta verde,Colibri thalassinus,Trochilidae,Apodiformes,"Verde, canto repetitivo.",Preocupación menor,poco común,Anexo 4
+Ave,Picolanza frentiazul,Doryfera johannae,Trochilidae,Apodiformes,Pico recto largo.,Preocupación menor,poco común,Anexo 4
+Ave,Picolanza frentiverde,Doryfera ludovicae,Trochilidae,Apodiformes,"Pico recto, de quebradas.",Preocupación menor,bastante común,Anexo 4
+Ave,Colicerda crestado,Discosura popelairii,Trochilidae,Apodiformes,Cola fina como cerdas.,Casi amenazada,bastante común,Anexo 4
+Ave,Colibrí pico espada,Ensifera ensifera,Trochilidae,Apodiformes,Pico más largo que el cuerpo.,Preocupación menor,bastante común,Anexo 4
+Ave,Zamarrito colilargo,Eriocnemis luciani,Trochilidae,Apodiformes,"""calzas"" blancas en las patas.",Preocupación menor,poco común,Anexo 4
+Ave,Zamarrito luciente,Eriocnemis vestita,Trochilidae,Apodiformes,Rabadilla brillante y calzas blancas.,Preocupación menor,bastante común,Anexo 4
+Ave,Pico de hoz puntiblanco,Eutoxeres aquila,Trochilidae,Apodiformes,Pico muy curvo.,Preocupación menor,bastante común,Anexo 4
+Ave,Pico de hoz colicanelo,Eutoxeres condamini,Trochilidae,Apodiformes,"Pico muy curvo, cola canela.",Preocupación menor,rara,Anexo 4
+Ave,Zamarrito verdoso,Haplophaedia aureliae,Trochilidae,Apodiformes,"Discreto, del sotobosque.",Preocupación menor,bastante común,Anexo 4
+Ave,Solángel gorjiamatista,Heliangelus amethysticollis,Trochilidae,Apodiformes,Garganta amatista.,Preocupación menor,poco común,Anexo 4
+Ave,Solángel turmalina,Heliangelus exortis,Trochilidae,Apodiformes,Azul oscuro con garganta rosada.,Preocupación menor,poco común,Anexo 4
+Ave,Solángel chico,Heliangelus micraster,Trochilidae,Apodiformes,"Garganta naranja, del sur.",Preocupación menor,común,Anexo 4
+Ave,Solángel gorjipúrpura,Heliangelus viola,Trochilidae,Apodiformes,Cola ahorquillada.,Preocupación menor,poco común,Anexo 4
+Ave,Brillante frentivioleta,Heliodoxa leadbeateri,Trochilidae,Apodiformes,Frente violeta.,Preocupación menor,rara,Anexo 4
+Ave,Brillante pechianteado,Heliodoxa rubinoides,Trochilidae,Apodiformes,Pecho anteado.,Preocupación menor,bastante común,Anexo 4
+Ave,Brillante gorjinegro,Heliodoxa schreibersii,Trochilidae,Apodiformes,Garganta negra.,Preocupación menor,bastante común,Anexo 4
+Ave,Hada orejinegra,Heliothryx auritus,Trochilidae,Apodiformes,Vientre blanco puro.,Preocupación menor,bastante común,Anexo 4
+Ave,Colibrí cabecivioleta,Klais guimeti,Trochilidae,Apodiformes,Punto blanco tras el ojo.,Preocupación menor,bastante común,Anexo 4
+Ave,Colibrí terciopelo,Lafresnaya lafresnayi,Trochilidae,Apodiformes,"Pico curvo, negro aterciopelado.",Preocupación menor,común,Anexo 4
+Ave,Colacintillo coliverde,Lesbia nuna,Trochilidae,Apodiformes,Cola muy larga.,Preocupación menor,bastante común,Anexo 4
+Ave,Coqueta lentejuelada,Lophornis stictolophus,Trochilidae,Apodiformes,Cresta rufa moteada.,Preocupación menor,rara,Anexo 4
+Ave,Metalura neblina,Metallura odomae,Trochilidae,Apodiformes,"Rara, de páramos del sur.",Casi amenazada,bastante común,Anexo 4
+Ave,Metalura tiria,Metallura tyrianthina,Trochilidae,Apodiformes,Cola cobriza.,Preocupación menor,común,Anexo 4
+Ave,Metalura verde,Metallura williami,Trochilidae,Apodiformes,De matorral paramero.,Preocupación menor,poco común,Anexo 4
+Ave,Estrellita gargantillada,Myrtis fanny,Trochilidae,Apodiformes,De valles secos.,Preocupación menor,poco común,Anexo 4
+Ave,Piquiavoceta,Opisthoprora euryptera,Trochilidae,Apodiformes,Punta del pico curvada hacia arriba.,Preocupación menor,rara,Anexo 4
+Ave,Colaespátula,Ocreatus underwoodii,Trochilidae,Apodiformes,Cola terminada en raquetas.,Preocupación menor,bastante común,Anexo 4
+Ave,Ermitaño verde,Phaethornis guy,Trochilidae,Apodiformes,"Pico curvo, sotobosque.",Preocupación menor,común,Anexo 4
+Ave,Ermitaño barbigrís,Phaethornis griseogularis,Trochilidae,Apodiformes,Pequeño y anteado.,Preocupación menor,poco común,Anexo 4
+Ave,Ermitaño piquigrande,Phaethornis malaris,Trochilidae,Apodiformes,Pico largo curvo.,Preocupación menor,poco común,Anexo 4
+Ave,Ermitaño ventrileonado,Phaethornis syrmatophorus,Trochilidae,Apodiformes,Vientre leonado.,Preocupación menor,bastante común,Anexo 4
+Ave,Colipinto ecuatoriano,Phlogophilus hemileucurus,Trochilidae,Apodiformes,Cola manchada de blanco.,Vulnerable,bastante común,Anexo 4
+Ave,Alizafiro grande,Pterophanes cyanopterus,Trochilidae,Apodiformes,"Grande, alas azules.",Preocupación menor,bastante común,Anexo 4
+Ave,Picoespina dorsipúrpura,Ramphomicron microrhynchum,Trochilidae,Apodiformes,Pico diminuto.,Preocupación menor,poco común,Anexo 4
+Ave,Orejivioleta piquicuña,Schistes geoffroyi,Trochilidae,Apodiformes,Pico en cuña.,Preocupación menor,rara,Anexo 4
+Ave,Colibrí multipunteado,Taphrospilus hypostictus,Trochilidae,Apodiformes,Pecho punteado.,Preocupación menor,poco común,Anexo 4
+Ave,Ninfa tijereta,Thalurania furcata,Trochilidae,Apodiformes,"Violeta y verde, cola ahorquillada.",Preocupación menor,bastante común,Anexo 4
+Ave,Barbita colipálida,Threnetes leucurus,Trochilidae,Apodiformes,Ermitaño de garganta negra.,Preocupación menor,poco común,Anexo 4
+Ave,Puntiblanca pechiverde,Urosticte ruficrissa,Trochilidae,Apodiformes,Crísum rufo.,Preocupación menor,rara,Anexo 4
+Ave,Quetzal cabecidorado,Pharomachrus auriceps,Trogonidae,Trogoniformes,"Verde dorado, vientre rojo.",Preocupación menor,poco común,Anexo 4
+Ave,Trogón collarejo,Trogon collaris,Trogonidae,Trogoniformes,Collar blanco y vientre rojo.,Preocupación menor,poco común,Anexo 4
+Ave,Trogón enmascarado,Trogon personatus,Trogonidae,Trogoniformes,"Cara negra, de bosque andino.",Preocupación menor,poco común,Anexo 4
+Ave,Momoto serrano,Momotus aequatorialis,Momotidae,Coraciiformes,Cola en raquetas.,No evaluada,poco común,Anexo 4
+Ave,Martín pescador amazónico,Chloroceryle amazona,Alcedinidae,Coraciiformes,"Verde, de ríos.",Preocupación menor,poco común,Anexo 4
+Ave,Martín pescador verde,Chloroceryle americana,Alcedinidae,Coraciiformes,"Pequeño, de arroyos.",Preocupación menor,poco común,Anexo 4
+Ave,Martín pescador grande,Megaceryle torquata,Alcedinidae,Coraciiformes,"Grande, vientre rufo.",Preocupación menor,poco común,Anexo 4
+Ave,Buco golianteado,Malacoptila fulvogularis,Bucconidae,Galbuliformes,Quieto en el sotobosque.,Preocupación menor,bastante común,Anexo 4
+Ave,Monjilla lanceolada,Micromonacha lanceolata,Bucconidae,Galbuliformes,Pecho con rayas negras.,Preocupación menor,poco común,Anexo 4
+Ave,Buco golondrina,Chelidoptera tenebrosa,Bucconidae,Galbuliformes,"Negro, caza en vuelo.",Preocupación menor,desconocida,Anexo 4
+Ave,Jacamar cobrizo,Galbula pastazae,Galbulidae,Galbuliformes,"Pico largo, restringido y amenazado.",Vulnerable,poco común,Anexo 4
+Ave,Barbudo cabecirrojo,Eubucco bourcierii,Capitonidae,Piciformes,Macho de cabeza roja.,Preocupación menor,bastante común,Anexo 4
+Ave,Tucán andino pechigrís,Andigena hypoglauca,Ramphastidae,Piciformes,Tucán de altura.,Casi amenazada,común,Anexo 4
+Ave,Tucán andino piquinegro,Andigena nigrirostris,Ramphastidae,Piciformes,"Pico negro, garganta blanca.",Preocupación menor,poco común,Anexo 4
+Ave,Tucanete gorjinegro,Aulacorhynchus atrogularis,Ramphastidae,Piciformes,Tucán verde pequeño.,No indicado,poco común,Anexo 4
+Ave,Tucanete filicastaño,Aulacorhynchus derbianus,Ramphastidae,Piciformes,Tucán verde con punta de cola castaña.,Preocupación menor,bastante común,Anexo 4
+Ave,Tucanete esmeralda,Aulacorhynchus prasinus,Ramphastidae,Piciformes,Verde esmeralda.,Preocupación menor,bastante común,Anexo 4
+Ave,Tucán mandíbula negra,Ramphastos ambiguus,Ramphastidae,Piciformes,"Tucán grande, pecho amarillo.",Vulnerable,rara,Anexo 4
+Ave,Tucán piquiacanalado,Ramphastos vitellinus,Ramphastidae,Piciformes,Tucán grande de selva.,Preocupación menor,desconocida,Anexo 4
+Ave,Carpintero pechipunteado,Colaptes punctigula,Picidae,Piciformes,Pecho moteado.,Preocupación menor,rara,Anexo 4
+Ave,Carpintero dorsicarmesí,Colaptes rivolii,Picidae,Piciformes,Dorso carmesí.,Preocupación menor,común,Anexo 4
+Ave,Carpintero olividorado,Colaptes rubiginosus,Picidae,Piciformes,Dorso oliva dorado.,Preocupación menor,rara,Anexo 4
+Ave,Carpintero carminoso,Campephilus haematogaster,Picidae,Piciformes,Vientre rojo.,Preocupación menor,poco común,Anexo 4
+Ave,Carpintero crestirrojo,Campephilus melanoleucos,Picidae,Piciformes,"Grande, cresta roja.",Preocupación menor,poco común,Anexo 4
+Ave,Carpintero poderoso,Campephilus pollens,Picidae,Piciformes,El mayor carpintero andino.,Preocupación menor,poco común,Anexo 4
+Ave,Carpintero cuellirrojo,Campephilus rubricollis,Picidae,Piciformes,Cuello y cabeza rojos.,Preocupación menor,muy rara,Anexo 4
+Ave,Carpintero lineado,Dryocopus lineatus,Picidae,Piciformes,Raya facial blanca.,Preocupación menor,bastante común,Anexo 4
+Ave,Carpintero penachiamarillo,Melanerpes cruentatus,Picidae,Piciformes,Negro con vientre rojo.,Preocupación menor,bastante común,Anexo 4
+Ave,Carpintero pardo,Picoides fumigatus,Picidae,Piciformes,"Pequeño, pardo uniforme.",Preocupación menor,rara,Anexo 4
+Ave,Picolete de Lafresnaye,Picumnus lafresnayi,Picidae,Piciformes,Carpintero diminuto.,Preocupación menor,bastante común,Anexo 4
+Ave,Carpintero ventriamarillo,Veniliornis dignus,Picidae,Piciformes,"Pequeño, vientre amarillo.",Preocupación menor,poco común,Anexo 4
+Ave,Carpintero ventribarrado,Veniliornis nigriceps,Picidae,Piciformes,De bosque alto.,Preocupación menor,bastante común,Anexo 4
+Ave,Carpintero chico,Veniliornis passerinus,Picidae,Piciformes,De riberas.,Preocupación menor,bastante común,Anexo 4
+Ave,Caracara negro,Daptrius ater,Falconidae,Falconiformes,Negro con cara naranja.,Preocupación menor,poco común,Anexo 4
+Ave,Halcón peregrino,Falco peregrinus,Falconidae,Falconiformes,El ave más veloz en picada.,Preocupación menor,rara,Anexo 4
+Ave,Halcón cazamurciélagos,Falco rufigularis,Falconidae,Falconiformes,Caza al atardecer.,Preocupación menor,rara,Anexo 4
+Ave,Cernícalo americano,Falco sparverius,Falconidae,Falconiformes,Halcón pequeño y colorido.,Preocupación menor,poco común,Anexo 4
+Ave,Halcón montés barrado,Micrastur ruficollis,Falconidae,Falconiformes,Cazador oculto en el bosque.,Preocupación menor,rara,Anexo 4
+Ave,Amazona nuquiescamosa,Amazona mercenarius,Psittacidae,Psittaciformes,Loro de bosque montano.,Preocupación menor,poco común,Anexo 4
+Ave,Guacamayo militar,Ara militaris,Psittacidae,Psittaciformes,"Verde, frente roja, vulnerable.",Vulnerable,rara,Anexo 4
+Ave,Perico ojiblanco,Aratinga leucophthalma,Psittacidae,Psittaciformes,Anillo ocular blanco.,Preocupación menor,poco común,Anexo 4
+Ave,Perico frentiescarlata,Aratinga wagleri,Psittacidae,Psittaciformes,Frente roja.,Preocupación menor,rara,Anexo 4
+Ave,Periquito barrado,Bolborhynchus lineola,Psittacidae,Psittaciformes,"Pequeño, barrado.",Preocupación menor,bastante común,Anexo 4
+Ave,Periquito de Sclater,Forpus modestus,Psittacidae,Psittaciformes,Diminuto.,Preocupación menor,rara,Anexo 4
+Ave,Loro carirrojo,Hapalopsittaca pyrrhops,Psittacidae,Psittaciformes,"Cara roja, amenazado y propio del sur.",Vulnerable,rara,Anexo 4
+Ave,Perico cachetidorado,Leptosittaca branickii,Psittacidae,Psittaciformes,"Asociado a Podocarpus, amenazado.",Vulnerable,bastante común,Anexo 4
+Ave,Loro cabeciazul,Pionus menstruus,Psittacidae,Psittaciformes,Cabeza azul.,Preocupación menor,bastante común,Anexo 4
+Ave,Loro piquirrojo,Pionus sordidus,Psittacidae,Psittaciformes,Pico rojo.,Preocupación menor,bastante común,Anexo 4
+Ave,Loro gorriblanco,Pionus tumultuosus,Psittacidae,Psittaciformes,De bosques altos.,Preocupación menor,bastante común,Anexo 4
+Ave,Perico pechiblanco,Pyrrhura albipectus,Psittacidae,Psittaciformes,"Casi endémico del sur de Ecuador, amenazado.",Vulnerable,común,Anexo 4
+Ave,Periquito alipunteado,Touit stictopterus,Psittacidae,Psittaciformes,Raro y amenazado.,Vulnerable,rara,Anexo 4
+Ave,Hormiguero negruzco,Cercomacra nigrescens,Thamnophilidae,Passeriformes,En matorrales densos.,No indicado,común,Anexo 4
+Ave,Hormiguerito dorsiblanco,Dysithamnus leucostictus,Thamnophilidae,Passeriformes,De sotobosque.,Vulnerable,poco común,Anexo 4
+Ave,Hormiguerito cabecigrís,Dysithamnus mentalis,Thamnophilidae,Passeriformes,Común en sotobosque.,Preocupación menor,bastante común,Anexo 4
+Ave,Hormiguerito adornado,Epinecrophylla ornata,Thamnophilidae,Passeriformes,Revisa hojas secas.,Preocupación menor,rara,Anexo 4
+Ave,Hormiguerito tropandino,Epinecrophylla spodionota,Thamnophilidae,Passeriformes,De piedemonte.,Preocupación menor,bastante común,Anexo 4
+Ave,Hormiguerito pechiamarillo,Herpsilochmus axillaris,Thamnophilidae,Passeriformes,De dosel.,Preocupación menor,bastante común,Anexo 4
+Ave,Hormiguero cejiblanco,Myrmoborus leucophrys,Thamnophilidae,Passeriformes,Ceja blanca.,Preocupación menor,poco común,Anexo 4
+Ave,Hormiguerito pechilistado,Myrmotherula longicauda,Thamnophilidae,Passeriformes,Pecho rayado.,Preocupación menor,poco común,Anexo 4
+Ave,Hormiguerito pizarroso,Myrmotherula schisticolor,Thamnophilidae,Passeriformes,Gris pizarra.,Preocupación menor,poco común,Anexo 4
+Ave,Ojo de fuego dorsiblanco,Pyriglena leuconota,Thamnophilidae,Passeriformes,Ojo rojo.,Preocupación menor,poco común,Anexo 4
+Ave,Batará rojizo,Thamnistes anabatinus,Thamnophilidae,Passeriformes,De dosel.,Preocupación menor,bastante común,Anexo 4
+Ave,Batará alillano,Thamnophilus schistaceus,Thamnophilidae,Passeriformes,Gris.,Preocupación menor,rara,Anexo 4
+Ave,Batará listado,Thamnophilus tenuepunctatus,Thamnophilidae,Passeriformes,"Barrado, amenazado.",Vulnerable,bastante común,Anexo 4
+Ave,Batará unicolor,Thamnophilus unicolor,Thamnophilidae,Passeriformes,Macho gris uniforme.,Preocupación menor,bastante común,Anexo 4
+Ave,Hormiguero dorsiescamado,Willisornis poecilinotus,Thamnophilidae,Passeriformes,Sigue hormigas legionarias.,Preocupación menor,bastante común,Anexo 4
+Ave,Jejenero coronicastaño,Conopophaga castaneiceps,Conopophagidae,Passeriformes,Corona castaña.,Preocupación menor,poco común,Anexo 4
+Ave,Gralaria dorsiescamada,Grallaria guatimalensis,Grallariidae,Passeriformes,Ave terrestre de patas largas.,No indicado,poco común,Anexo 4
+Ave,Gralaria dorsillana,Grallaria haplonota,Grallariidae,Passeriformes,Parda uniforme.,No indicado,poco común,Anexo 4
+Ave,Gralaria ventriblanca,Grallaria hypoleuca,Grallariidae,Passeriformes,Vientre blanco.,No indicado,bastante común,Anexo 4
+Ave,Gralaria leonada,Grallaria quitensis,Grallariidae,Passeriformes,Común en páramo.,No indicado,común,Anexo 4
+Ave,Gralaria nuquicastaña,Grallaria nuchalis,Grallariidae,Passeriformes,"Nuca castaña, en bambú.",No indicado,común,Anexo 4
+Ave,Gralaria peruana,Grallaria peruviana,Grallariidae,Passeriformes,Registro nominal del documento.,No indicado,bastante común,Anexo 4
+Ave,Jocotoco,Grallaria ridgelyi,Grallariidae,Passeriformes,"Especie emblemática descubierta cerca del parque, en peligro.",No indicado,rara,Anexo 4
+Ave,Gralaria coronicastaña,Grallaria ruficapilla,Grallariidae,Passeriformes,Canto muy conocido.,No indicado,poco común,Anexo 4
+Ave,Gralaria rufa,Grallaria rufula,Grallariidae,Passeriformes,Rufa uniforme.,No indicado,común,Anexo 4
+Ave,Gralaria ondulada,Grallaria squamigera,Grallariidae,Passeriformes,"Grande, barrada.",No indicado,bastante común,Anexo 4
+Ave,Gralarita ocrácea,Grallaricula flavirostris,Grallariidae,Passeriformes,"Pequeña, pico amarillo.",No indicado,rara,Anexo 4
+Ave,Gralarita coronipizarra,Grallaricula nana,Grallariidae,Passeriformes,Diminuta.,No indicado,bastante común,Anexo 4
+Ave,Gralarita peruana,Grallaricula peruviana,Grallariidae,Passeriformes,Rara y amenazada.,No indicado,poco común,Anexo 4
+Ave,Tororoí campanero,Myrmothera campanisona,Grallariidae,Passeriformes,Canto sonoro.,No indicado,poco común,Anexo 4
+Ave,Tapaculo ocelado,Acropternis orthonyx,Rhinocryptidae,Passeriformes,Moteado de blanco.,No indicado,bastante común,Anexo 4
+Ave,Tapaculo cenizo,Myornis senilis,Rhinocryptidae,Passeriformes,"Gris, en bambúes.",No indicado,común,Anexo 4
+Ave,Tapaculo coroniblanco,Scytalopus atratus,Rhinocryptidae,Passeriformes,Pequeño y oscuro.,No indicado,bastante común,Anexo 4
+Ave,Tapaculo paramero,Scytalopus canus,Rhinocryptidae,Passeriformes,De páramo.,No indicado,poco común,Anexo 4
+Ave,Tapaculo negruzco,Scytalopus latrans,Rhinocryptidae,Passeriformes,"Negruzco, canto fuerte.",No indicado,bastante común,Anexo 4
+Ave,Tapaculo ventrirrufo,Scytalopus micropterus,Rhinocryptidae,Passeriformes,De sotobosque.,No indicado,bastante común,Anexo 4
+Ave,Tapaculo de Chusquea,Scytalopus parkeri,Rhinocryptidae,Passeriformes,"Propio del sur, en bambú.",No indicado,poco común,Anexo 4
+Ave,Tapaculo de Spillmann,Scytalopus spillmanni,Rhinocryptidae,Passeriformes,Se reconoce por el canto.,No indicado,bastante común,Anexo 4
+Ave,Chamaeza colicorta,Chamaeza campanisona,Formicariidae,Passeriformes,Camina por el suelo del bosque.,No indicado,bastante común,Anexo 4
+Ave,Gallito hormiguero carinegro,Formicarius analis,Formicariidae,Passeriformes,Cola erguida.,No indicado,muy rara,Anexo 4
+Ave,Gallito hormiguero pechirrufo,Formicarius rufipectus,Formicariidae,Passeriformes,Pecho rufo.,No indicado,rara,Anexo 4
+Ave,Limpiafronda montana,Anabacerthia striaticollis,Furnariidae,Passeriformes,Anteojos claros.,No indicado,bastante común,Anexo 4
+Ave,Rascahojas de bambú,Anabazenops dorsalis,Furnariidae,Passeriformes,Asociado a bambú.,No indicado,rara,Anexo 4
+Ave,Canastero multilistado,Asthenes flammulata,Furnariidae,Passeriformes,De pajonal.,No indicado,común,Anexo 4
+Ave,Canastero ratonil,Asthenes griseomurina,Furnariidae,Passeriformes,Del sur andino.,No indicado,común,Anexo 4
+Ave,Rascahojas rojizo,Automolus rubiginosus,Furnariidae,Passeriformes,Escondido en matorral.,No indicado,desconocida,Anexo 4
+Ave,Cinclodes alicastaño,Cinclodes albidiventris,Furnariidae,Passeriformes,Camina junto a arroyos de páramo.,No indicado,bastante común,Anexo 4
+Ave,Cinclodes alifranjeado,Cinclodes fuscus,Furnariidae,Passeriformes,De campos altos.,No indicado,común,Anexo 4
+Ave,Colaespina cachetilineada,Cranioleuca antisiensis,Furnariidae,Passeriformes,De bosques del sur.,No indicado,rara,Anexo 4
+Ave,Colaespina cejiceniza,Cranioleuca curtata,Furnariidae,Passeriformes,Ceja gris.,No indicado,bastante común,Anexo 4
+Ave,Trepatroncos colilargo,Deconychura longicauda,Furnariidae,Passeriformes,Trepa troncos.,No indicado,rara,Anexo 4
+Ave,Trepatroncos pardo,Dendrocincla fuliginosa,Furnariidae,Passeriformes,Sigue hormigas.,No indicado,poco común,Anexo 4
+Ave,Trepatroncos tiranino,Dendrocincla tyrannina,Furnariidae,Passeriformes,"Grande, montano.",No indicado,poco común,Anexo 4
+Ave,Picoguadaña mayor,Drymotoxeres pucheranii,Furnariidae,Passeriformes,"Pico curvo, raro.",Casi amenazada,rara,Anexo 4
+Ave,Trepatroncos piquicuña,Glyphorynchus spirurus,Furnariidae,Passeriformes,Pico corto en cuña.,No indicado,bastante común,Anexo 4
+Ave,Colaespina cejiblanca,Hellmayrea gularis,Furnariidae,Passeriformes,Cola corta.,No indicado,común,Anexo 4
+Ave,Rondamusgo oriental,Hyloctistes subulatus,Furnariidae,Passeriformes,Busca en musgos.,No indicado,rara,Anexo 4
+Ave,Trepatroncos lineado,Lepidocolaptes albolineatus,Furnariidae,Passeriformes,De dosel.,No indicado,rara,Anexo 4
+Ave,Trepatroncos montano,Lepidocolaptes lacrymiger,Furnariidae,Passeriformes,Pecho moteado.,No indicado,bastante común,Anexo 4
+Ave,Riachuelero,Lochmias nematura,Furnariidae,Passeriformes,De arroyos sombreados.,No indicado,poco común,Anexo 4
+Ave,Limpiafronda frentianteada,Philydor rufum,Furnariidae,Passeriformes,De dosel.,No indicado,bastante común,Anexo 4
+Ave,Subepalo moteado,Premnoplex brunnescens,Furnariidae,Passeriformes,"Moteado, sotobosque.",No indicado,bastante común,Anexo 4
+Ave,Subepalo alirrufo,Premnornis guttuligera,Furnariidae,Passeriformes,Raro.,No indicado,poco común,Anexo 4
+Ave,Barbablanca,Pseudocolaptes boissonneautii,Furnariidae,Passeriformes,Mechones blancos en la garganta.,No indicado,común,Anexo 4
+Ave,Tirahojas gorjigrís,Sclerurus albigularis,Furnariidae,Passeriformes,Remueve hojarasca.,No indicado,muy rara,Anexo 4
+Ave,Tirahojas gorjirrufo,Sclerurus mexicanus,Furnariidae,Passeriformes,Remueve hojarasca.,No indicado,rara,Anexo 4
+Ave,Trepatroncos oliváceo,Sittasomus griseicapillus,Furnariidae,Passeriformes,Pequeño.,No indicado,común,Anexo 4
+Ave,Colaespina pechioscura,Synallaxis albigularis,Furnariidae,Passeriformes,De pastizales.,No indicado,bastante común,Anexo 4
+Ave,Colaespina de Azara,Synallaxis azarae,Furnariidae,Passeriformes,Común en matorrales.,No indicado,común,Anexo 4
+Ave,Colaespina oscura,Synallaxis moesta,Furnariidae,Passeriformes,"Rara, de piedemonte.",No indicado,poco común,Anexo 4
+Ave,Colaespina rufa,Synallaxis unirufa,Furnariidae,Passeriformes,Toda rufa.,No indicado,bastante común,Anexo 4
+Ave,Limpiafronda cejianteada,Syndactyla rufosuperciliata,Furnariidae,Passeriformes,Ceja anteada.,No indicado,rara,Anexo 4
+Ave,Limpiafronda lineada,Syndactyla subalaris,Furnariidae,Passeriformes,Rayas finas.,No indicado,rara,Anexo 4
+Ave,Trepamusgo listado,Thripadectes holostictus,Furnariidae,Passeriformes,En bambú.,No indicado,poco común,Anexo 4
+Ave,Trepamusgo piquinegro,Thripadectes melanorhynchus,Furnariidae,Passeriformes,Pico negro.,No indicado,bastante común,Anexo 4
+Ave,Trepamusgo flamulado,Thripadectes flammulatus,Furnariidae,Passeriformes,Muy rayado.,No indicado,poco común,Anexo 4
+Ave,Colagrís ecuatorial,Xenerpestes singularis,Furnariidae,Passeriformes,"Raro, pecho listado.",No indicado,bastante común,Anexo 4
+Ave,Xenops rayado,Xenops rutilans,Furnariidae,Passeriformes,Pico en cincel.,No indicado,bastante común,Anexo 4
+Ave,Xenops picofino,Xenops tenuirostris,Furnariidae,Passeriformes,Pico delgado.,No indicado,muy rara,Anexo 4
+Ave,Trepatroncos piquifuerte,Xiphocolaptes promeropirhynchus,Furnariidae,Passeriformes,Grande.,No indicado,poco común,Anexo 4
+Ave,Trepatroncos ocelado,Xiphorhynchus ocellatus,Furnariidae,Passeriformes,Selva baja.,No indicado,muy rara,Anexo 4
+Ave,Trepatroncos dorsioliva,Xiphorhynchus triangularis,Furnariidae,Passeriformes,Montano.,No indicado,poco común,Anexo 4
+Ave,Arriero coliblanco,Agriornis albicauda,Tyrannidae,Passeriformes,"Grande, de páramo, raro.",Vulnerable,rara,Anexo 4
+Ave,Arriero piquinegro,Agriornis montanus,Tyrannidae,Passeriformes,De zonas altas abiertas.,No indicado,rara,Anexo 4
+Ave,Tiranolete silbador,Camptostoma obsoletum,Tyrannidae,Passeriformes,Diminuto.,No indicado,poco común,Anexo 4
+Ave,Alinaranja lomirrojiza,Cnemarchus erythropygius,Tyrannidae,Passeriformes,De páramo.,No indicado,bastante común,Anexo 4
+Ave,Tirano colilargo,Colonia colonus,Tyrannidae,Passeriformes,Plumas largas en la cola.,No indicado,bastante común,Anexo 4
+Ave,Mosquero cejilimón,Conopias cinchoneti,Tyrannidae,Passeriformes,Ceja amarilla.,No indicado,bastante común,Anexo 4
+Ave,Pibí boreal,Contopus cooperi,Tyrannidae,Passeriformes,Migratorio.,Casi amenazada,bastante común,Anexo 4
+Ave,Pibí ahumado,Contopus fumigatus,Tyrannidae,Passeriformes,Gris oscuro.,No indicado,bastante común,Anexo 4
+Ave,Pibí negruzco,Contopus nigrescens,Tyrannidae,Passeriformes,Raro.,No indicado,poco común,Anexo 4
+Ave,Pibí occidental,Contopus sordidulus,Tyrannidae,Passeriformes,Migratorio.,No indicado,común,Anexo 4
+Ave,Pibí oriental,Contopus virens,Tyrannidae,Passeriformes,Migratorio.,No indicado,desconocida,Anexo 4
+Ave,Elenia crestiblanca,Elaenia albiceps,Tyrannidae,Passeriformes,Cresta blanca.,No indicado,bastante común,Anexo 4
+Ave,Elenia cachudita,Elaenia gigas,Tyrannidae,Passeriformes,Cresta dividida.,No indicado,bastante común,Anexo 4
+Ave,Elenia serrana,Elaenia pallatangae,Tyrannidae,Passeriformes,Común.,No indicado,común,Anexo 4
+Ave,Mosquero de riscos,Hirundinea ferruginea,Tyrannidae,Passeriformes,Vive en acantilados.,No indicado,bastante común,Anexo 4
+Ave,Tirano todi gorjinegro,Hemitriccus granadensis,Tyrannidae,Passeriformes,Anteojos claros.,No indicado,poco común,Anexo 4
+Ave,Viudita amazónica,Knipolegus poecilocercus,Tyrannidae,Passeriformes,De zonas inundables.,No indicado,rara,Anexo 4
+Ave,Viudita colirrufa,Knipolegus poecilurus,Tyrannidae,Passeriformes,Ojo rojo.,No indicado,poco común,Anexo 4
+Ave,Mosquero pirata,Legatus leucophaius,Tyrannidae,Passeriformes,Usurpa nidos.,No indicado,desconocida,Anexo 4
+Ave,Orejero coronigrís,Leptopogon superciliaris,Tyrannidae,Passeriformes,Mancha auricular.,No indicado,común,Anexo 4
+Ave,Orejero pechirrufo,Leptopogon rufipectus,Tyrannidae,Passeriformes,Pecho rufo.,No indicado,poco común,Anexo 4
+Ave,Cimerillo crestiescamado,Lophotriccus pileatus,Tyrannidae,Passeriformes,Cresta escamada.,No indicado,bastante común,Anexo 4
+Ave,Tiranillo barbiblanco,Mecocerculus leucophrys,Tyrannidae,Passeriformes,Garganta blanca.,No indicado,poco común,Anexo 4
+Ave,Tiranillo azufrado,Mecocerculus minor,Tyrannidae,Passeriformes,Barras alares.,No indicado,poco común,Anexo 4
+Ave,Tiranillo coliblanco,Mecocerculus poecilocercus,Tyrannidae,Passeriformes,Cola con blanco.,No indicado,poco común,Anexo 4
+Ave,Tiranillo albibandeado,Mecocerculus stictopterus,Tyrannidae,Passeriformes,Barras alares blancas.,No indicado,poco común,Anexo 4
+Ave,Mosquerito olivirrayado,Mionectes olivaceus,Tyrannidae,Passeriformes,Frugívoro.,No indicado,bastante común,Anexo 4
+Ave,Mosquerito cuellilistado,Mionectes striaticollis,Tyrannidae,Passeriformes,Cuello rayado.,No indicado,bastante común,Anexo 4
+Ave,Copetón filipálido,Myiarchus cephalotes,Tyrannidae,Passeriformes,Montano.,No indicado,desconocida,Anexo 4
+Ave,Copetón cresticorto,Myiarchus ferox,Tyrannidae,Passeriformes,De bordes.,No indicado,bastante común,Anexo 4
+Ave,Copetón crestioscuro,Myiarchus tuberculifer,Tyrannidae,Passeriformes,Cabeza oscura.,No indicado,bastante común,Anexo 4
+Ave,Mosquerito leonado,Myiobius villosus,Tyrannidae,Passeriformes,Rabadilla amarilla.,No indicado,bastante común,Anexo 4
+Ave,Mosquero coronidorado,Myiodynastes chrysocephalus,Tyrannidae,Passeriformes,"Ruidoso, junto a ríos.",No indicado,poco común,Anexo 4
+Ave,Elenia selvática,Myiopagis gaimardii,Tyrannidae,Passeriformes,De dosel.,No indicado,desconocida,Anexo 4
+Ave,Elenia subtropical,Myiopagis olallai,Tyrannidae,Passeriformes,Rara y amenazada.,No indicado,rara,Anexo 4
+Ave,Alinaranja ahumada,Myiotheretes fumigatus,Tyrannidae,Passeriformes,Montano.,No indicado,bastante común,Anexo 4
+Ave,Mosquerito pechioliva,Myiophobus cryptoxanthus,Tyrannidae,Passeriformes,Piedemonte.,No indicado,bastante común,Anexo 4
+Ave,Mosquerito pechirrayado,Myiophobus fasciatus,Tyrannidae,Passeriformes,De matorral.,No indicado,poco común,Anexo 4
+Ave,Mosquerito crestinaranja,Myiophobus phoenicomitra,Tyrannidae,Passeriformes,Raro.,No indicado,poco común,Anexo 4
+Ave,Mosquerito de Roraima,Myiophobus roraimae,Tyrannidae,Passeriformes,Raro.,No indicado,rara,Anexo 4
+Ave,Alinaranja golilistada,Myiotheretes striaticollis,Tyrannidae,Passeriformes,Garganta rayada.,No indicado,bastante común,Anexo 4
+Ave,Mosquerito adornado,Myiotriccus ornatus,Tyrannidae,Passeriformes,Rabadilla amarilla.,No indicado,común,Anexo 4
+Ave,Mosquero social,Myiozetetes similis,Tyrannidae,Passeriformes,"Vientre amarillo, en grupos.",No indicado,bastante común,Anexo 4
+Ave,Mosquerito filinaranja,Nephelomyias lintoni,Tyrannidae,Passeriformes,Casi endémico del sur.,Casi amenazada,poco común,Anexo 4
+Ave,Pitajo dorsipizarro,Ochthoeca cinnamomeiventris,Tyrannidae,Passeriformes,De quebradas.,No indicado,bastante común,Anexo 4
+Ave,Pitajo ventriamarillo,Ochthoeca diadema,Tyrannidae,Passeriformes,Ceja amarilla.,No indicado,bastante común,Anexo 4
+Ave,Pitajo dorsipardo,Ochthoeca fumicolor,Tyrannidae,Passeriformes,De páramo.,No indicado,poco común,Anexo 4
+Ave,Pitajo coronado,Ochthoeca frontalis,Tyrannidae,Passeriformes,Frente amarilla.,No indicado,desconocida,Anexo 4
+Ave,Pitajo de Jelski,Ochthoeca jelskii,Tyrannidae,Passeriformes,Del sur.,No indicado,poco común,Anexo 4
+Ave,Pitajo pechirrufo,Ochthoeca rufipectoralis,Tyrannidae,Passeriformes,Pecho rufo.,No indicado,común,Anexo 4
+Ave,Tiranolete cabecicinéreo,Phyllomyias cinereiceps,Tyrannidae,Passeriformes,Corona gris.,No indicado,bastante común,Anexo 4
+Ave,Tiranolete coroniliso,Phyllomyias griseiceps,Tyrannidae,Passeriformes,Diminuto.,No indicado,rara,Anexo 4
+Ave,Tiranolete gorrinegro,Phyllomyias nigrocapillus,Tyrannidae,Passeriformes,Montano.,No indicado,bastante común,Anexo 4
+Ave,Tiranolete lomileonado,Phyllomyias uropygialis,Tyrannidae,Passeriformes,Rabadilla leonada.,No indicado,poco común,Anexo 4
+Ave,Tiranolete lomiblanco,Phyllomyias zeledoni,Tyrannidae,Passeriformes,Raro.,No indicado,rara,Anexo 4
+Ave,Orejerito ecuatoriano,Phylloscartes gualaquizae,Tyrannidae,Passeriformes,"De piedemonte, cola alzada.",No indicado,bastante común,Anexo 4
+Ave,Orejerito jaspeado,Phylloscartes ophthalmicus,Tyrannidae,Passeriformes,Mancha facial.,No indicado,poco común,Anexo 4
+Ave,Orejerito anteojudo,Phylloscartes orbitalis,Tyrannidae,Passeriformes,Anteojos claros.,No indicado,poco común,Anexo 4
+Ave,Bienteveo grande,Pitangus sulphuratus,Tyrannidae,Passeriformes,Muy común y ruidoso.,No indicado,desconocida,Anexo 4
+Ave,Picoplano goliblanco,Platyrinchus mystaceus,Tyrannidae,Passeriformes,Pico muy ancho.,No indicado,bastante común,Anexo 4
+Ave,Espatulilla alidorada,Poecilotriccus calopterus,Tyrannidae,Passeriformes,Diminuta.,No indicado,bastante común,Anexo 4
+Ave,Espatulilla negriblanca,Poecilotriccus capitalis,Tyrannidae,Passeriformes,En bambú.,No indicado,poco común,Anexo 4
+Ave,Espatulilla coronirrufa,Poecilotriccus ruficeps,Tyrannidae,Passeriformes,Corona rufa.,No indicado,poco común,Anexo 4
+Ave,Tirano enano cabecirrufo,Pseudotriccus ruficeps,Tyrannidae,Passeriformes,Sotobosque.,No indicado,poco común,Anexo 4
+Ave,Mosquerito canela,Pyrrhomyias cinnamomeus,Tyrannidae,Passeriformes,"Confiado, color canela.",No indicado,bastante común,Anexo 4
+Ave,Picoplano pechifulvo,Rhynchocyclus fulvipectus,Tyrannidae,Passeriformes,Pico ancho.,No indicado,poco común,Anexo 4
+Ave,Picoplano oliváceo,Rhynchocyclus olivaceus,Tyrannidae,Passeriformes,Pico ancho.,No indicado,poco común,Anexo 4
+Ave,Copetón plañidero,Rhytipterna simplex,Tyrannidae,Passeriformes,"Gris, de selva.",No indicado,rara,Anexo 4
+Ave,Febe guardarríos,Sayornis nigricans,Tyrannidae,Passeriformes,"Negro, junto a ríos.",No indicado,bastante común,Anexo 4
+Ave,Tiranolete guardarríos,Serpophaga cinerea,Tyrannidae,Passeriformes,"Gris, en rocas de ríos.",No indicado,bastante común,Anexo 4
+Ave,Mosquerito colirrufo,Terenotriccus erythrurus,Tyrannidae,Passeriformes,Pequeño.,No indicado,poco común,Anexo 4
+Ave,Espatulilla común,Todirostrum cinereum,Tyrannidae,Passeriformes,"Pico plano, cola alzada.",No indicado,bastante común,Anexo 4
+Ave,Picoancho pechiamarillo,Tolmomyias flaviventris,Tyrannidae,Passeriformes,Amarillo.,No indicado,rara,Anexo 4
+Ave,Picoancho azufrado,Tolmomyias sulphurescens,Tyrannidae,Passeriformes,Nido colgante.,No indicado,bastante común,Anexo 4
+Ave,Tiranolete coroniamarillo,Tyrannulus elatus,Tyrannidae,Passeriformes,Silbido característico.,No indicado,bastante común,Anexo 4
+Ave,Tirano tropical,Tyrannus melancholicus,Tyrannidae,Passeriformes,Muy común.,No indicado,común,Anexo 4
+Ave,Tirano norteño,Tyrannus tyrannus,Tyrannidae,Passeriformes,Migratorio.,No indicado,muy rara,Anexo 4
+Ave,Tiranolete caridorado,Zimmerius chrysops,Tyrannidae,Passeriformes,Cara amarilla.,No indicado,bastante común,Anexo 4
+Ave,Cotinga crestirroja,Ampelion rubrocristatus,Cotingidae,Passeriformes,Cresta rojiza.,No indicado,común,Anexo 4
+Ave,Cotinga cresticastaña,Ampelion rufaxilla,Cotingidae,Passeriformes,Rara.,No indicado,rara,Anexo 4
+Ave,Frutero escamado,Ampelioides tschudii,Cotingidae,Passeriformes,Plumaje escamado.,No indicado,poco común,Anexo 4
+Ave,Pájaro paraguas amazónico,Cephalopterus ornatus,Cotingidae,Passeriformes,Cresta en forma de paraguas.,No indicado,bastante común,Anexo 4
+Ave,Cotinga ventricastaña,Doliornis remseni,Cotingidae,Passeriformes,"Rara, del límite del bosque, vulnerable.",Vulnerable,rara,Anexo 4
+Ave,Frutero barreteado,Pipreola arcuata,Cotingidae,Passeriformes,"Pico rojo, barrado.",No indicado,común,Anexo 4
+Ave,Frutero golifuego,Pipreola chlorolepidota,Cotingidae,Passeriformes,Garganta roja.,Casi amenazada,poco común,Anexo 4
+Ave,Frutero pechiescarlata,Pipreola frontalis,Cotingidae,Passeriformes,Pecho escarlata.,No indicado,rara,Anexo 4
+Ave,Frutero pechinegro,Pipreola lubomirskii,Cotingidae,Passeriformes,Verde con capucha negra.,No indicado,poco común,Anexo 4
+Ave,Frutero verdinegro,Pipreola riefferii,Cotingidae,Passeriformes,"Verde, borde amarillo.",No indicado,poco común,Anexo 4
+Ave,Gallito de la peña,Rupicola peruvianus,Cotingidae,Passeriformes,"Macho rojo anaranjado, cortejo en grupo.",No indicado,común,Anexo 4
+Ave,Piha olivácea,Snowornis cryptolophus,Cotingidae,Passeriformes,Verde discreta.,No indicado,rara,Anexo 4
+Ave,Saltarín lomiazul,Lepidothrix isidorei,Pipridae,Passeriformes,Rabadilla azul.,No indicado,común,Anexo 4
+Ave,Saltarín rayado,Machaeropterus striolatus,Pipridae,Passeriformes,Produce sonidos con las alas.,No indicado,bastante común,Anexo 4
+Ave,Saltarín barbiblanco,Manacus manacus,Pipridae,Passeriformes,Chasquidos en el cortejo.,No indicado,muy rara,Anexo 4
+Ave,Saltarín alidorado,Masius chrysopterus,Pipridae,Passeriformes,Ala amarilla.,No indicado,poco común,Anexo 4
+Ave,Saltarín capuchidorado,Pipra erythrocephala,Pipridae,Passeriformes,Cabeza dorada.,No indicado,poco común,Anexo 4
+Ave,Saltarín lomiazul,Pipra isidorei,Pipridae,Passeriformes,Sinónimo de Lepidothrix isidorei.,No indicado,común,Anexo 4
+Ave,Saltarín coroniblanco,Pipra pipra,Pipridae,Passeriformes,Corona blanca.,No indicado,bastante común,Anexo 4
+Ave,Piprites alibandeado,Piprites chloris,Pipridae,Passeriformes,Verdoso.,No indicado,rara,Anexo 4
+Ave,Saltarincillo enano,Tyranneutes stolzmanni,Pipridae,Passeriformes,Muy pequeño.,No indicado,desconocida,Anexo 4
+Ave,Saltarín verde,Xenopipo holochlora,Pipridae,Passeriformes,Verde.,No indicado,rara,Anexo 4
+Ave,Saltarín azabache,Xenopipo unicolor,Pipridae,Passeriformes,Macho negro.,No indicado,rara,Anexo 4
+Ave,Plañidera elegante,Laniisoma buckleyi,Tityridae,Passeriformes,Rara.,No indicado,rara,Anexo 4
+Ave,Cabezón blanquinegro,Pachyramphus albogriseus,Tityridae,Passeriformes,Cabeza grande.,No indicado,rara,Anexo 4
+Ave,Cabezón nuquigrís,Pachyramphus castaneus,Tityridae,Passeriformes,Castaño.,No indicado,desconocida,Anexo 4
+Ave,Cabezón cachetiamarillo,Pachyramphus xanthogenys,Tityridae,Passeriformes,Mejilla amarilla.,No indicado,bastante común,Anexo 4
+Ave,Titira coroninegra,Tityra inquisitor,Tityridae,Passeriformes,Anida en huecos.,No indicado,rara,Anexo 4
+Ave,Titira enmascarada,Tityra semifasciata,Tityridae,Passeriformes,Cara roja.,No indicado,bastante común,Anexo 4
+Ave,Plañidera de Foothill,Schiffornis aenea,Tityridae,Passeriformes,"Parda, de piedemonte.",No indicado,rara,Anexo 4
+Ave,Vireón cejirrufo,Cyclarhis gujanensis,Vireonidae,Passeriformes,Ceja rufa.,No indicado,bastante común,Anexo 4
+Ave,Vireón piquinegro,Cyclarhis nigrirostris,Vireonidae,Passeriformes,Montano.,No indicado,bastante común,Anexo 4
+Ave,Verdillo oliváceo,Hylophilus olivaceus,Vireonidae,Passeriformes,De bordes.,No indicado,común,Anexo 4
+Ave,Vireo verdiamarillo,Vireo flavoviridis,Vireonidae,Passeriformes,Migratorio.,No indicado,rara,Anexo 4
+Ave,Vireo gorripardo,Vireo leucophrys,Vireonidae,Passeriformes,Montano.,No indicado,poco común,Anexo 4
+Ave,Vireón coronipizarro,Vireolanius leucotis,Vireonidae,Passeriformes,De dosel.,No indicado,bastante común,Anexo 4
+Ave,Vireo ojirrojo,Vireo olivaceus,Vireonidae,Passeriformes,Ojo rojo.,No indicado,rara,Anexo 4
+Ave,Urraca turquesa,Cyanolyca turcosa,Corvidae,Passeriformes,Azul con antifaz negro.,No indicado,bastante común,Anexo 4
+Ave,Urraca violácea,Cyanocorax violaceus,Corvidae,Passeriformes,"Violácea, ruidosa.",No indicado,rara,Anexo 4
+Ave,Urraca inca,Cyanocorax yncas,Corvidae,Passeriformes,Verde y amarilla.,No indicado,común,Anexo 4
+Ave,Golondrina fajiblanca,Atticora fasciata,Hirundinidae,Passeriformes,Banda blanca.,No indicado,común,Anexo 4
+Ave,Golondrina musliblanca,Atticora tibialis,Hirundinidae,Passeriformes,Pequeña.,No indicado,desconocida,Anexo 4
+Ave,Golondrina tijereta,Hirundo rustica,Hirundinidae,Passeriformes,Migratoria.,No indicado,poco común,Anexo 4
+Ave,Golondrina azul y blanca,Notiochelidon cyanoleuca,Hirundinidae,Passeriformes,Sinónimo de Pygochelidon cyanoleuca.,No indicado,común,Anexo 4
+Ave,Martín pechigrís,Progne chalybea,Hirundinidae,Passeriformes,Golondrina grande.,No indicado,bastante común,Anexo 4
+Ave,Martín pechipardo,Progne tapera,Hirundinidae,Passeriformes,Migrante austral.,No indicado,rara,Anexo 4
+Ave,Golondrina azul y blanca,Pygochelidon cyanoleuca,Hirundinidae,Passeriformes,Común en pueblos.,No indicado,común,Anexo 4
+Ave,Golondrina nuboselvática,Orochelidon flavipes,Hirundinidae,Passeriformes,Bosque nublado.,No indicado,poco común,Anexo 4
+Ave,Golondrina ventricafé,Orochelidon murina,Hirundinidae,Passeriformes,De montaña.,No indicado,común,Anexo 4
+Ave,Golondrina alirrasposa,Stelgidopteryx ruficollis,Hirundinidae,Passeriformes,De ríos.,No indicado,bastante común,Anexo 4
+Ave,Soterrey zorzal,Campylorhynchus turdinus,Troglodytidae,Passeriformes,Grande y ruidoso.,No indicado,desconocida,Anexo 4
+Ave,Soterrey rufo,Cinnycerthia unirufa,Troglodytidae,Passeriformes,En bandadas.,No indicado,común,Anexo 4
+Ave,Soterrey virtuoso,Cyphorhinus arada,Troglodytidae,Passeriformes,Canto melodioso.,No indicado,poco común,Anexo 4
+Ave,Soterrey pechicastaño,Cyphorhinus thoracicus,Troglodytidae,Passeriformes,Montano.,No indicado,poco común,Anexo 4
+Ave,Soterrey montés pechigrís,Henicorhina leucophrys,Troglodytidae,Passeriformes,Canto potente.,No indicado,poco común,Anexo 4
+Ave,Soterrey montés pechiblanco,Henicorhina leucosticta,Troglodytidae,Passeriformes,Sotobosque.,No indicado,bastante común,Anexo 4
+Ave,Soterrey coraya,Pheugopedius coraya,Troglodytidae,Passeriformes,Cara rayada.,No indicado,rara,Anexo 4
+Ave,Soterrey colillano,Pheugopedius euophrys,Troglodytidae,Passeriformes,Ceja blanca.,No indicado,común,Anexo 4
+Ave,Soterrey criollo,Troglodytes aedon,Troglodytidae,Passeriformes,Común en casas.,No indicado,poco común,Anexo 4
+Ave,Soterrey montañés,Troglodytes solstitialis,Troglodytidae,Passeriformes,De bosque alto.,No indicado,común,Anexo 4
+Ave,Soterrey dorsigrís,Odontorchilus branickii,Troglodytidae,Passeriformes,De dosel.,No indicado,bastante común,Anexo 4
+Ave,Mirlo acuático gorriblanco,Cinclus leucocephalus,Cinclidae,Passeriformes,Bucea en torrentes.,No indicado,poco común,Anexo 4
+Ave,Donacobio,Donacobius atricapilla,Donacobiidae,Passeriformes,De pantanos.,No indicado,rara,Anexo 4
+Ave,Zorzal de Swainson,Catharus ustulatus,Turdidae,Passeriformes,Migratorio.,No indicado,poco común,Anexo 4
+Ave,Solitario andino,Myadestes ralloides,Turdidae,Passeriformes,Canto aflautado.,No indicado,bastante común,Anexo 4
+Ave,Mirlo cuelliblanco,Turdus albicollis,Turdidae,Passeriformes,De selva.,No indicado,bastante común,Anexo 4
+Ave,Mirlo ventricastaño,Turdus fulviventris,Turdidae,Passeriformes,Vientre castaño.,No indicado,rara,Anexo 4
+Ave,Mirlo grande,Turdus fuscater,Turdidae,Passeriformes,Común en Loja.,No indicado,común,Anexo 4
+Ave,Mirlo piquinegro,Turdus ignobilis,Turdidae,Passeriformes,De zonas abiertas.,No indicado,común,Anexo 4
+Ave,Mirlo ojiclaro,Turdus leucops,Turdidae,Passeriformes,Ojo blanco.,No indicado,bastante común,Anexo 4
+Ave,Mirlo pizarroso andino,Turdus nigriceps,Turdidae,Passeriformes,Cabeza oscura.,No indicado,rara,Anexo 4
+Ave,Mirlo negribrilloso,Turdus serranus,Turdidae,Passeriformes,Negro brillante.,No indicado,bastante común,Anexo 4
+Ave,Bisbita del páramo,Anthus bogotensis,Motacillidae,Passeriformes,Camina en pajonal.,No indicado,bastante común,Anexo 4
+Ave,Reinita coronirrojiza,Basileuterus coronatus,Parulidae,Passeriformes,Corona rufa.,No indicado,poco común,Anexo 4
+Ave,Reinita lomianteada,Basileuterus fulvicauda,Parulidae,Passeriformes,De arroyos.,No indicado,común,Anexo 4
+Ave,Reinita crestinegra,Basileuterus nigrocristatus,Parulidae,Passeriformes,Montana.,No indicado,poco común,Anexo 4
+Ave,Reinita cabecilistada,Basileuterus tristriatus,Parulidae,Passeriformes,Cabeza rayada.,No indicado,poco común,Anexo 4
+Ave,Reinita collareja,Cardellina canadensis,Parulidae,Passeriformes,Migratoria.,No indicado,común,Anexo 4
+Ave,Reinita pechinaranja,Dendroica fusca,Parulidae,Passeriformes,Migratoria; sinónimo de Setophaga fusca.,No indicado,común,Anexo 4
+Ave,Candelita de anteojos,Myioborus melanocephalus,Parulidae,Passeriformes,Anteojos amarillos.,No indicado,común,Anexo 4
+Ave,Candelita goliplomiza,Myioborus miniatus,Parulidae,Passeriformes,Vientre amarillo.,No indicado,rara,Anexo 4
+Ave,Reinita coronirrojiza,Myiothlypis coronatus,Parulidae,Passeriformes,Sinónimo de Basileuterus coronatus.,No indicado,común,Anexo 4
+Ave,Reinita lomianteada,Myiothlypis fulvicauda,Parulidae,Passeriformes,Sinónimo de Basileuterus fulvicauda.,No indicado,muy rara,Anexo 4
+Ave,Reinita citrina,Myiothlypis luteoviridis,Parulidae,Passeriformes,Verde amarillenta.,No indicado,bastante común,Anexo 4
+Ave,Reinita crestinegra,Myiothlypis nigrocristata,Parulidae,Passeriformes,Sinónimo de Basileuterus nigrocristatus.,No indicado,común,Anexo 4
+Ave,Parula tropical,Parula pitiayumi,Parulidae,Passeriformes,Sinónimo de Setophaga pitiayumi.,No indicado,común,Anexo 4
+Ave,Reinita hornera,Seiurus aurocapilla,Parulidae,Passeriformes,"Migratoria, camina en el suelo.",No indicado,rara,Anexo 4
+Ave,Reinita pechinaranja,Setophaga fusca,Parulidae,Passeriformes,Migratoria.,No indicado,común,Anexo 4
+Ave,Parula tropical,Setophaga pitiayumi,Parulidae,Passeriformes,"Pequeña, pecho naranja.",No indicado,común,Anexo 4
+Ave,Candelita norteña,Setophaga ruticilla,Parulidae,Passeriformes,Migratoria.,No indicado,rara,Anexo 4
+Ave,Reinita collareja,Wilsonia canadiensis,Parulidae,Passeriformes,Sinónimo de Cardellina canadensis.,No indicado,rara,Anexo 4
+Ave,Tangara montana ventriescarlata,Anisognathus igniventris,Thraupidae,Passeriformes,Vientre rojo.,No indicado,común,Anexo 4
+Ave,Tangara montana lagrimosa,Anisognathus lachrymosus,Thraupidae,Passeriformes,Marca bajo el ojo.,No indicado,común,Anexo 4
+Ave,Tangara montana aliazul,Anisognathus somptuosus,Thraupidae,Passeriformes,Corona amarilla.,No indicado,común,Anexo 4
+Ave,Tangara montana pechinegra,Buthraupis eximia,Thraupidae,Passeriformes,De bosque alto.,No indicado,poco común,Anexo 4
+Ave,Tangara montana encapuchada,Buthraupis montana,Thraupidae,Passeriformes,"Grande, azul y amarilla.",No indicado,común,Anexo 4
+Ave,Tangara montana enmascarada,Buthraupis wetmorei,Thraupidae,Passeriformes,Rara y amenazada.,Vulnerable,bastante común,Anexo 4
+Ave,Tangara bermellón,Calochaetes coccineus,Thraupidae,Passeriformes,Rojo intenso.,No indicado,poco común,Anexo 4
+Ave,Gorradiadema,Catamblyrhynchus diadema,Thraupidae,Passeriformes,Frente afelpada dorada.,No indicado,común,Anexo 4
+Ave,Semillero colifajeado,Catamenia analis,Thraupidae,Passeriformes,Granívoro.,No indicado,rara,Anexo 4
+Ave,Semillero paramero,Catamenia homochroa,Thraupidae,Passeriformes,De páramo.,No indicado,rara,Anexo 4
+Ave,Tangara urraca,Cissopis leverianus,Thraupidae,Passeriformes,Blanca y negra.,No indicado,bastante común,Anexo 4
+Ave,Tangara orejinaranja,Chlorochrysa calliparaea,Thraupidae,Passeriformes,Verde brillante.,No indicado,común,Anexo 4
+Ave,Mielero verde,Chlorophanes spiza,Thraupidae,Passeriformes,"Verde, capucha negra.",No indicado,bastante común,Anexo 4
+Ave,Tangara carirroja,Chlorornis riefferii,Thraupidae,Passeriformes,"Verde, pico naranja.",No indicado,común,Anexo 4
+Ave,Tangara capuchigrís,Cnemoscopus rubrirostris,Thraupidae,Passeriformes,Pico rosado.,No indicado,común,Anexo 4
+Ave,Mielero flavo,Coereba flaveola,Thraupidae,Passeriformes,Toma néctar.,No indicado,común,Anexo 4
+Ave,Picocono coronado,Conirostrum albifrons,Thraupidae,Passeriformes,Pico cónico.,No indicado,bastante común,Anexo 4
+Ave,Picocono dorsiazul,Conirostrum sitticolor,Thraupidae,Passeriformes,Montano.,No indicado,común,Anexo 4
+Ave,Picocono culicastaño,Conirostrum speciosum,Thraupidae,Passeriformes,Pequeño.,No indicado,bastante común,Anexo 4
+Ave,Tangara crestirrufa,Creurgops verticalis,Thraupidae,Passeriformes,De dosel.,No indicado,poco común,Anexo 4
+Ave,Mielero purpúreo,Cyanerpes caeruleus,Thraupidae,Passeriformes,Patas amarillas.,No indicado,bastante común,Anexo 4
+Ave,Dacnis azul,Dacnis cayana,Thraupidae,Passeriformes,Azul turquesa.,No indicado,bastante común,Anexo 4
+Ave,Dacnis ventriamarillo,Dacnis flaviventer,Thraupidae,Passeriformes,Ojo rojo.,No indicado,rara,Anexo 4
+Ave,Dacnis carinegro,Dacnis lineata,Thraupidae,Passeriformes,Antifaz negro.,No indicado,bastante común,Anexo 4
+Ave,Pinchaflor flanquiblanco,Diglossa albilatera,Thraupidae,Passeriformes,Perfora flores.,No indicado,común,Anexo 4
+Ave,Pinchaflor azulado,Diglossa caerulescens,Thraupidae,Passeriformes,Azul apagado.,No indicado,bastante común,Anexo 4
+Ave,Pinchaflor enmascarado,Diglossa cyanea,Thraupidae,Passeriformes,Azul con antifaz.,No indicado,común,Anexo 4
+Ave,Pinchaflor negro,Diglossa humeralis,Thraupidae,Passeriformes,Perfora flores.,No indicado,bastante común,Anexo 4
+Ave,Pinchaflor satinado,Diglossa lafresnayii,Thraupidae,Passeriformes,Negro brillante.,No indicado,común,Anexo 4
+Ave,Pinchaflor pechicanelo,Diglossa sittoides,Thraupidae,Passeriformes,Vientre canela.,No indicado,rara,Anexo 4
+Ave,Tangara montana pechianteada,Dubusia taeniata,Thraupidae,Passeriformes,Ceja azulada.,No indicado,común,Anexo 4
+Ave,Pinzón pizarroso,Haplospiza rustica,Thraupidae,Passeriformes,Sigue floración del bambú.,No indicado,poco común,Anexo 4
+Ave,Hemispingo coroninegro,Hemispingus atropileus,Thraupidae,Passeriformes,En bambú.,No indicado,común,Anexo 4
+Ave,Hemispingo superciliado,Hemispingus superciliaris,Thraupidae,Passeriformes,Ceja blanca.,No indicado,bastante común,Anexo 4
+Ave,Hemispingo cabecinegro,Hemispingus verticalis,Thraupidae,Passeriformes,Del límite del bosque.,No indicado,común,Anexo 4
+Ave,Tangara guira,Hemithraupis guira,Thraupidae,Passeriformes,Garganta negra.,No indicado,bastante común,Anexo 4
+Ave,Mielero collarejo,Iridophanes pulcherrimus,Thraupidae,Passeriformes,Collar dorado.,No indicado,bastante común,Anexo 4
+Ave,Tangara pechianteada,Iridisornis analis,Thraupidae,Passeriformes,Azul y anteada.,No indicado,rara,Anexo 4
+Ave,Tangara coronidorada,Iridisornis rufivertex,Thraupidae,Passeriformes,Corona dorada.,No indicado,común,Anexo 4
+Ave,Tangara fulva,Lanio fulvus,Thraupidae,Passeriformes,Pico ganchudo.,No indicado,poco común,Anexo 4
+Ave,Semillero ventricastaño,Oryzoborus angolensis,Thraupidae,Passeriformes,Pico grueso.,No indicado,poco común,Anexo 4
+Ave,Frigilo plomizo,Phrygilus unicolor,Thraupidae,Passeriformes,"Gris, de páramo.",No indicado,poco común,Anexo 4
+Ave,Tangara pechianteada dorsiazul,Pipraeidea melanonota,Thraupidae,Passeriformes,Antifaz negro.,No indicado,bastante común,Anexo 4
+Ave,Tangara concha de vino,Ramphocelus carbo,Thraupidae,Passeriformes,Rojo oscuro.,No indicado,común,Anexo 4
+Ave,Saltador enmascarado,Saltator cinctus,Thraupidae,Passeriformes,"Raro, ligado a Podocarpus.",Casi amenazada,rara,Anexo 4
+Ave,Saltador grisáceo,Saltator coerulescens,Thraupidae,Passeriformes,Gris.,No indicado,bastante común,Anexo 4
+Ave,Picogrueso piquirrojo,Saltator grossus,Thraupidae,Passeriformes,Pico rojo.,No indicado,bastante común,Anexo 4
+Ave,Saltador golianteado,Saltator maximus,Thraupidae,Passeriformes,Garganta anteada.,No indicado,bastante común,Anexo 4
+Ave,Tangara caretiblanca,Sericossypha albocristata,Thraupidae,Passeriformes,"Corona blanca, ruidosa.",No indicado,rara,Anexo 4
+Ave,Espiguero ventricastaño,Sporophila castaneiventris,Thraupidae,Passeriformes,Granívoro.,No indicado,poco común,Anexo 4
+Ave,Espiguero variable,Sporophila corvina,Thraupidae,Passeriformes,Granívoro.,No indicado,bastante común,Anexo 4
+Ave,Espiguero negriblanco,Sporophila luctuosa,Thraupidae,Passeriformes,Granívoro.,No indicado,poco común,Anexo 4
+Ave,Espiguero ventriamarillo,Sporophila nigricollis,Thraupidae,Passeriformes,Capucha negra.,No indicado,poco común,Anexo 4
+Ave,Tangara crestiflama,Tachyphonus cristatus,Thraupidae,Passeriformes,Cresta anaranjada.,No indicado,poco común,Anexo 4
+Ave,Tangara filiblanca,Tachyphonus rufus,Thraupidae,Passeriformes,Macho negro.,No indicado,bastante común,Anexo 4
+Ave,Tangara crestifulva,Tachyphonus surinamus,Thraupidae,Passeriformes,Rabadilla fulva.,No indicado,rara,Anexo 4
+Ave,Tangara dorada,Tangara arthus,Thraupidae,Passeriformes,Amarilla dorada.,No indicado,común,Anexo 4
+Ave,Tangara paraíso,Tangara chilensis,Thraupidae,Passeriformes,Muy colorida.,No indicado,común,Anexo 4
+Ave,Tangara orejidorada,Tangara chrysotis,Thraupidae,Passeriformes,Oreja dorada.,No indicado,bastante común,Anexo 4
+Ave,Tangara capuchiazul,Tangara cyanicollis,Thraupidae,Passeriformes,Capucha azul.,No indicado,común,Anexo 4
+Ave,Tangara cejiazul,Tangara cyanotis,Thraupidae,Passeriformes,Ceja azul.,No indicado,rara,Anexo 4
+Ave,Tangara cabecibaya,Tangara gyrola,Thraupidae,Passeriformes,Cabeza castaña.,No indicado,bastante común,Anexo 4
+Ave,Tangara turquesa,Tangara mexicana,Thraupidae,Passeriformes,Azul y amarilla.,No indicado,poco común,Anexo 4
+Ave,Tangara enmascarada,Tangara nigrocincta,Thraupidae,Passeriformes,Antifaz.,No indicado,poco común,Anexo 4
+Ave,Tangara lentejuelada,Tangara nigroviridis,Thraupidae,Passeriformes,Moteado brillante.,No indicado,poco común,Anexo 4
+Ave,Tangara palmera,Thraupis palmarum,Thraupidae,Passeriformes,"Oliva, en palmas.",No indicado,bastante común,Anexo 4
+Ave,Tangara goliplata,Tangara parfudakii,Thraupidae,Passeriformes,Garganta plateada.,No indicado,común,Anexo 4
+Ave,Tangara punteada,Tangara punctata,Thraupidae,Passeriformes,Moteada.,No indicado,común,Anexo 4
+Ave,Tangara nuquidorada,Tangara ruficervix,Thraupidae,Passeriformes,Nuca dorada.,No indicado,rara,Anexo 4
+Ave,Tangara verdidorada,Tangara schrankii,Thraupidae,Passeriformes,Antifaz negro.,No indicado,común,Anexo 4
+Ave,Tangara azulinegra,Tangara vassorii,Thraupidae,Passeriformes,Azul intenso.,No indicado,común,Anexo 4
+Ave,Tangara coroniazafrán,Tangara xanthocephala,Thraupidae,Passeriformes,Cabeza amarilla.,No indicado,bastante común,Anexo 4
+Ave,Tangara ventriamarilla,Tangara xanthogastra,Thraupidae,Passeriformes,Moteada.,No indicado,bastante común,Anexo 4
+Ave,Tangara golondrina,Tersina viridis,Thraupidae,Passeriformes,Turquesa.,No indicado,bastante común,Anexo 4
+Ave,Tangara gorriazul,Thraupis cyanocephala,Thraupidae,Passeriformes,Montana.,No indicado,común,Anexo 4
+Ave,Tangara azuleja,Thraupis episcopus,Thraupidae,Passeriformes,Común.,No indicado,bastante común,Anexo 4
+Ave,Tangara pechicanela,Thlypopsis ornata,Thraupidae,Passeriformes,Cabeza naranja.,No indicado,común,Anexo 4
+Ave,Semillerito negriazulado,Volatinia jacarina,Thraupidae,Passeriformes,Saltos de cortejo.,No indicado,bastante común,Anexo 4
+Ave,Sabanero cejiamarillo,Ammodramus aurifrons,Emberizidae,Passeriformes,De pastizales.,No indicado,común,Anexo 4
+Ave,Matorralero nuquirrufo,Atlapetes latinuchus,Emberizidae,Passeriformes,Nuca rufa.,No indicado,bastante común,Anexo 4
+Ave,Matorralero nuquipálido,Atlapetes pallidinucha,Emberizidae,Passeriformes,Límite del bosque.,No indicado,común,Anexo 4
+Ave,Matorralero gorrirrufo,Atlapetes rufinucha,Emberizidae,Passeriformes,Corona rufa.,No indicado,común,Anexo 4
+Ave,Matorralero cejigrís,Arremon assimilis,Emberizidae,Passeriformes,Sotobosque.,No indicado,común,Anexo 4
+Ave,Saltón piquinaranja,Arremon aurantiirostris,Emberizidae,Passeriformes,Pico naranja.,No indicado,bastante común,Anexo 4
+Ave,Matorralero gorricastaño,Arremon brunneinucha,Emberizidae,Passeriformes,Garganta blanca.,No indicado,poco común,Anexo 4
+Ave,Matorralero oliváceo,Arremon castaneiceps,Emberizidae,Passeriformes,Raro.,No indicado,poco común,Anexo 4
+Ave,Matorralero cabecilistado,Arremon torquatus,Emberizidae,Passeriformes,Cabeza rayada.,No indicado,poco común,Anexo 4
+Ave,Clorospingo golicinéreo,Chlorospingus canigularis,Emberizidae,Passeriformes,Garganta gris.,No indicado,poco común,Anexo 4
+Ave,Clorospingo goliamarillo,Chlorospingus flavigularis,Emberizidae,Passeriformes,Garganta amarilla.,No indicado,común,Anexo 4
+Ave,Clorospingo común,Chlorospingus ophthalmicus,Emberizidae,Passeriformes,Mancha tras el ojo.,No indicado,poco común,Anexo 4
+Ave,Clorospingo bigotiamarillo,Chlorospingus parvirostris,Emberizidae,Passeriformes,Pico corto.,No indicado,poco común,Anexo 4
+Ave,Chingolo (gorrión),Zonotrichia capensis,Emberizidae,Passeriformes,Muy común en Loja.,No indicado,común,Anexo 4
+Ave,Picogrueso negriazulado,Cyanocompsa cyanoides,Cardinalidae,Passeriformes,Pico grueso.,No indicado,rara,Anexo 4
+Ave,Picogrueso amarillo (huiracchuro),Pheucticus chrysogaster,Cardinalidae,Passeriformes,Amarillo brillante.,No indicado,bastante común,Anexo 4
+Ave,Piranga aliblanca,Piranga leucoptera,Cardinalidae,Passeriformes,Barras blancas.,No indicado,bastante común,Anexo 4
+Ave,Piranga dentada,Piranga lutea,Cardinalidae,Passeriformes,Rojiza.,No indicado,poco común,Anexo 4
+Ave,Piranga roja,Piranga rubra,Cardinalidae,Passeriformes,Migratoria.,No indicado,bastante común,Anexo 4
+Ave,Piranga capuchirroja,Piranga rubriceps,Cardinalidae,Passeriformes,Cabeza roja.,No indicado,bastante común,Anexo 4
+Ave,Cacique piquiamarillo,Amblycercus holosericeus,Icteridae,Passeriformes,En bambú.,No indicado,bastante común,Anexo 4
+Ave,Cacique lomiamarillo,Cacicus cela,Icteridae,Passeriformes,Nidos colgantes en colonia.,No indicado,poco común,Anexo 4
+Ave,Cacique montañés,Cacicus chrysonotus,Icteridae,Passeriformes,De bosque alto.,No indicado,poco común,Anexo 4
+Ave,Cacique montano norteño,Cacicus leucoramphus,Icteridae,Passeriformes,Rabadilla amarilla.,No indicado,bastante común,Anexo 4
+Ave,Cacique lomiescarlata,Cacicus uropygialis,Icteridae,Passeriformes,Rabadilla roja.,No indicado,bastante común,Anexo 4
+Ave,Negro matorralero,Dives warszewiczi,Icteridae,Passeriformes,"Negro, gregario.",No indicado,rara,Anexo 4
+Ave,Vaquero brilloso,Molothrus bonariensis,Icteridae,Passeriformes,Pone huevos en nidos ajenos.,No indicado,poco común,Anexo 4
+Ave,Oropéndola dorsirrojiza,Psarocolius angustifrons,Icteridae,Passeriformes,Nidos colgantes.,No indicado,poco común,Anexo 4
+Ave,Oropéndola crestada,Psarocolius decumanus,Icteridae,Passeriformes,"Grande, cola amarilla.",No indicado,común,Anexo 4
+Ave,Clorofonia nuquiazul,Chlorophonia cyanea,Fringillidae,Passeriformes,Verde y azul.,No indicado,poco común,Anexo 4
+Ave,Clorofonia pechicastaña,Chlorophonia pyrrhophrys,Fringillidae,Passeriformes,Ceja castaña.,No indicado,poco común,Anexo 4
+Ave,Eufonia lomidorada,Euphonia cyanocephala,Fringillidae,Passeriformes,Corona azul.,No indicado,rara,Anexo 4
+Ave,Eufonia piquigruesa,Euphonia laniirostris,Fringillidae,Passeriformes,Garganta amarilla.,No indicado,bastante común,Anexo 4
+Ave,Eufonia verdibronceada,Euphonia mesochrysa,Fringillidae,Passeriformes,Verde oliva.,No indicado,bastante común,Anexo 4
+Ave,Eufonia ventrinaranja,Euphonia xanthogaster,Fringillidae,Passeriformes,Común.,No indicado,común,Anexo 4
+Ave,Jilguero encapuchado,Spinus magellanicus,Fringillidae,Passeriformes,"Cabeza negra, amarillo.",No indicado,poco común,Anexo 4
+Ave,Jilguero oliváceo,Spinus olivaceus,Fringillidae,Passeriformes,Oliva y negro.,No indicado,poco común,Anexo 4
+Ave,Gallinazo rey,Sarcoramphus papa,Cathartidae,Cathartiformes,Cuerpo blanco y cabeza multicolor.,No indicado,No indicada,Anexo 10
+Mamífero,Zarigüeya común,Didelphis marsupialis,Didelphidae,Didelphimorphia,Marsupial nocturno y omnívoro.,No indicado,común,Anexo 6
+Mamífero,Zarigüeya andina de orejas blancas,Didelphis pernigra,Didelphidae,Didelphimorphia,Marsupial nocturno y omnívoro.,No indicado,común,Anexo 6
+Mamífero,Raposa marrón de cuatro ojos,Metachirus nudicaudatus,Didelphidae,Didelphimorphia,Marsupial con manchas sobre los ojos.,No indicado,no común,Anexo 6
+Mamífero,Raposa de cuatro ojos de Anderson,Philander andersoni,Didelphidae,Didelphimorphia,Marsupial arborícola y terrestre.,No indicado,no común,Anexo 6
+Mamífero,Ratón marsupial sedoso,Caenolestes fuliginosus,Caenolestidae,Paucituberculata,Pequeño marsupial de bosques fríos.,No indicado,frecuente,Anexo 6
+Mamífero,Armadillo de nueve bandas,Dasypus novemcinctus,Dasypodidae,Cingulata,"Mamífero con caparazón, excavador.",No indicado,común,Anexo 6
+Mamífero,Perezoso de tres dedos de garganta marrón,Bradypus variegatus,Bradypodidae,Pilosa,"Arborícola y muy lento, come hojas.",No indicado,común,Anexo 6
+Mamífero,Perezoso de dos dedos de oriente,Choloepus didactylus,Megalonychidae,Pilosa,Arborícola nocturno de movimientos lentos.,No indicado,frecuente,Anexo 6
+Mamífero,Oso hormiguero gigante,Myrmecophaga tridactyla,Myrmecophagidae,Pilosa,Gran comedor de hormigas con lengua larga.,Nacional: Vulnerable; Global: Vulnerable,rara,Anexo 6
+Mamífero,Mono aullador rojo,Alouatta seniculus,Atelidae,Primates,Mono de potente aullido.,Casi amenazada,común,Anexo 6
+Mamífero,Mono araña de vientre amarillo,Ateles belzebuth,Atelidae,Primates,Mono de extremidades largas y cola prensil.,Nacional: En peligro; Global: En peligro,rara,Anexo 6
+Mamífero,Mono lanudo de Pöppig,Lagothrix poeppigii,Atelidae,Primates,Mono grande de pelaje denso.,Nacional: En peligro; Global: Vulnerable,común,Anexo 6
+Mamífero,Ratón campestre de tierras altas,Akodon aerosus,Cricetidae,Rodentia,Roedor pequeño de suelo.,No indicado,no común,Anexo 6
+Mamífero,Ratón campestre delicado,Akodon mollis,Cricetidae,Rodentia,Roedor pequeño de suelo.,No indicado,común,Anexo 6
+Mamífero,Ratón campestre El Dorado,Akodon orophilus,Cricetidae,Rodentia,Roedor pequeño de suelo.,No indicado,no común,Anexo 6
+Mamífero,Ratón arrocero altísimo,Microryzomys altissimus,Cricetidae,Rodentia,Ratón diminuto de montaña.,No indicado,común,Anexo 6
+Mamífero,Ratón arrocero diminuto,Microryzomys minutus,Cricetidae,Rodentia,Ratón diminuto de montaña.,No indicado,común,Anexo 6
+Mamífero,Rata de bosque nublado de Tomes,Nephelomys albigularis,Cricetidae,Rodentia,Roedor de bosque nublado.,No indicado,común,Anexo 6
+Mamífero,Rata ecuatoriana de bosque nublado,Nephelomys auriventer,Cricetidae,Rodentia,Roedor de bosque nublado.,No indicado,no común,Anexo 6
+Mamífero,Rata trepadora de pies anchos,Rhipidomys latimanus,Cricetidae,Rodentia,Roedor trepador.,No indicado,rara,Anexo 6
+Mamífero,Ratón andino,Thomasomys sp.,Cricetidae,Rodentia,Roedor andino de montaña.,No indicado,desconocida,Anexo 6
+Mamífero,Ratón andino silvestre,Thomasomys silvestris,Cricetidae,Rodentia,Roedor andino de montaña.,No indicado,no común,Anexo 6
+Mamífero,Guanta de tierras bajas,Cuniculus paca,Cuniculidae,Rodentia,Roedor grande nocturno con manchas blancas.,Casi amenazada,común,Anexo 6
+Mamífero,Guanta andina,Cuniculus taczanowskii,Cuniculidae,Rodentia,Roedor grande nocturno con manchas blancas.,Nacional: Casi amenazada; Global: Casi amenazada,rara,Anexo 6
+Mamífero,Puerco espín de espina bicolor,Coendou bicolor,Erethizontidae,Rodentia,Roedor arborícola con espinas.,Datos insuficientes,común,Anexo 6
+Mamífero,Puerco espín quichua,Coendou quichua,Erethizontidae,Rodentia,Roedor arborícola con espinas.,Nacional: Vulnerable; Global: Datos insuficientes,no común,Anexo 6
+Mamífero,Ardilla de cola roja,Sciurus granatensis,Sciuridae,Rodentia,Roedor arborícola diurno.,No indicado,común,Anexo 6
+Mamífero,Murciélago longirostro con cola,Anoura caudifer,Phyllostomidae,Chiroptera,Murciélago que se alimenta de néctar y poliniza.,No indicado,frecuente,Anexo 6
+Mamífero,Murciélago longirostro de Geoffroy,Anoura geoffroyi,Phyllostomidae,Chiroptera,Murciélago que se alimenta de néctar y poliniza.,No indicado,común,Anexo 6
+Mamífero,Murciélago sedoso de cola corta,Carollia brevicauda,Phyllostomidae,Chiroptera,Murciélago frugívoro dispersor de semillas.,No indicado,común,Anexo 6
+Mamífero,Murciélago castaño de cola corta,Carollia castanea,Phyllostomidae,Chiroptera,Murciélago frugívoro dispersor de semillas.,No indicado,común,Anexo 6
+Mamífero,Murciélago común de cola corta,Carollia perspicillata,Phyllostomidae,Chiroptera,Murciélago frugívoro dispersor de semillas.,No indicado,común,Anexo 6
+Mamífero,Murciélago vampiro común,Desmodus rotundus,Phyllostomidae,Chiroptera,"Se alimenta de sangre, puede transmitir rabia.",No indicado,común,Anexo 6
+Mamífero,Murciélago frutero aterciopelado,Enchisthenes hartii,Phyllostomidae,Chiroptera,Murciélago frugívoro.,No indicado,no común,Anexo 6
+Mamífero,Murciélago nariz de lanza de Tomes,Lonchorhina aurita,Phyllostomidae,Chiroptera,Murciélago insectívoro con hoja nasal muy larga.,No indicado,no común,Anexo 6
+Mamífero,Murciélago de Macconnell,Mesophylla macconnelli,Phyllostomidae,Chiroptera,Pequeño murciélago frugívoro.,No indicado,no común,Anexo 6
+Mamífero,Murciélago orejudo pequeño común,Micronycteris megalotis,Phyllostomidae,Chiroptera,Murciélago insectívoro de orejas grandes.,No indicado,frecuente,Anexo 6
+Mamífero,Murciélago rayado de nariz peluda,Mimon crenulatum,Phyllostomidae,Chiroptera,Murciélago insectívoro con hoja nasal.,No indicado,frecuente,Anexo 6
+Mamífero,Murciélago de nariz ancha de Alberico,Platyrrhinus albericoi,Phyllostomidae,Chiroptera,Murciélago frugívoro con líneas faciales.,No indicado,frecuente,Anexo 6
+Mamífero,Murciélago de nariz ancha de listas tenues,Platyrrhinus infuscus,Phyllostomidae,Chiroptera,Murciélago frugívoro con líneas faciales.,No indicado,frecuente,Anexo 6
+Mamífero,Murciélago peruano de nariz ancha,Platyrrhinus nigellus,Phyllostomidae,Chiroptera,Murciélago frugívoro con líneas faciales.,Casi amenazada,no común,Anexo 6
+Mamífero,Murciélago frutero pequeño común,Rhinophylla pumilio,Phyllostomidae,Chiroptera,Pequeño murciélago frugívoro.,No indicado,común,Anexo 6
+Mamífero,Murciélago de hombros amarillos de dos dientes,Sturnira bidens,Phyllostomidae,Chiroptera,Murciélago frugívoro de hombros amarillos.,No indicado,frecuente,Anexo 6
+Mamífero,Murciélago de hombros amarillos de Bogotá,Sturnira bogotensis,Phyllostomidae,Chiroptera,Murciélago frugívoro de hombros amarillos.,No indicado,no común,Anexo 6
+Mamífero,Murciélago peludo de hombros amarillos,Sturnira erythromos,Phyllostomidae,Chiroptera,Murciélago frugívoro de hombros amarillos.,No indicado,frecuente,Anexo 6
+Mamífero,Murciélago pequeño de hombros amarillos,Sturnira lilium,Phyllostomidae,Chiroptera,Murciélago frugívoro de hombros amarillos.,No indicado,común,Anexo 6
+Mamífero,Murciélago de hombros amarillos de oriente,Sturnira oporaphilum,Phyllostomidae,Chiroptera,Murciélago frugívoro de hombros amarillos.,Casi amenazada,frecuente,Anexo 6
+Mamífero,Murciélago mastín negro,Molossus rufus,Molossidae,Chiroptera,Murciélago insectívoro de vuelo rápido.,No indicado,no común,Anexo 6
+Mamífero,Murciélago de cola libre de Brasil,Tadarida brasiliensis,Molossidae,Chiroptera,"Murciélago insectívoro, forma grandes colonias.",No indicado,rara,Anexo 6
+Mamífero,Murciélago marrón andino,Eptesicus andinus,Vespertilionidae,Chiroptera,Murciélago insectívoro.,Datos insuficientes,no común,Anexo 6
+Mamífero,Murciélago marrón orejón andino,Histiotus montanus,Vespertilionidae,Chiroptera,Murciélago insectívoro de grandes orejas.,No indicado,no común,Anexo 6
+Mamífero,Murciélago rojo,Lasiurus blossevillii,Vespertilionidae,Chiroptera,Murciélago insectívoro de pelaje rojizo.,No indicado,no común,Anexo 6
+Mamífero,Murciélago vespertino negro,Myotis nigricans,Vespertilionidae,Chiroptera,Pequeño murciélago insectívoro.,No indicado,común,Anexo 6
+Mamífero,Conejo silvestre,Sylvilagus brasiliensis,Leporidae,Lagomorpha,Conejo herbívoro.,No indicado,común,Anexo 6
+Mamífero,Musaraña montana de orejas cortas,Cryptotis montivaga,Soricidae,Soricomorpha,Pequeño insectívoro de hocico puntiagudo.,Datos insuficientes,no común,Anexo 6
+Mamífero,Lobo de páramo,Lycalopex culpaeus,Canidae,Carnivora,"Cánido de páramo, omnívoro.",Vulnerable,frecuente,Anexo 6
+Mamífero,Gato de las pampas,Leopardus pajeros,Felidae,Carnivora,"Felino manchado o listado, nocturno.",Vulnerable,rara,Anexo 6
+Mamífero,Ocelote,Leopardus pardalis,Felidae,Carnivora,"Felino manchado o listado, nocturno.",Casi amenazada,no común,Anexo 6
+Mamífero,Tigrillo chico manchado,Leopardus tigrinus,Felidae,Carnivora,"Felino manchado o listado, nocturno.",Nacional: Vulnerable; Global: Vulnerable,rara,Anexo 6
+Mamífero,Puma,Puma concolor,Felidae,Carnivora,Felino carnívoro.,Vulnerable,no común,Anexo 6
+Mamífero,Jaguarundi,Puma yagouaroundi,Felidae,Carnivora,Felino carnívoro.,Casi amenazada,no común,Anexo 6
+Mamífero,Zorrillo,Conepatus semistriatus,Mephitidae,Carnivora,Se defiende con secreción de mal olor.,No indicado,frecuente,Anexo 6
+Mamífero,Cabeza de mate,Eira barbara,Mustelidae,Carnivora,Mustélido ágil y omnívoro.,No indicado,frecuente,Anexo 6
+Mamífero,Nutria neotropical,Lontra longicaudis,Mustelidae,Carnivora,Carnívoro semiacuático que come peces.,Nacional: Vulnerable; Global: Datos insuficientes,no común,Anexo 6
+Mamífero,Comadreja andina,Mustela frenata,Mustelidae,Carnivora,Pequeño cazador de roedores.,No indicado,frecuente,Anexo 6
+Mamífero,Cuchucho,Nasua nasua,Procyonidae,Carnivora,Omnívoro diurno de hocico largo.,No indicado,común,Anexo 6
+Mamífero,Cusumbo,Potos flavus,Procyonidae,Carnivora,"Nocturno, arborícola y frugívoro.",No indicado,común,Anexo 6
+Mamífero,Oso de anteojos,Tremarctos ornatus,Ursidae,Carnivora,"Único oso de Sudamérica, especie paraguas.",Nacional: En peligro; Global: Vulnerable,no común,Anexo 6
+Mamífero,Tapir de montaña,Tapirus pinchaque,Tapiridae,Perissodactyla,Gran herbívoro dispersor de semillas.,Nacional: En peligro crítico; Global: En peligro,rara,Anexo 6
+Mamífero,Tapir amazónico,Tapirus terrestris,Tapiridae,Perissodactyla,Gran herbívoro dispersor de semillas.,Nacional: En peligro; Global: Vulnerable,rara,Anexo 6
+Mamífero,Venado colorado,Mazama americana,Cervidae,Artiodactyla,"Venado de bosque, solitario.",Nacional: Casi amenazada; Global: Datos insuficientes,no común,Anexo 6
+Mamífero,Venado colorado enano,Mazama rufina,Cervidae,Artiodactyla,"Venado de bosque, solitario.",Nacional: Vulnerable; Global: Vulnerable,no común,Anexo 6
+Mamífero,Ciervo enano,Pudu mephistophiles,Cervidae,Artiodactyla,Uno de los ciervos más pequeños del mundo.,Nacional: Vulnerable; Global: Vulnerable,rara,Anexo 6
+Mamífero,Pecarí de labio blanco,Tayassu pecari,Tayassuidae,Artiodactyla,Pecarí que vive en manadas.,Nacional: En peligro; Global: Vulnerable,no común,Anexo 6
+Anfibio,Rana cohete,Allobates kingsburyi,Aromobatidae,Anura,Rana pequeña diurna de hojarasca.,Datos insuficientes,No indicada,Anexo 7
+Anfibio,Jambato (rana arlequín),Atelopus nepiozomus,Bufonidae,Anura,Sapo de colores vivos ligado a arroyos; su piel tiene toxinas.,Datos insuficientes,No indicada,Anexo 7
+Anfibio,Jambato (rana arlequín),Atelopus podocarpus,Bufonidae,Anura,Sapo de colores vivos ligado a arroyos; su piel tiene toxinas.,En peligro crítico,No indicada,Anexo 7
+Anfibio,Sapo,Rhinella margaritifera,Bufonidae,Anura,Sapo con glándulas parótidas tóxicas.,Preocupación menor,No indicada,Anexo 7
+Anfibio,Sapo,Rhinella marina,Bufonidae,Anura,Sapo con glándulas parótidas tóxicas.,Preocupación menor,No indicada,Anexo 7
+Anfibio,Rana de cristal,Centrolene audax,Centrolenidae,Anura,"Vientre translúcido, vive en vegetación junto a arroyos.",En peligro,No indicada,Anexo 7
+Anfibio,Rana de cristal,Chimerella mariaelenae,Centrolenidae,Anura,"Vientre translúcido, arbórea.",Datos insuficientes,No indicada,Anexo 7
+Anfibio,Rana de cristal,Hyalinobatrachium munozorum,Centrolenidae,Anura,Órganos visibles a través del vientre.,Preocupación menor,No indicada,Anexo 7
+Anfibio,Rana de cristal,Hyalinobatrachium pellucidum,Centrolenidae,Anura,Órganos visibles a través del vientre.,En peligro crítico,No indicada,Anexo 7
+Anfibio,Rana de cristal,Nymphargus cariticommatus,Centrolenidae,Anura,Arbórea de quebradas.,Datos insuficientes,No indicada,Anexo 7
+Anfibio,Rana de cristal,Nymphargus chancas,Centrolenidae,Anura,Arbórea de quebradas.,Datos insuficientes,No indicada,Anexo 7
+Anfibio,Rana de cristal,Nymphargus cochranae,Centrolenidae,Anura,Arbórea de quebradas.,Preocupación menor,No indicada,Anexo 7
+Anfibio,Rana de páramo,Lynchius flavomaculatus,Craugastoridae,Anura,Rana terrestre de altura.,Datos insuficientes,No indicada,Anexo 7
+Anfibio,Rana de páramo,Lynchius simmonsi,Craugastoridae,Anura,Rana terrestre de altura.,En peligro,No indicada,Anexo 7
+Anfibio,Rana cutín,Pristimantis altamazonicus,Craugastoridae,Anura,Rana de desarrollo directo (sin renacuajo).,Preocupación menor,No indicada,Anexo 7
+Anfibio,Rana cutín,Pristimantis andinognomus,Craugastoridae,Anura,Rana de desarrollo directo (sin renacuajo).,Datos insuficientes,No indicada,Anexo 7
+Anfibio,Rana cutín,Pristimantis atratus,Craugastoridae,Anura,Rana de desarrollo directo (sin renacuajo).,En peligro,No indicada,Anexo 7
+Anfibio,Rana cutín,Pristimantis bromeliaceus,Craugastoridae,Anura,Rana de desarrollo directo (sin renacuajo).,Casi amenazada,No indicada,Anexo 7
+Anfibio,Rana cutín,Pristimantis cajamarcensis,Craugastoridae,Anura,Rana de desarrollo directo (sin renacuajo).,Preocupación menor,No indicada,Anexo 7
+Anfibio,Rana cutín,Pristimantis colodactylus,Craugastoridae,Anura,Rana de desarrollo directo (sin renacuajo).,Vulnerable,No indicada,Anexo 7
+Anfibio,Rana cutín,Pristimantis conspicillatus,Craugastoridae,Anura,Rana de desarrollo directo (sin renacuajo).,Preocupación menor,No indicada,Anexo 7
+Anfibio,Rana cutín,Pristimantis croceoinguinis,Craugastoridae,Anura,Rana de desarrollo directo (sin renacuajo).,Preocupación menor,No indicada,Anexo 7
+Anfibio,Rana cutín,Pristimantis cryptomelas,Craugastoridae,Anura,Rana de desarrollo directo (sin renacuajo).,Preocupación menor,No indicada,Anexo 7
+Anfibio,Rana cutín,Pristimantis diadematus,Craugastoridae,Anura,Rana de desarrollo directo (sin renacuajo).,Preocupación menor,No indicada,Anexo 7
+Anfibio,Rana cutín,Pristimantis galdi,Craugastoridae,Anura,Rana de desarrollo directo (sin renacuajo).,Preocupación menor,No indicada,Anexo 7
+Anfibio,Rana cutín,Pristimantis incomptus,Craugastoridae,Anura,Rana de desarrollo directo (sin renacuajo).,Casi amenazada,No indicada,Anexo 7
+Anfibio,Rana cutín,Pristimantis katoptroides,Craugastoridae,Anura,Rana de desarrollo directo (sin renacuajo).,Casi amenazada,No indicada,Anexo 7
+Anfibio,Rana cutín,Pristimantis lanthanites,Craugastoridae,Anura,Rana de desarrollo directo (sin renacuajo).,Casi amenazada,No indicada,Anexo 7
+Anfibio,Rana cutín,Pristimantis martiae,Craugastoridae,Anura,Rana de desarrollo directo (sin renacuajo).,Casi amenazada,No indicada,Anexo 7
+Anfibio,Rana cutín,Pristimantis minimus,Craugastoridae,Anura,Rana de desarrollo directo (sin renacuajo).,Casi amenazada,No indicada,Anexo 7
+Anfibio,Rana cutín,Pristimantis muscosus,Craugastoridae,Anura,Rana de desarrollo directo (sin renacuajo).,Casi amenazada,No indicada,Anexo 7
+Anfibio,Rana cutín,Pristimantis myersi,Craugastoridae,Anura,Rana de desarrollo directo (sin renacuajo).,Casi amenazada,No indicada,Anexo 7
+Anfibio,Rana cutín,Pristimantis nephophilus,Craugastoridae,Anura,Rana de desarrollo directo (sin renacuajo).,Casi amenazada,No indicada,Anexo 7
+Anfibio,Rana cutín,Pristimantis orcesi,Craugastoridae,Anura,Rana de desarrollo directo (sin renacuajo).,Casi amenazada,No indicada,Anexo 7
+Anfibio,Rana cutín,Pristimantis nigrogriseus,Craugastoridae,Anura,Rana de desarrollo directo (sin renacuajo).,Casi amenazada,No indicada,Anexo 7
+Anfibio,Rana cutín,Pristimantis orestes,Craugastoridae,Anura,Rana de desarrollo directo (sin renacuajo).,Casi amenazada,No indicada,Anexo 7
+Anfibio,Rana cutín,Pristimantis pataikos,Craugastoridae,Anura,Rana de desarrollo directo (sin renacuajo).,Casi amenazada,No indicada,Anexo 7
+Anfibio,Rana cutín,Pristimantis perculos,Craugastoridae,Anura,Rana de desarrollo directo (sin renacuajo).,Casi amenazada,No indicada,Anexo 7
+Anfibio,Rana cutín,Pristimantis peruvianus,Craugastoridae,Anura,Rana de desarrollo directo (sin renacuajo).,Casi amenazada,No indicada,Anexo 7
+Anfibio,Rana cutín,Pristimantis quaquaversus,Craugastoridae,Anura,Rana de desarrollo directo (sin renacuajo).,Casi amenazada,No indicada,Anexo 7
+Anfibio,Rana cutín,Pristimantis riveti,Craugastoridae,Anura,Rana de desarrollo directo (sin renacuajo).,Casi amenazada,No indicada,Anexo 7
+Anfibio,Rana cutín,Pristimantis schultei,Craugastoridae,Anura,Rana de desarrollo directo (sin renacuajo).,Casi amenazada,No indicada,Anexo 7
+Anfibio,Rana cutín,Pristimantis serendipitus,Craugastoridae,Anura,Rana de desarrollo directo (sin renacuajo).,Casi amenazada,No indicada,Anexo 7
+Anfibio,Rana cutín,Pristimantis spinosus,Craugastoridae,Anura,Rana de desarrollo directo (sin renacuajo).,Casi amenazada,No indicada,Anexo 7
+Anfibio,Rana cutín,Pristimantis trachyblepharis,Craugastoridae,Anura,Rana de desarrollo directo (sin renacuajo).,Casi amenazada,No indicada,Anexo 7
+Anfibio,Rana cutín,Pristimantis versicolor,Craugastoridae,Anura,Rana de desarrollo directo (sin renacuajo).,Casi amenazada,No indicada,Anexo 7
+Anfibio,Rana nodriza,Colostethus fugax,Dendrobatidae,Anura,"Pequeña, diurna; transporta renacuajos.",Casi amenazada,No indicada,Anexo 7
+Anfibio,Rana nodriza,Hyloxalus cevallosi,Dendrobatidae,Anura,Diurna de orillas; transporta renacuajos.,Casi amenazada,No indicada,Anexo 7
+Anfibio,Rana nodriza,Hyloxalus mystax,Dendrobatidae,Anura,Diurna de orillas; transporta renacuajos.,Casi amenazada,No indicada,Anexo 7
+Anfibio,Rana marsupial,Gastrotheca monticola,Hemiphractidae,Anura,La hembra lleva los huevos en una bolsa dorsal.,Casi amenazada,No indicada,Anexo 7
+Anfibio,Rana marsupial,Gastrotheca psychrophila,Hemiphractidae,Anura,La hembra lleva los huevos en una bolsa dorsal.,Casi amenazada,No indicada,Anexo 7
+Anfibio,Ranita arbórea,Dendropsophus minutus,Hylidae,Anura,"Pequeña, de vegetación junto a charcas.",Casi amenazada,No indicada,Anexo 7
+Anfibio,Ranita arbórea,Dendropsophus rhodopeplus,Hylidae,Anura,"Pequeña, de vegetación junto a charcas.",Casi amenazada,No indicada,Anexo 7
+Anfibio,Ranita arbórea,Dendropsophus sarayacuensis,Hylidae,Anura,"Pequeña, de vegetación junto a charcas.",Casi amenazada,No indicada,Anexo 7
+Anfibio,Rana de torrente,Hyloscirtus phyllognathus,Hylidae,Anura,"Arbórea, se reproduce en ríos.",Casi amenazada,No indicada,Anexo 7
+Anfibio,Rana de torrente,Hyloscirtus tapichalaca,Hylidae,Anura,"Arbórea, se reproduce en ríos.",Casi amenazada,No indicada,Anexo 7
+Anfibio,Rana arbórea,Hypsiboas cinerascens,Hylidae,Anura,Dedos con discos adhesivos.,Casi amenazada,No indicada,Anexo 7
+Anfibio,Rana arbórea,Hypsiboas fasciatus,Hylidae,Anura,Dedos con discos adhesivos.,Casi amenazada,No indicada,Anexo 7
+Anfibio,Rana arbórea,Hypsiboas geographicus,Hylidae,Anura,Dedos con discos adhesivos.,Preocupación menor,No indicada,Anexo 7
+Anfibio,Rana arbórea,Hypsiboas lanciformis,Hylidae,Anura,Dedos con discos adhesivos.,Preocupación menor,No indicada,Anexo 7
+Anfibio,Rana de casco,Osteocephalus cannatellai,Hylidae,Anura,Arbórea con cabeza osificada.,Preocupación menor,No indicada,Anexo 7
+Anfibio,Rana de casco,Osteocephalus festae,Hylidae,Anura,Arbórea con cabeza osificada.,Datos insuficientes,No indicada,Anexo 7
+Anfibio,Rana de casco,Osteocephalus taurinus,Hylidae,Anura,Arbórea con cabeza osificada.,Preocupación menor,No indicada,Anexo 7
+Anfibio,Rana mono,Phyllomedusa vaillantii,Hylidae,Anura,"Verde, camina por las ramas; piel con secreciones activas.",Preocupación menor,No indicada,Anexo 7
+Anfibio,Rana de lluvia,Scinax cruentommus,Hylidae,Anura,Arbórea pequeña.,Preocupación menor,No indicada,Anexo 7
+Anfibio,Rana terrestre,Leptodactylus leptodactyloides,Leptodactylidae,Anura,Pone huevos en nidos de espuma.,Preocupación menor,No indicada,Anexo 7
+Anfibio,Rana terrestre,Leptodactylus petersii,Leptodactylidae,Anura,Pone huevos en nidos de espuma.,Datos insuficientes,No indicada,Anexo 7
+Anfibio,Rana terrestre,Leptodactylus wagneri,Leptodactylidae,Anura,Pone huevos en nidos de espuma.,Preocupación menor,No indicada,Anexo 7
+Anfibio,Rana rayada,Lithodytes lineatus,Leptodactylidae,Anura,Imita a ranas venenosas; convive con hormigas.,Preocupación menor,No indicada,Anexo 7
+Anfibio,Ranita de hojarasca,Chiasmocleis antenori,Microhylidae,Anura,"Cabeza pequeña, come hormigas.",Datos insuficientes,No indicada,Anexo 7
+Anfibio,Rana acuática andina,Telmatobius cirrhacelis,Telmatobiidae,Anura,Vive en arroyos de altura.,En peligro crítico,No indicada,Anexo 7
+Anfibio,Rana acuática andina,Telmatobius vellardi,Telmatobiidae,Anura,Vive en arroyos de altura.,Datos insuficientes,No indicada,Anexo 7
+Reptil,Lagartija,Cercosaura argula,Gymnophtalmidae,Squamata (Sauria),"Pequeña, de hojarasca.",No indicado,No indicada,Anexo 7
+Reptil,Lagartija minadora,Riama unicolor,Gymnophtalmidae,Squamata (Sauria),"Cuerpo alargado, patas cortas.",No indicado,No indicada,Anexo 7
+Reptil,Falso monitor,Callopistes flavipunctatus,Teiidae,Squamata (Sauria),Lagarto grande de zonas secas.,No indicado,No indicada,Anexo 7
+Reptil,Guagsa,Stenocercus carrioni,Tropiduridae,Squamata (Sauria),Lagartija andina espinosa.,No indicado,No indicada,Anexo 7
+Reptil,Culebra tierrera,Atractus lehmanni,Colubridae,Squamata (Serpentes),"Pequeña, fosorial, no peligrosa para el ser humano.",No evaluada,No indicada,Anexo 7
+Reptil,Serpiente látigo,Chironius sp.,Colubridae,Squamata (Serpentes),Delgada y rápida.,No evaluada,No indicada,Anexo 7
+Reptil,Culebra caracolera,Dipsas oreas,Colubridae,Squamata (Serpentes),"Come caracoles, inofensiva.",No evaluada,No indicada,Anexo 7
+Reptil,Boa enana,Tropidophis taczanowskyi,Tropidophiidae,Squamata (Serpentes),"Pequeña, no venenosa.",No evaluada,No indicada,Anexo 7
+Reptil,Macanche,Bothrops lojanus,Viperidae,Squamata (Serpentes),"Víbora VENENOSA, endémica de la zona de Loja.",En peligro,No indicada,Anexo 7
+Reptil,Víbora verde arborícola,Bothriopsis pulchra,Viperidae,Squamata (Serpentes),Serpiente VENENOSA.,No evaluada,No indicada,Anexo 7
+Reptil,Culebra ciega,Amphisbaena bassleri,Amphisbaenidae,Squamata (Amphisbaenia),"Reptil sin patas, subterráneo.",No indicado,No indicada,Anexo 7
+Reptil,Caimán negro,Caiman niger,Alligatoridae,Crocodylia,Gran caimán de humedales amazónicos; el nombre actual es Melanosuchus niger.,No indicado,No indicada,Texto (humedales Nangaritza-Zamora)
