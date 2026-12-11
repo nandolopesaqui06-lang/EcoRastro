@@ -39,6 +39,10 @@ dependencies:
   flutter_map: ^8.4.0
   latlong2: ^0.9.1
   google_fonts: ^8.2.1
+  flutter_animate: ^4.5.2
+  animations: ^3.0.0
+  rive: ^0.14.11
+  webview_flutter: ^4.14.1
 
 dev_dependencies:
   flutter_test:
@@ -59,6 +63,7 @@ flutter:
 
   assets:
     - data/dataset_flora_fauna.csv
+    - react_visuals/dist/
 
   # The following line ensures that the Material Icons font is
   # included with your application, so that you can use the icons in

@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:animations/animations.dart';
 
 import '../features/home/home_screen.dart';
 import '../features/camera/camera_screen.dart';
@@ -28,25 +29,36 @@ class _AppShellState extends State<AppShell> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: IndexedStack(
-        index: _indice,
-        children: [
-          HomeScreen(
-            isDarkMode: widget.isDarkMode,
-            onToggleTheme: widget.onToggleTheme,
-            onLogout: widget.onLogout,
-            onOpenCamera: () => setState(() => _indice = 1),
-            onOpenBook: () => setState(() => _indice = 2),
-            onOpenAudio: () => setState(() => _indice = 4),
-          ),
-          CameraScreen(
-            isActive: _indice == 1,
-            onClose: () => setState(() => _indice = 0),
-          ),
-          const BookScreen(),
-          const MapaScreen(),
-          BirdSoundScreen(isActive: _indice == 4),
-        ],
+      body: PageTransitionSwitcher(
+        duration: const Duration(milliseconds: 380),
+        transitionBuilder: (child, primaryAnimation, secondaryAnimation) =>
+            SharedAxisTransition(
+              animation: primaryAnimation,
+              secondaryAnimation: secondaryAnimation,
+              transitionType: SharedAxisTransitionType.horizontal,
+              fillColor: Theme.of(context).colorScheme.surface,
+              child: child,
+            ),
+        child: KeyedSubtree(
+          key: ValueKey(_indice),
+          child: [
+            HomeScreen(
+              isDarkMode: widget.isDarkMode,
+              onToggleTheme: widget.onToggleTheme,
+              onLogout: widget.onLogout,
+              onOpenCamera: () => setState(() => _indice = 1),
+              onOpenBook: () => setState(() => _indice = 2),
+              onOpenAudio: () => setState(() => _indice = 4),
+            ),
+            CameraScreen(
+              isActive: _indice == 1,
+              onClose: () => setState(() => _indice = 0),
+            ),
+            const BookScreen(),
+            const MapaScreen(),
+            BirdSoundScreen(isActive: _indice == 4),
+          ][_indice],
+        ),
       ),
       bottomNavigationBar: NavigationBar(
         selectedIndex: _indice,

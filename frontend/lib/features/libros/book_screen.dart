@@ -6,6 +6,7 @@ import 'domain/especie_repository.dart';
 import 'domain/filtro_especies.dart';
 import 'models/especie.dart';
 import 'species_detail_screen.dart';
+import 'react_visual_screen.dart';
 import 'widgets/tarjeta_especie.dart';
 
 class BookScreen extends StatefulWidget {
@@ -97,7 +98,7 @@ class _BookScreenState extends State<BookScreen> {
                       isVeryNarrow ? 6 : (isLandscape ? 12 : 18),
                       isCompactHeight ? 8 : 12,
                     ),
-                    child: Column(
+                    child: Column( //CORECCIONM AGREGAR UN COMPONENTE QUE PERMITA HACER SCROL CUSTOM SCROL VIEW
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
                         Text(
@@ -177,6 +178,19 @@ class _BookScreenState extends State<BookScreen> {
                             );
                             _pagina = 0;
                           }),
+                        ),
+                        const SizedBox(height: 8),
+                        Align(
+                          alignment: Alignment.centerLeft,
+                          child: OutlinedButton.icon(
+                            onPressed: () => Navigator.of(context).push(
+                              MaterialPageRoute(
+                                builder: (_) => const ReactVisualScreen(),
+                              ),
+                            ),
+                            icon: const Icon(Icons.auto_awesome),
+                            label: const Text('Vista interactiva'),
+                          ),
                         ),
                         const SizedBox(height: 10),
                         // Buscador

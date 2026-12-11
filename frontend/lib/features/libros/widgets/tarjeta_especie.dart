@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_animate/flutter_animate.dart';
 
 import '../models/especie.dart';
 
@@ -130,7 +131,15 @@ class TarjetaEspecie extends StatelessWidget {
           ],
         ),
       ),
-    );
+    ).animate().fadeIn(
+          duration: 450.ms,
+          curve: Curves.easeOutCubic,
+        ).slideY(
+          begin: 0.08,
+          end: 0,
+          duration: 450.ms,
+          curve: Curves.easeOutCubic,
+        );
   }
 }
 
